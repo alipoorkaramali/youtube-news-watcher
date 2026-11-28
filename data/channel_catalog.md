@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-11-28T15:01:06.098330+00:00
-Generated (Iran): 2026-11-28T18:31:06.098344+00:00
+Generated (UTC):  2026-11-28T19:01:02.183887+00:00
+Generated (Iran): 2026-11-28T22:31:02.183901+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-11-28 14:00:00]
+    1. [2026-11-28 18:00:00]
+       ۶۰ دقیقه
+       https://www.youtube.com/watch?v=FgAOkasonS8
+
+    2. [2026-11-28 17:46:36]
+       گیر کردن یک تریلی در بالای یک پل هوایی
+       https://www.youtube.com/shorts/jPug-dh0Ft0
+
+    3. [2026-11-28 17:14:57]
+       جام جهان‌نما
+       https://www.youtube.com/watch?v=xnNUZTEiBcQ
+
+    4. [2026-11-28 15:59:27]
+       راهبان تایلندی و منبری به شکل سفینه فضایی
+       https://www.youtube.com/shorts/dzSUSgH9alE
+
+    5. [2026-11-28 15:56:50]
+       سرقت از یک قصابی در منطقه ۲۲ تهران
+       https://www.youtube.com/shorts/sGAUUs9c6ow
+
+    6. [2026-11-28 15:00:54]
        اخبار ساعت شش عصر- ۷ آذر ۱۴۰۵- تنش ایران و آمریکا
        https://www.youtube.com/watch?v=7uwh-OPA1HM
 
-    2. [2026-11-28 14:49:32]
+    7. [2026-11-28 15:00:28]
+       پرگار: تربیت مذهبی کودک، حق والدین؟
+       https://www.youtube.com/watch?v=odEKTr5zCNE
+
+    8. [2026-11-28 14:49:32]
        شب «صداهای ایرانی» در پاریس به‌هم خورد
        https://www.youtube.com/shorts/BFUtdukTguE
 
-    3. [2026-11-28 13:51:09]
+    9. [2026-11-28 13:51:09]
        انفجار در یک مدرسه در ولایت کنر افغانستان
        https://www.youtube.com/shorts/06EYDvGFkDQ
 
-    4. [2026-11-28 11:17:03]
+    10. [2026-11-28 11:17:03]
        درخواست پدر سپهر شکری برای «۲ دقیقه سکوت به یاد جاویدنامان»
        https://www.youtube.com/shorts/5Y4j35eUX4o
 
-    5. [2026-11-28 11:11:11]
+    11. [2026-11-28 11:11:11]
        بزرگ‌ترین نمایشگاه‌ موتورسیکلت در بریتانیا
        https://www.youtube.com/shorts/y672zrv7yrQ
 
-    6. [2026-11-27 19:30:21]
+    12. [2026-11-27 19:30:21]
        به‌روز؛ در آتلیه ژیلا
        https://www.youtube.com/watch?v=DaNwZBUAp-c
 
-    7. [2026-11-27 18:30:16]
+    13. [2026-11-27 18:30:16]
        احیای کم‌جان؛ مردم به تالاب «جان» دادند
        https://www.youtube.com/watch?v=25URvvqLCig
 
-    8. [2026-11-27 17:02:44]
+    14. [2026-11-27 17:02:44]
        حذف مالیات بر درآمد سه چهارم اصناف؛ حمایت واقعی یا امتیاز روی کاغذ؟ جام جهان‌نما، جمعه ۶ آذر ۱۴۰۵
        https://www.youtube.com/watch?v=kO90r9wvu8Q
 
-    9. [2026-11-27 17:00:31]
+    15. [2026-11-27 17:00:31]
        کلیک؛ رازهای موفقیت جی‌تی‌ای ۶
        https://www.youtube.com/watch?v=YwuX3I7oYLI
-
-    10. [2026-11-27 15:00:41]
-       اخبار ساعت شش عصر- جمعه ۶‌اذر- نقش چین و روسیه در جنگ آمریکا با ایران
-       https://www.youtube.com/watch?v=C1RAqSGMx6w
-
-    11. [2026-11-27 11:29:25]
-       طوفان و سیل در امریکا همزمان با روز شکرگزاری
-       https://www.youtube.com/shorts/WmVRp4Ms074
-
-    12. [2026-11-27 11:24:14]
-       سناتور افغان تبار استرالیا با کودکش در جلسه حاضر شد
-       https://www.youtube.com/shorts/TrueORuIhCo
-
-    13. [2026-11-26 18:30:01]
-       نقش خلا قانونی ناشی از ممنوعیت مشروب‌های الکلی؛ ادامه زن‌کشی در ایران و بیشتر: خبرنگاران
-       https://www.youtube.com/watch?v=l_Vajz4Z-uo
-
-    14. [2026-11-26 18:03:00]
-       اثرات جنگ ایران بر جنگ اوکراین - صفحه ۲
-       https://www.youtube.com/watch?v=V8GpZfpoZUc
-
-    15. [2026-11-26 17:42:26]
-       جام جهان‌نما- پنج‌شنبه ۵آذر- اعزام نیرو از بغداد به کردستان عراق
-       https://www.youtube.com/watch?v=Gddgp1dH11M
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-11-28 14:44:23]
+    16. [2026-11-28 18:44:54]
+       انتظار طولانی رانندگان خودروهای باری در پایانه مرزی میرجاوه
+       https://www.youtube.com/shorts/bV2zXO5XmJA
+
+    17. [2026-11-28 18:37:22]
+       دلار در مرز ۳۰۰ هزار تومان؛ نگرانی از موج تازه گرانی‌ها
+       https://www.youtube.com/shorts/7NWampv_DI8
+
+    18. [2026-11-28 18:30:17]
+       طالبان استفاده از نام واقعی زنان را در بلخ ممنوع کرد
+       https://www.youtube.com/shorts/bXy7owFFlGA
+
+    19. [2026-11-28 17:40:06]
+       نوید محبی: احتمال حمله به جمهوری اسلامی در دو تا سه ماه آینده بسیار بالاست
+       https://www.youtube.com/watch?v=6l7Fd-DAZF0
+
+    20. [2026-11-28 17:39:51]
+       تلاش نافرچام جمهوری اسلامی برای شکستن محاصره؛ ادامه حملات آمریکا به کشتی‌های ناقض محاصره
+       https://www.youtube.com/watch?v=tCRWjFxDfXM
+
+    21. [2026-11-28 17:33:22]
+       تیتراول با نیوشا صارمی: آمادگی اسرائیل برای حمله به ایران در بالاترین سطح با هماهنگی آمریکا
+       https://www.youtube.com/watch?v=4YXJ5nMzPkg
+
+    22. [2026-11-28 16:47:50]
+       اقتصاد و بازار: بحران ارزی و دلار ۳۰۰ هزار تومانی؛ هشدار فاجعه صنعتی در پی بحران انرژی
+       https://www.youtube.com/watch?v=SQtoCunWYwA
+
+    23. [2026-11-28 16:06:25]
+       لغو مجوز پخش تلویزیون وابسته به جمهوری اسلامی از سوی نهاد ناظر بر رسانه‌های بریتانیا
+       https://www.youtube.com/watch?v=oln8rv1yVPI
+
+    24. [2026-11-28 15:37:08]
+       غروب تماشایی آفتاب در آسمان اراک
+       https://www.youtube.com/shorts/7Q_aoo8xVKA
+
+    25. [2026-11-28 15:12:17]
+       اخبار عصرگاهی | شنبه ۷ آذر
+       https://www.youtube.com/watch?v=_sERleMSjsA
+
+    26. [2026-11-28 15:05:46]
+       کشته شدن مولوی بشیر صلاح‌زهی در حمله افراد مسلح در سیستان و بلوچستان
+       https://www.youtube.com/watch?v=vyo6l2utVRs
+
+    27. [2026-11-28 14:44:23]
        ده کشته و بیش از صد زخمی در انفجار مرگبار در ولایت کنر افغانستان
        https://www.youtube.com/watch?v=4ZUNJH7a2Y0
 
-    17. [2026-11-28 14:41:06]
+    28. [2026-11-28 14:41:06]
        آلودگی هوای تهران از ارتفاعات توچال
        https://www.youtube.com/shorts/r9rHvYVgYok
 
-    18. [2026-11-28 14:40:54]
+    29. [2026-11-28 14:40:54]
        تیم ملی فوتبال ساحلی ایران قهرمان آسیا شد
        https://www.youtube.com/watch?v=yIzQdzwn9Bo
 
-    19. [2026-11-28 14:26:15]
+    30. [2026-11-28 14:26:15]
        شرکت‌کنندگان در تجمع گوتنبرگ: صدای مردم داخل ایران هستیم
        https://www.youtube.com/shorts/dbBMmJgg3Dk
-
-    20. [2026-11-28 14:10:16]
-       تصاویر ماهواره‌ای از آتش‌گرفتن یک کشتی در تنگه هرمز خبر می‌دهند
-       https://www.youtube.com/shorts/7E1P2xAb8No
-
-    21. [2026-11-28 14:04:21]
-       دلار در آستانه رکورد تاریخی ۳۰۰ هزار تومان
-       https://www.youtube.com/watch?v=SCKca93Ionw
-
-    22. [2026-11-28 13:19:36]
-       تداوم تجمع‌های اعتراضی ایرانیان گوتنبرگ علیه جمهوری اسلامی برای یازدهمین ماه
-       https://www.youtube.com/watch?v=RJ46dXzXXlw
-
-    23. [2026-11-28 11:58:24]
-       نماینده مجلس: گاز برای تامین منابع مالی یارانه و کالابرگ گران شد
-       https://www.youtube.com/shorts/lSN7XsYWl0k
-
-    24. [2026-11-28 11:17:50]
-       سرقت گوشت از یک قصابی در شهرک گلستان چیتگر تهران
-       https://www.youtube.com/shorts/UUWNCSuSNLA
-
-    25. [2026-11-28 11:14:14]
-       مروری بر روزنامه‌های ایران شنبه ۷ آذر، با مجتبی هاشمی
-       https://www.youtube.com/watch?v=yGiFtw8iSGA
-
-    26. [2026-11-28 10:57:44]
-       اخبار نیم‌روزی | شنبه ۷ آذر
-       https://www.youtube.com/watch?v=md0xzefHmds
-
-    27. [2026-11-28 10:52:48]
-       قیمت دلار در بازار آزاد از ۲۹۹ هزار تومان گذشت
-       https://www.youtube.com/watch?v=BJOKLuMid3M
-
-    28. [2026-11-28 10:36:31]
-       رسایی: پسر عارف تابعیت آلمان را دارد
-       https://www.youtube.com/watch?v=Q0cYwsWji3M
-
-    29. [2026-11-28 10:25:15]
-       تلاش گادی آیزنکوت برای تشکیل دولت جدید اسرائیل در مهلت هشت‌روزه
-       https://www.youtube.com/watch?v=ABc5NRJUSnU
-
-    30. [2026-11-28 10:18:42]
-       بریتانیا مجوز پخش تلویزیون وابسته به جمهوری اسلامی را لغو کرد
-       https://www.youtube.com/watch?v=hx62c5-xioQ
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       تیتراول با نیوشا صارمی: آمادگی اسرائیل برای حمله به ایران در بالاترین سطح با هماهنگی آمریکا
+       https://soundcloud.com/iranintl/dtkk6r1jq3vf
+
+    32. [Unknown]
+       اخبار عصرگاهی | شنبه ۷ آذر
+       https://soundcloud.com/iranintl/glsquwvmt28f
+
+    33. [Unknown]
        اخبار نیم‌روزی | شنبه ۷ آذر
        https://soundcloud.com/iranintl/ok8cjorg3mld
 
-    32. [Unknown]
+    34. [Unknown]
        اخبار بامدادی | شنبه ۷ آذر
        https://soundcloud.com/iranintl/3h7ihj0mvrel
 
-    33. [Unknown]
+    35. [Unknown]
        اخبار شبانگاهی | شنبه ۷ آذر
        https://soundcloud.com/iranintl/hldk9dl3eeeb
 
-    34. [Unknown]
+    36. [Unknown]
        ۲۴ با فرداد فرحزاد: افزایش احتمال حمله یک‌جانبه اسرائیل به جمهوری اسلامی
        https://soundcloud.com/iranintl/wfpfr3iywwvo
 
-    35. [Unknown]
+    37. [Unknown]
        اخبار عصرگاهی | جمعه ۶ آذر
        https://soundcloud.com/iranintl/sl5qqlc2j1hc
 
-    36. [Unknown]
+    38. [Unknown]
        اخبار نیم‌روزی | جمعه ۶ آذر
        https://soundcloud.com/iranintl/1bdebx9oserk
 
-    37. [Unknown]
+    39. [Unknown]
        اخبار بامدادی | جمعه ۶ آذر
        https://soundcloud.com/iranintl/hmka1ncuru14
 
-    38. [Unknown]
+    40. [Unknown]
        اخبار شبانگاهی | جمعه ۶ آذر
        https://soundcloud.com/iranintl/jvfb6htl4h9q
 
-    39. [Unknown]
+    41. [Unknown]
        برنامه با کامبیز حسینی | ناگفته‌های مردم ایران در تریبون آزاد «برنامه»
        https://soundcloud.com/iranintl/vgu1mfi0tj5j
 
-    40. [Unknown]
+    42. [Unknown]
        ۲۴ با فرداد فرحزاد: فشار نتانیاهو بر ترامپ برای حمله فوری به جمهوری اسلامی
        https://soundcloud.com/iranintl/2wuse6o0rq5d
 
-    41. [Unknown]
+    43. [Unknown]
        دومینو: سقوط پرشتاب اقتصاد ایران
        https://soundcloud.com/iranintl/uwnzkdybhv4k
 
-    42. [Unknown]
+    44. [Unknown]
        اخبار عصرگاهی | پنج‌شنبه ۵ آذر
        https://soundcloud.com/iranintl/prcn8vb1kxk9
 
-    43. [Unknown]
+    45. [Unknown]
        اخبار نیم‌روزی | پنجشنبه ۵ آذر
        https://soundcloud.com/iranintl/5qagzoauhgsl
 
-    44. [Unknown]
+    46. [Unknown]
        اخبار بامدادی | پنجشنبه ۵ آذر
        https://soundcloud.com/iranintl/gaodos4g4djs
 
-    45. [Unknown]
+    47. [Unknown]
        سیاست با مراد ویسی: پزشکیان: کاش می‌مردم
        https://soundcloud.com/iranintl/8oomtuqohhji
 
-    46. [Unknown]
+    48. [Unknown]
        برنامه با کامبیز حسینی | روایت‌های مستند زنان ایرانی از خشونت مردان
        https://soundcloud.com/iranintl/dzykl5jf75jy
 
-    47. [Unknown]
+    49. [Unknown]
        چشم‌انداز: همدستی پنهان بخشی از جامعه با حکومت در سرکوب زنان
        https://soundcloud.com/iranintl/g8fbw9lurmoy
 
-    48. [Unknown]
+    50. [Unknown]
        ۲۴ با فرداد فرحزاد: تغییر کامل حکومت ایران؛ راه‌حل اسرائيل برای پایان جنگ
        https://soundcloud.com/iranintl/ff7x9wbqnmag
-
-    49. [Unknown]
-       تیتراول با نیوشا صارمی: تشدید تنش از هرمز تا دریای سرخ؛ ساخت تأسیسات زیرزمینی مشکوک در بهجت‌آباد
-       https://soundcloud.com/iranintl/phx9oj1ru100
-
-    50. [Unknown]
-       اخبار عصرگاهی | چهارشنبه ۴ آذر
-       https://soundcloud.com/iranintl/qu9osy8txkzi
 
 ----------------------------------------
 
@@ -276,84 +276,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     51. [Unknown]
+       جام جهان‌نما ۲۸ نوامبر ۲۰۲۶ / ۷ آذر ۱۴۰۵
+       https://soundcloud.com/bbcpersian/ncd5lawos3dg
+
+    52. [Unknown]
        جام جهان‌نما ۲۷ نوامبر ۲۰۲۶ / ۶ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/lbfbartiy4m9
 
-    52. [Unknown]
+    53. [Unknown]
        جام جهان‌نما ۲۶ نوامبر ۲۰۲۶ / ۵ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ntvksjre3hwr
 
-    53. [Unknown]
+    54. [Unknown]
        جام جهان‌نما ۲۵ نوامبر ۲۰۲۶ / ۴ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/wo6uyq1did0b
 
-    54. [Unknown]
+    55. [Unknown]
        جام جهان‌نما ۲۴ نوامبر ۲۰۲۶ / ۳ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ws2yiiy7st69
 
-    55. [Unknown]
+    56. [Unknown]
        جام جهان‌نما ۲۳ نوامبر ۲۰۲۶ / ۲ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/l7thf8nlpmzj
 
-    56. [Unknown]
+    57. [Unknown]
        جام جهان‌نما ۲۲ نوامبر ۲۰۲۶ / ۱ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/taasuomj7aoc
 
-    57. [Unknown]
+    58. [Unknown]
        جام جهان‌نما ۲۱ نوامبر ۲۰۲۶ / ۳۰ آبان ۱۴۰۵
        https://soundcloud.com/bbcpersian/xusfnhsbtd54
 
-    58. [Unknown]
+    59. [Unknown]
        جام جهان‌نما ۲۰ نوامبر ۲۰۲۶ / ۲۹ آبان ۱۴۰۵
        https://soundcloud.com/bbcpersian/8m96fiuqnglb
 
-    59. [Unknown]
+    60. [Unknown]
        جام جهان‌نما ۱۹ نوامبر ۲۰۲۶ / ۲۸ آبان ۱۴۰۵
        https://soundcloud.com/bbcpersian/hd9og3hr3fom
 
-    60. [Unknown]
+    61. [Unknown]
        جام جهان‌نما ۱۸ نوامبر ۲۰۲۶ / ۲۷ آبان ۱۴۰۵
        https://soundcloud.com/bbcpersian/beeog0oylhb0
 
-    61. [Unknown]
+    62. [Unknown]
        جام جهان‌نما ۱۷ نوامبر ۲۰۲۶ / ۲۶ آبان ۱۴۰۵
        https://soundcloud.com/bbcpersian/9dl6aqcahllf
 
-    62. [Unknown]
+    63. [Unknown]
        جام جهان‌نما ۱۶ نوامبر ۲۰۲۶ / ۲۵ آبان ۱۴۰۵
        https://soundcloud.com/bbcpersian/tatp9ydcl45u
 
-    63. [Unknown]
+    64. [Unknown]
        جام جهان‌نما ۱۵ نوامبر ۲۰۲۶ / ۲۴ آبان ۱۴۰۵
        https://soundcloud.com/bbcpersian/p5mqvbvkhif0
 
-    64. [Unknown]
+    65. [Unknown]
        جام جهان‌نما ۱۴ نوامبر ۲۰۲۶ / ۲۳ آبان ۱۴۰۵
        https://soundcloud.com/bbcpersian/vujsixj53sok
 
-    65. [Unknown]
+    66. [Unknown]
        جام جهان‌نما ۱۳ نوامبر ۲۰۲۶ / ۲۲ آبان ۱۴۰۵
        https://soundcloud.com/bbcpersian/51nd6rwat9ls
 
-    66. [Unknown]
+    67. [Unknown]
        جام جهان‌نما ۱۲ نوامبر ۲۰۲۶ / ۲۱ آبان ۱۴۰۵
        https://soundcloud.com/bbcpersian/kr48oiad4ovj
 
-    67. [Unknown]
+    68. [Unknown]
        جام جهان‌نما ۱۱ نوامبر ۲۰۲۶ / ۲۰ آبان ۱۴۰۵
        https://soundcloud.com/bbcpersian/39rga0glqgld
 
-    68. [Unknown]
+    69. [Unknown]
        جام جهان‌نما ۱۰ نوامبر ۲۰۲۶ / ۱۹ آبان ۱۴۰۵
        https://soundcloud.com/bbcpersian/vg0slahxxaod
 
-    69. [Unknown]
+    70. [Unknown]
        جام جهان‌نما ۹ نوامبر ۲۰۲۶ / ۱۸ آبان ۱۴۰۵
        https://soundcloud.com/bbcpersian/ux2jhrv9jwdx
-
-    70. [Unknown]
-       جام جهان‌نما ۸ نوامبر ۲۰۲۶ / ۱۷ آبان ۱۴۰۵
-       https://soundcloud.com/bbcpersian/bswk71jgjx3e
 
 ----------------------------------------
 
