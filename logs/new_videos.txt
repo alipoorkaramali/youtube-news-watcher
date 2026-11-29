@@ -1,2 +1,4 @@
 2026-11-29T05:30:45.058840+00:00 | youtube | اخبار بامدادی | یکشنبه ۸ آذر | 37 minutes ago | https://www.youtube.com/watch?v=QTuwIysRskg
 2026-11-29T05:30:48.485051+00:00 | soundcloud | اخبار بامدادی | یکشنبه ۸ آذر | 0 minutes ago | SKIP_DEDUP(youtube) | https://soundcloud.com/iranintl/zzroix3eps3h
+2026-11-29T11:30:46.218511+00:00 | soundcloud | اخبار نیمروزی | یکشنبه ۸ آذر | 0 minutes ago | https://soundcloud.com/iranintl/j1xvizlzqq7h
+2026-11-29T11:30:46.741183+00:00 | youtube | اخبار نیمروزی | یکشنبه ۸ آذر | 23 minutes ago | SKIP_DEDUP(soundcloud) | https://www.youtube.com/watch?v=zCzhoDJJvWg
