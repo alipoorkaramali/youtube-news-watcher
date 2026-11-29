@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-11-28T19:01:02.183887+00:00
-Generated (Iran): 2026-11-28T22:31:02.183901+00:00
+Generated (UTC):  2026-11-29T07:00:59.346591+00:00
+Generated (Iran): 2026-11-29T10:30:59.346606+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-11-28 18:00:00]
+    1. [2026-11-28 19:30:57]
        ۶۰ دقیقه
        https://www.youtube.com/watch?v=FgAOkasonS8
 
-    2. [2026-11-28 17:46:36]
+    2. [2026-11-28 18:55:05]
+       در بازار تهران چه خبر است؟
+       https://www.youtube.com/shorts/MOb1_VuAjJ8
+
+    3. [2026-11-28 17:46:36]
        گیر کردن یک تریلی در بالای یک پل هوایی
        https://www.youtube.com/shorts/jPug-dh0Ft0
 
-    3. [2026-11-28 17:14:57]
+    4. [2026-11-28 17:14:57]
        جام جهان‌نما
        https://www.youtube.com/watch?v=xnNUZTEiBcQ
 
-    4. [2026-11-28 15:59:27]
+    5. [2026-11-28 15:59:27]
        راهبان تایلندی و منبری به شکل سفینه فضایی
        https://www.youtube.com/shorts/dzSUSgH9alE
 
-    5. [2026-11-28 15:56:50]
+    6. [2026-11-28 15:56:50]
        سرقت از یک قصابی در منطقه ۲۲ تهران
        https://www.youtube.com/shorts/sGAUUs9c6ow
 
-    6. [2026-11-28 15:00:54]
+    7. [2026-11-28 15:00:54]
        اخبار ساعت شش عصر- ۷ آذر ۱۴۰۵- تنش ایران و آمریکا
        https://www.youtube.com/watch?v=7uwh-OPA1HM
 
-    7. [2026-11-28 15:00:28]
+    8. [2026-11-28 15:00:28]
        پرگار: تربیت مذهبی کودک، حق والدین؟
        https://www.youtube.com/watch?v=odEKTr5zCNE
 
-    8. [2026-11-28 14:49:32]
+    9. [2026-11-28 14:49:32]
        شب «صداهای ایرانی» در پاریس به‌هم خورد
        https://www.youtube.com/shorts/BFUtdukTguE
 
-    9. [2026-11-28 13:51:09]
+    10. [2026-11-28 13:51:09]
        انفجار در یک مدرسه در ولایت کنر افغانستان
        https://www.youtube.com/shorts/06EYDvGFkDQ
 
-    10. [2026-11-28 11:17:03]
+    11. [2026-11-28 11:17:03]
        درخواست پدر سپهر شکری برای «۲ دقیقه سکوت به یاد جاویدنامان»
        https://www.youtube.com/shorts/5Y4j35eUX4o
 
-    11. [2026-11-28 11:11:11]
+    12. [2026-11-28 11:11:11]
        بزرگ‌ترین نمایشگاه‌ موتورسیکلت در بریتانیا
        https://www.youtube.com/shorts/y672zrv7yrQ
 
-    12. [2026-11-27 19:30:21]
+    13. [2026-11-27 19:30:21]
        به‌روز؛ در آتلیه ژیلا
        https://www.youtube.com/watch?v=DaNwZBUAp-c
 
-    13. [2026-11-27 18:30:16]
+    14. [2026-11-27 18:30:16]
        احیای کم‌جان؛ مردم به تالاب «جان» دادند
        https://www.youtube.com/watch?v=25URvvqLCig
 
-    14. [2026-11-27 17:02:44]
+    15. [2026-11-27 17:02:44]
        حذف مالیات بر درآمد سه چهارم اصناف؛ حمایت واقعی یا امتیاز روی کاغذ؟ جام جهان‌نما، جمعه ۶ آذر ۱۴۰۵
        https://www.youtube.com/watch?v=kO90r9wvu8Q
-
-    15. [2026-11-27 17:00:31]
-       کلیک؛ رازهای موفقیت جی‌تی‌ای ۶
-       https://www.youtube.com/watch?v=YwuX3I7oYLI
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-11-28 18:44:54]
-       انتظار طولانی رانندگان خودروهای باری در پایانه مرزی میرجاوه
-       https://www.youtube.com/shorts/bV2zXO5XmJA
+    16. [2026-11-29 06:49:09]
+       ایرانیان رجاینا در کانادا یاد کیان پیرفلک و دیگر کشته‌شدگان اعتراضات ایران را گرامی داشتند
+       https://www.youtube.com/watch?v=_niTCji0MSI
 
-    17. [2026-11-28 18:37:22]
-       دلار در مرز ۳۰۰ هزار تومان؛ نگرانی از موج تازه گرانی‌ها
-       https://www.youtube.com/shorts/7NWampv_DI8
+    17. [2026-11-29 06:32:25]
+       شرکت فرودگاهی فوگو در ترکیه پس از تحریم به‌دلیل همکاری با ایرلاین‌های ایرانی تعطیل می‌شود
+       https://www.youtube.com/watch?v=rRTYdU5h0VE
 
-    18. [2026-11-28 18:30:17]
-       طالبان استفاده از نام واقعی زنان را در بلخ ممنوع کرد
-       https://www.youtube.com/shorts/bXy7owFFlGA
+    18. [2026-11-29 05:58:14]
+       محمد قائدی: حملات حوثی‌ها در خاک عربستان این دور از جنگ را برای ریاض جدی‌تر کرده است
+       https://www.youtube.com/watch?v=RdjiyrsPYms
 
-    19. [2026-11-28 17:40:06]
-       نوید محبی: احتمال حمله به جمهوری اسلامی در دو تا سه ماه آینده بسیار بالاست
-       https://www.youtube.com/watch?v=6l7Fd-DAZF0
+    19. [2026-11-29 05:24:49]
+       پیام یکی از حاضران در تجمع گوتنبرگ به مردم ایران: «صدای شما هستیم»
+       https://www.youtube.com/watch?v=PJrsdeAQ_MA
 
-    20. [2026-11-28 17:39:51]
-       تلاش نافرچام جمهوری اسلامی برای شکستن محاصره؛ ادامه حملات آمریکا به کشتی‌های ناقض محاصره
-       https://www.youtube.com/watch?v=tCRWjFxDfXM
+    20. [2026-11-29 05:01:10]
+       شهرام خلدی: ترامپ از ورود به جنگ تمام‌عیار با جمهوری اسلامی ابایی ندارد
+       https://www.youtube.com/watch?v=1-WxX2-KwPo
 
-    21. [2026-11-28 17:33:22]
-       تیتراول با نیوشا صارمی: آمادگی اسرائیل برای حمله به ایران در بالاترین سطح با هماهنگی آمریکا
-       https://www.youtube.com/watch?v=4YXJ5nMzPkg
+    21. [2026-11-29 04:52:46]
+       اخبار بامدادی | یکشنبه ۸ آذر
+       https://www.youtube.com/watch?v=QTuwIysRskg
 
-    22. [2026-11-28 16:47:50]
-       اقتصاد و بازار: بحران ارزی و دلار ۳۰۰ هزار تومانی؛ هشدار فاجعه صنعتی در پی بحران انرژی
-       https://www.youtube.com/watch?v=SQtoCunWYwA
+    22. [2026-11-29 04:37:57]
+       فرزین ندیمی: دسترسی به استارلینک به جمهوری اسلامی امکان استفاده نظامی از آن را داد
+       https://www.youtube.com/watch?v=SIlog0kj_g8
 
-    23. [2026-11-28 16:06:25]
-       لغو مجوز پخش تلویزیون وابسته به جمهوری اسلامی از سوی نهاد ناظر بر رسانه‌های بریتانیا
-       https://www.youtube.com/watch?v=oln8rv1yVPI
+    23. [2026-11-28 23:41:49]
+       نمایش بمب‌افکن و جنگنده رادارگریز در نمایشگاه هوایی چین
+       https://www.youtube.com/shorts/WwJKtgmHWYI
 
-    24. [2026-11-28 15:37:08]
-       غروب تماشایی آفتاب در آسمان اراک
-       https://www.youtube.com/shorts/7Q_aoo8xVKA
+    24. [2026-11-28 22:56:18]
+       اخبار شبانگاهی | یکشنبه ۸ آذر
+       https://www.youtube.com/watch?v=D_-MOY3HjYo
 
-    25. [2026-11-28 15:12:17]
-       اخبار عصرگاهی | شنبه ۷ آذر
-       https://www.youtube.com/watch?v=_sERleMSjsA
+    25. [2026-11-28 22:47:39]
+       بن سبطی: اتحاد نتانیاهو و آیزنکوت قدرت اسرائیل در برابر جمهوری اسلامی را افزایش می‌دهد
+       https://www.youtube.com/watch?v=lx17kbVv9Ac
 
-    26. [2026-11-28 15:05:46]
-       کشته شدن مولوی بشیر صلاح‌زهی در حمله افراد مسلح در سیستان و بلوچستان
-       https://www.youtube.com/watch?v=vyo6l2utVRs
+    26. [2026-11-28 22:28:55]
+       انفجار مرگبار انبار مواد منفجره در افغانستان؛ ۳۲ کودک کشته شدند
+       https://www.youtube.com/watch?v=YDELrhvd7Ug
 
-    27. [2026-11-28 14:44:23]
-       ده کشته و بیش از صد زخمی در انفجار مرگبار در ولایت کنر افغانستان
-       https://www.youtube.com/watch?v=4ZUNJH7a2Y0
+    27. [2026-11-28 22:24:29]
+       سیاست با مراد ویسی: ایران در آستانه هفته‌های متلاطم
+       https://www.youtube.com/watch?v=cZX8PQllRtU
 
-    28. [2026-11-28 14:41:06]
-       آلودگی هوای تهران از ارتفاعات توچال
-       https://www.youtube.com/shorts/r9rHvYVgYok
+    28. [2026-11-28 21:47:19]
+       همتی: تلاش می‌‌کنیم ثبات در بازار ارز برقرار شود
+       https://www.youtube.com/shorts/Mq0vLFV6d3g
 
-    29. [2026-11-28 14:40:54]
-       تیم ملی فوتبال ساحلی ایران قهرمان آسیا شد
-       https://www.youtube.com/watch?v=yIzQdzwn9Bo
+    29. [2026-11-28 21:07:04]
+       دلار ۳۰۰ هزار تومانی و جوجه‌های ناشمرده
+       https://www.youtube.com/shorts/SL7sgoPK7pY
 
-    30. [2026-11-28 14:26:15]
-       شرکت‌کنندگان در تجمع گوتنبرگ: صدای مردم داخل ایران هستیم
-       https://www.youtube.com/shorts/dbBMmJgg3Dk
+    30. [2026-11-28 20:13:00]
+       محمد ماشینچیان: محدودیت‌های ارزی فقط موج بعدی گرانی دلار را بزرگ‌تر می‌کند
+       https://www.youtube.com/watch?v=UzoxkN9WFeI
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار بامدادی | یکشنبه ۸ آذر
+       https://soundcloud.com/iranintl/zzroix3eps3h
+
+    32. [Unknown]
+       اخبار شبانگاهی | یکشنبه ۸ آذر
+       https://soundcloud.com/iranintl/fonqttadxfh9
+
+    33. [Unknown]
+       سیاست با مراد ویسی: ایران در آستانه هفته‌های متلاطم
+       https://soundcloud.com/iranintl/h48hcxjijfd1
+
+    34. [Unknown]
        تیتراول با نیوشا صارمی: آمادگی اسرائیل برای حمله به ایران در بالاترین سطح با هماهنگی آمریکا
        https://soundcloud.com/iranintl/dtkk6r1jq3vf
 
-    32. [Unknown]
+    35. [Unknown]
        اخبار عصرگاهی | شنبه ۷ آذر
        https://soundcloud.com/iranintl/glsquwvmt28f
 
-    33. [Unknown]
+    36. [Unknown]
        اخبار نیم‌روزی | شنبه ۷ آذر
        https://soundcloud.com/iranintl/ok8cjorg3mld
 
-    34. [Unknown]
+    37. [Unknown]
        اخبار بامدادی | شنبه ۷ آذر
        https://soundcloud.com/iranintl/3h7ihj0mvrel
 
-    35. [Unknown]
+    38. [Unknown]
        اخبار شبانگاهی | شنبه ۷ آذر
        https://soundcloud.com/iranintl/hldk9dl3eeeb
 
-    36. [Unknown]
+    39. [Unknown]
        ۲۴ با فرداد فرحزاد: افزایش احتمال حمله یک‌جانبه اسرائیل به جمهوری اسلامی
        https://soundcloud.com/iranintl/wfpfr3iywwvo
 
-    37. [Unknown]
+    40. [Unknown]
        اخبار عصرگاهی | جمعه ۶ آذر
        https://soundcloud.com/iranintl/sl5qqlc2j1hc
 
-    38. [Unknown]
+    41. [Unknown]
        اخبار نیم‌روزی | جمعه ۶ آذر
        https://soundcloud.com/iranintl/1bdebx9oserk
 
-    39. [Unknown]
+    42. [Unknown]
        اخبار بامدادی | جمعه ۶ آذر
        https://soundcloud.com/iranintl/hmka1ncuru14
 
-    40. [Unknown]
+    43. [Unknown]
        اخبار شبانگاهی | جمعه ۶ آذر
        https://soundcloud.com/iranintl/jvfb6htl4h9q
 
-    41. [Unknown]
+    44. [Unknown]
        برنامه با کامبیز حسینی | ناگفته‌های مردم ایران در تریبون آزاد «برنامه»
        https://soundcloud.com/iranintl/vgu1mfi0tj5j
 
-    42. [Unknown]
+    45. [Unknown]
        ۲۴ با فرداد فرحزاد: فشار نتانیاهو بر ترامپ برای حمله فوری به جمهوری اسلامی
        https://soundcloud.com/iranintl/2wuse6o0rq5d
 
-    43. [Unknown]
+    46. [Unknown]
        دومینو: سقوط پرشتاب اقتصاد ایران
        https://soundcloud.com/iranintl/uwnzkdybhv4k
 
-    44. [Unknown]
+    47. [Unknown]
        اخبار عصرگاهی | پنج‌شنبه ۵ آذر
        https://soundcloud.com/iranintl/prcn8vb1kxk9
 
-    45. [Unknown]
+    48. [Unknown]
        اخبار نیم‌روزی | پنجشنبه ۵ آذر
        https://soundcloud.com/iranintl/5qagzoauhgsl
 
-    46. [Unknown]
+    49. [Unknown]
        اخبار بامدادی | پنجشنبه ۵ آذر
        https://soundcloud.com/iranintl/gaodos4g4djs
 
-    47. [Unknown]
+    50. [Unknown]
        سیاست با مراد ویسی: پزشکیان: کاش می‌مردم
        https://soundcloud.com/iranintl/8oomtuqohhji
-
-    48. [Unknown]
-       برنامه با کامبیز حسینی | روایت‌های مستند زنان ایرانی از خشونت مردان
-       https://soundcloud.com/iranintl/dzykl5jf75jy
-
-    49. [Unknown]
-       چشم‌انداز: همدستی پنهان بخشی از جامعه با حکومت در سرکوب زنان
-       https://soundcloud.com/iranintl/g8fbw9lurmoy
-
-    50. [Unknown]
-       ۲۴ با فرداد فرحزاد: تغییر کامل حکومت ایران؛ راه‌حل اسرائيل برای پایان جنگ
-       https://soundcloud.com/iranintl/ff7x9wbqnmag
 
 ----------------------------------------
 
