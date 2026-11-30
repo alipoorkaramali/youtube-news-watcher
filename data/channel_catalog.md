@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-11-29T19:01:04.074796+00:00
-Generated (Iran): 2026-11-29T22:31:04.074817+00:00
+Generated (UTC):  2026-11-30T07:01:05.777008+00:00
+Generated (Iran): 2026-11-30T10:31:05.777025+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,7 +34,7 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-11-29 18:00:00]
+    1. [2026-11-29 19:31:40]
        دلار ۳۰۰ هزار تومانی؛ اضمحلال پولی و فروپاشی اقتصادی؟ ۶۰ دقیقه یکشنبه ۸ آذر
        https://www.youtube.com/watch?v=SNXKQX51vpE
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-11-29 18:36:44]
-       جان‌ باختن دست‌کم شش نفر در کرمان در پی انفجار گاز
-       https://www.youtube.com/shorts/sMcYWb7KOGI
+    16. [2026-11-30 05:04:26]
+       تجمع ایرانیان کلگری در حمایت از معترضان و مخالفت با احکام اعدام در ایران
+       https://www.youtube.com/watch?v=kn_Ow9kslLE
 
-    17. [2026-11-29 17:40:31]
-       تیتراول با نیوشا صارمی:  شرط تازه نتانیاهو درباره ایران برای واگذاری نخست‌وزیری
-       https://www.youtube.com/watch?v=c1MbHTs2ca4
+    17. [2026-11-30 04:40:41]
+       اخبار بامدادی | دوشنبه ۹ آذر
+       https://www.youtube.com/watch?v=Et-9HgAMojg
 
-    18. [2026-11-29 16:31:13]
-       اقتصاد و بازار: ثبت ارقام بی‌سابقه برای نرخ تورم و دلار؛ گسترش اعتراضات و اعتصابات معیشتی
-       https://www.youtube.com/watch?v=loPzV8fxZVE
+    18. [2026-11-30 04:40:24]
+       فرزین ندیمی: زیرساخت ارتباطی جمهوری اسلامی در برابر حملات سایبری آسیب‌پذیر است
+       https://www.youtube.com/watch?v=qQJsRY5k130
 
-    19. [2026-11-29 16:00:08]
-       برگزاری انتخابات زودهنگام پارلمانی اسپانیا در پی مشکلات دولت
-       https://www.youtube.com/watch?v=JdhoLR9z6PA
+    19. [2026-11-30 04:37:23]
+       افشای شبکه عملیاتی سپاه پاسداران تحت فرماندهی قاآنی در استرالیا
+       https://www.youtube.com/watch?v=0E2y5j3cHcI
 
-    20. [2026-11-29 15:11:44]
-       تعیین مجازات اعدام برای سودا ابراهیمی شمس‌آبادی، فعال فضای مجازی در بندرعباس
-       https://www.youtube.com/watch?v=oodXFpGxGTA
+    20. [2026-11-30 04:35:51]
+       علیرضا منافی: شناسایی هویت کاربران استارلینک در ایران به‌سادگی ممکن نیست
+       https://www.youtube.com/watch?v=jXukvI3Qqtw
 
-    21. [2026-11-29 15:05:39]
-       اخبار عصرگاهی | یکشنبه ۸ آذر
-       https://www.youtube.com/watch?v=TU5trsnVR8s
+    21. [2026-11-30 04:34:27]
+       دیوان عالی کشور حکم اعدام بلاگر ۳۳ ساله بندرعباسی را تایید کرد
+       https://www.youtube.com/watch?v=kE326mT4qUc
 
-    22. [2026-11-29 14:24:10]
-       آیا جمهوری اسلامی ارز کافی برای واردات کالاهای اساسی دارد؟
-       https://www.youtube.com/watch?v=rmbse--ywKU
+    22. [2026-11-30 04:31:42]
+       نوید محبی: نبود دسترسی آژانس به تاسیسات و ذخایر اورانیوم ایران نگران‌کننده است
+       https://www.youtube.com/watch?v=xO4w3L1HbhQ
 
-    23. [2026-11-29 14:16:45]
-       هشدار وزیر کشور آلمان درباره شکل‌گیری «جبهه پنهان» حملات سایبری و جاسوسی در اروپا
-       https://www.youtube.com/watch?v=PBz5x0FIIAY
+    23. [2026-11-30 04:27:25]
+       نیکلاس گیلانی: جمهوری اسلامی دیگر توان کنترل اقتصاد ایران را ندارد
+       https://www.youtube.com/watch?v=4NSZ0yzKRGM
 
-    24. [2026-11-29 14:14:23]
-       نشست بنیامین نتانیاهو و گادی آیزنکوت برای تشکیل دولت وحدت ملی بدون توافق پایان یافت
-       https://www.youtube.com/watch?v=_M1XgiWBF4Y
+    24. [2026-11-29 23:58:27]
+       نخست‌وزیر سوسیالیست اسپانیا در انتخابات پارلمانی شکست خورد
+       https://www.youtube.com/shorts/NZP4G95HKqI
 
-    25. [2026-11-29 13:17:21]
-       معصومه طاهرخانی: چاپ پول برای جبران کاهش درآمدهای دولت به افزایش تورم منجر شده است
-       https://www.youtube.com/watch?v=vRrwiXI8648
+    25. [2026-11-29 23:11:11]
+       اخبار شبانگاهی | دوشنبه ۹ آذر
+       https://www.youtube.com/watch?v=1Zv_4AqDuM4
 
-    26. [2026-11-29 13:09:53]
-       اشکان نظام‌آبادی: افزایش تورم نشان‌دهنده بی‌اعتباری بانک مرکزی و همتی است
-       https://www.youtube.com/watch?v=nsuj_zTEpY8
+    26. [2026-11-29 23:07:24]
+       نفتکش «ناوگان سایه» روسیه در سواحل بلغارستان به گل نشست
+       https://www.youtube.com/shorts/hDLeAUxxOrE
 
-    27. [2026-11-29 13:06:32]
-       رییس سازمان انرژی اتمی: آژانس حمله به مراکز هسته‌ای ما را محکوم نکند، بازرسی ممنوع است
-       https://www.youtube.com/shorts/n1NKJRp3SSU
+    27. [2026-11-29 22:37:00]
+       سیاست با مراد ویسی: بالاترین تورم قرن در ایران
+       https://www.youtube.com/watch?v=Bax5uDHfYQk
 
-    28. [2026-11-29 12:20:25]
-       انیمیشن گوگل‌ارث از بندر راس عیسی در پی گزارش حمله عربستان سعودی
-       https://www.youtube.com/shorts/ePf9UQ70sp8
+    28. [2026-11-29 22:27:45]
+       دلار در بازار آزاد ایران از ۳۰۰ هزار تومان گذشت
+       https://www.youtube.com/watch?v=_YfYeKNX2-I
 
-    29. [2026-11-29 12:10:49]
-       نگرانی شهروندان از تشدید فشارهای معیشتی با عبور نرخ ارز از ۳۰۰ هزار تومان
-       https://www.youtube.com/watch?v=_w6Ub8w8YqM
+    29. [2026-11-29 22:20:49]
+       شایان سمیعی: جمهوری اسلامی برای بقا روی اختلافات سیاسی آمریکا حساب باز کرده است
+       https://www.youtube.com/watch?v=DsNOVEbpWAo
 
-    30. [2026-11-29 11:38:16]
-       مروری بر روزنامه‌های ایران یکشنبه ۸ آذر، با مجتبی هاشمی
-       https://www.youtube.com/watch?v=rxRm5e1RodY
+    30. [2026-11-29 22:09:18]
+       اعلام مرجعیت مجتبی؛ مرجعی که قابل رجوع نیست
+       https://www.youtube.com/shorts/71mKMLF6K3g
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار بامدادی | دوشنبه ۹ آذر
+       https://soundcloud.com/iranintl/rhcyhj0rekna
+
+    32. [Unknown]
+       اخبار شبانگاهی | دوشنبه ۹ آذر
+       https://soundcloud.com/iranintl/rhlyvz8xrt1m
+
+    33. [Unknown]
+       سیاست با مراد ویسی: بالاترین تورم قرن در ایران
+       https://soundcloud.com/iranintl/dqvj6nmpbpej
+
+    34. [Unknown]
+       چشم‌انداز: چرا مجتبی خامنه‌ای به جان وزارت اطلاعات افتاده است؟!
+       https://soundcloud.com/iranintl/kl8bkt8li1t2
+
+    35. [Unknown]
        تیتراول با نیوشا صارمی:  شرط تازه نتانیاهو درباره ایران برای واگذاری نخست‌وزیری
        https://soundcloud.com/iranintl/kmxfz434luqo
 
-    32. [Unknown]
+    36. [Unknown]
        اخبار عصرگاهی | یکشنبه ۸ آذر
        https://soundcloud.com/iranintl/mdpya7vneu4u
 
-    33. [Unknown]
+    37. [Unknown]
        اخبار نیمروزی | یکشنبه ۸ آذر
        https://soundcloud.com/iranintl/j1xvizlzqq7h
 
-    34. [Unknown]
+    38. [Unknown]
        اخبار بامدادی | یکشنبه ۸ آذر
        https://soundcloud.com/iranintl/zzroix3eps3h
 
-    35. [Unknown]
+    39. [Unknown]
        اخبار شبانگاهی | یکشنبه ۸ آذر
        https://soundcloud.com/iranintl/fonqttadxfh9
 
-    36. [Unknown]
+    40. [Unknown]
        سیاست با مراد ویسی: ایران در آستانه هفته‌های متلاطم
        https://soundcloud.com/iranintl/h48hcxjijfd1
 
-    37. [Unknown]
+    41. [Unknown]
        تیتراول با نیوشا صارمی: آمادگی اسرائیل برای حمله به ایران در بالاترین سطح با هماهنگی آمریکا
        https://soundcloud.com/iranintl/dtkk6r1jq3vf
 
-    38. [Unknown]
+    42. [Unknown]
        اخبار عصرگاهی | شنبه ۷ آذر
        https://soundcloud.com/iranintl/glsquwvmt28f
 
-    39. [Unknown]
+    43. [Unknown]
        اخبار نیم‌روزی | شنبه ۷ آذر
        https://soundcloud.com/iranintl/ok8cjorg3mld
 
-    40. [Unknown]
+    44. [Unknown]
        اخبار بامدادی | شنبه ۷ آذر
        https://soundcloud.com/iranintl/3h7ihj0mvrel
 
-    41. [Unknown]
+    45. [Unknown]
        اخبار شبانگاهی | شنبه ۷ آذر
        https://soundcloud.com/iranintl/hldk9dl3eeeb
 
-    42. [Unknown]
+    46. [Unknown]
        ۲۴ با فرداد فرحزاد: افزایش احتمال حمله یک‌جانبه اسرائیل به جمهوری اسلامی
        https://soundcloud.com/iranintl/wfpfr3iywwvo
 
-    43. [Unknown]
+    47. [Unknown]
        اخبار عصرگاهی | جمعه ۶ آذر
        https://soundcloud.com/iranintl/sl5qqlc2j1hc
 
-    44. [Unknown]
+    48. [Unknown]
        اخبار نیم‌روزی | جمعه ۶ آذر
        https://soundcloud.com/iranintl/1bdebx9oserk
 
-    45. [Unknown]
+    49. [Unknown]
        اخبار بامدادی | جمعه ۶ آذر
        https://soundcloud.com/iranintl/hmka1ncuru14
 
-    46. [Unknown]
+    50. [Unknown]
        اخبار شبانگاهی | جمعه ۶ آذر
        https://soundcloud.com/iranintl/jvfb6htl4h9q
-
-    47. [Unknown]
-       برنامه با کامبیز حسینی | ناگفته‌های مردم ایران در تریبون آزاد «برنامه»
-       https://soundcloud.com/iranintl/vgu1mfi0tj5j
-
-    48. [Unknown]
-       ۲۴ با فرداد فرحزاد: فشار نتانیاهو بر ترامپ برای حمله فوری به جمهوری اسلامی
-       https://soundcloud.com/iranintl/2wuse6o0rq5d
-
-    49. [Unknown]
-       دومینو: سقوط پرشتاب اقتصاد ایران
-       https://soundcloud.com/iranintl/uwnzkdybhv4k
-
-    50. [Unknown]
-       اخبار عصرگاهی | پنج‌شنبه ۵ آذر
-       https://soundcloud.com/iranintl/prcn8vb1kxk9
 
 ----------------------------------------
 
