@@ -1,8 +1,0 @@
-2026-11-29T05:30:45.058840+00:00 | youtube | اخبار بامدادی | یکشنبه ۸ آذر | 37 minutes ago | https://www.youtube.com/watch?v=QTuwIysRskg
-2026-11-29T05:30:48.485051+00:00 | soundcloud | اخبار بامدادی | یکشنبه ۸ آذر | 0 minutes ago | SKIP_DEDUP(youtube) | https://soundcloud.com/iranintl/zzroix3eps3h
-2026-11-29T11:30:46.218511+00:00 | soundcloud | اخبار نیمروزی | یکشنبه ۸ آذر | 0 minutes ago | https://soundcloud.com/iranintl/j1xvizlzqq7h
-2026-11-29T11:30:46.741183+00:00 | youtube | اخبار نیمروزی | یکشنبه ۸ آذر | 23 minutes ago | SKIP_DEDUP(soundcloud) | https://www.youtube.com/watch?v=zCzhoDJJvWg
-2026-11-29T15:15:33.603281+00:00 | youtube | سقوط آزاد ارزش ریال در ایران؛ اخبار ساعت شش عصر یکشنبه ۸ آذر | 15 minutes ago | https://www.youtube.com/watch?v=nnKzbmlCEBk
-2026-11-29T15:30:45.503164+00:00 | soundcloud | اخبار شبانگاهی | یکشنبه ۸ آذر | 0 minutes ago | https://soundcloud.com/iranintl/fonqttadxfh9
-2026-11-29T17:30:47.179962+00:00 | soundcloud | جام جهان‌نما ۲۹ نوامبر ۲۰۲۶ / ۸ آذر ۱۴۰۵ | 0 minutes ago | https://soundcloud.com/bbcpersian/qt8xw4d7kud3
-2026-11-29T19:30:43.351667+00:00 | youtube | دلار ۳۰۰ هزار تومانی؛ اضمحلال پولی و فروپاشی اقتصادی؟ ۶۰ دقیقه یکشنبه ۸ آذر | 1 hours ago | https://www.youtube.com/watch?v=SNXKQX51vpE
