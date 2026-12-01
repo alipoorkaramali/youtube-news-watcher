@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-11-30T19:01:16.104008+00:00
-Generated (Iran): 2026-11-30T22:31:16.104024+00:00
+Generated (UTC):  2026-12-01T07:01:03.704033+00:00
+Generated (Iran): 2026-12-01T10:31:03.704053+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,8 +34,8 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-11-30 18:00:00]
-       ۶۰ دقیقه
+    1. [2026-11-30 19:31:07]
+       رضایی: ایران شاید بزرگترین بحران قرن را برای آمریکا رقم بزند، اگر دوباره حمله کند؛۶۰دقیقه دوشنبه۹آذر
        https://www.youtube.com/watch?v=MyNqENZ_Mo8
 
     2. [2026-11-30 18:37:55]
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-11-30 18:49:17]
-       سناریونویسی مضحک «نظام» درباره اعتراضات احتمالی
-       https://www.youtube.com/shorts/2rGMCJH2vkg
+    16. [2026-12-01 06:52:16]
+       علی شیرازی: جمهوری اسلامی یا باید با آمریکا به توافق برسد یا وارد جنگ تمام‌عیار شود
+       https://www.youtube.com/watch?v=u3o-dRToCTs
 
-    17. [2026-11-30 18:38:43]
-       موج مرگبار مسمومیت با الکل تقلبی در ۱۷ استان ایران؛ ۵۱ نفر جان باختند
-       https://www.youtube.com/watch?v=nmGNkGTSu0M
+    17. [2026-12-01 04:55:25]
+       اخبار بامدادی | سه‌شنبه ۱۰ آذر
+       https://www.youtube.com/watch?v=nywJTdWfl1I
 
-    18. [2026-11-30 18:36:01]
-       انتقاد دولت از طرح اصلاح قانون تاسیس وزارت اطلاعات
-       https://www.youtube.com/shorts/hBGgZSFMHEg
+    18. [2026-12-01 04:47:30]
+       شایان سمیعی: حفاظت از سرمایه‌گذاران آمریکایی می‌تواند دلیلی برای تشدید تقابل با تهران شود
+       https://www.youtube.com/watch?v=QvjQdF1xwsU
 
-    19. [2026-11-30 18:11:41]
-       نخستین فضانورد پاکستانی پس از ماموریت پنج‌روزه در ایستگاه فضایی چین به زمین بازگشت
-       https://www.youtube.com/shorts/rfJGRPlSlEI
+    19. [2026-12-01 04:41:46]
+       علی دادپی: آخرین روزنه‌های بانکی اقتصاد ایران به شبکه مالی جهانی در حال بسته شدن است
+       https://www.youtube.com/watch?v=zRSZVtPBsx8
 
-    20. [2026-11-30 18:01:46]
-       صدور دستور آماده‌باش به ارتش آمریکا برای از سرگیری حملات به ایران
-       https://www.youtube.com/shorts/r6XfdcuHqHA
+    20. [2026-12-01 04:38:15]
+       غسان عاشور: جمهوری اسلامی برای نفوذ در اردن به نیروهای نیابتی متکی است
+       https://www.youtube.com/watch?v=teOJpxBSnSs
 
-    21. [2026-11-30 17:51:29]
-       نخست‌وزیر اسپانیا پس از شکست در انتخابات از دبیرکلی حزب سوسیالیست کناره‌گیری کرد
-       https://www.youtube.com/shorts/p4G1Ilpg6sk
+    21. [2026-12-01 04:34:55]
+       جنگ ایران و بازنگری در امنیت انرژی آسیا و استرالیا
+       https://www.youtube.com/watch?v=mL9BGjgvuHA
 
-    22. [2026-11-30 17:42:17]
-       تیتراول با نیوشا صارمی: آماده‌باش ارتش آمریکا برای حمله به ایران؛ مخالفت ترامپ با حمله فوری اسرائیل
-       https://www.youtube.com/watch?v=nSndyxjeLOw
+    22. [2026-12-01 04:33:24]
+       فرشته پزشک: خطای محاسباتی آمریکا و جمهوری اسلامی می‌تواند به تشدید درگیری منجر شود
+       https://www.youtube.com/watch?v=JXMrA7QyiWo
 
-    23. [2026-11-30 17:36:11]
-       یک نماینده مجلس: اگر جنگ به شکست بینجامد، ترامپ آخرین رییس‌جمهوری آمریکا خواهد بود
-       https://www.youtube.com/shorts/rYpCyPi8fXE
+    23. [2026-12-01 04:24:42]
+       تداوم تعطیلی نهادها و توقیف دارایی‌های مرتبط با جمهوری اسلامی به دست آمریکا
+       https://www.youtube.com/watch?v=vjQoxzvGWkU
 
-    24. [2026-11-30 17:23:26]
-       وزارت کشور عراق: دست‌اندازی به یک خط لوله نفت در کرکوک کشف شد
-       https://www.youtube.com/shorts/8QYUVTSaXkE
+    24. [2026-11-30 23:49:29]
+       راه‌پیمایی ایرانیان ونکوور در حمایت از مردم ایران
+       https://www.youtube.com/watch?v=W7u4xjLZbcw
 
-    25. [2026-11-30 16:28:12]
-       گزارش روز با مجتبا پورمحسن: دومین کودتای امنیتی مجتبی خامنه‌ای با تسخیر وزارت اطلاعات
-       https://www.youtube.com/watch?v=PiZGRZv7_48
+    25. [2026-11-30 23:49:23]
+       اخبار شبانگاهی | سه‌شنبه ۱۰ آذر
+       https://www.youtube.com/watch?v=kV1EJ5MPlqY
 
-    26. [2026-11-30 16:24:24]
-       پزشکیان: کسانی که خودنمایی می‌کنند، مثل کاغذپاره دور انداخته می‌شوند
-       https://www.youtube.com/shorts/yJi0moO-6Xc
+    26. [2026-11-30 23:44:23]
+       تحریم‌های آمریکا مانع شرکت ایرانیان در آزمون‌های تافل و جی‌آر‌ای شد
+       https://www.youtube.com/watch?v=DrFfj85a3rQ
 
-    27. [2026-11-30 16:20:09]
-       روایت مغازه‌داران تهران و کرج از گرانی روزافزون و کوچک‌تر شدن سبد خرید مردم
-       https://www.youtube.com/watch?v=V23wvVqPAvc
+    27. [2026-11-30 23:41:29]
+       امیر گیتی: حمله مستقل اسرائیل به تاسیسات هسته‌ای زیرزمینی ایران بعید است
+       https://www.youtube.com/watch?v=r_2TuHQoHV4
 
-    28. [2026-11-30 16:14:58]
-       مرتس و ملونی بر ادامه حمایت از اوکراین و تقویت همکاری‌های دفاعی تاکید کردند
-       https://www.youtube.com/watch?v=cQitgo_Fvks
+    28. [2026-11-30 22:58:24]
+       احتمال استفاده جمهوری اسلامی از استارلینک
+       https://www.youtube.com/shorts/W8b1FdHaTm4
 
-    29. [2026-11-30 15:35:09]
-       اقتصاد و بازار: بحران ارزی و هشدار دلار ۶۰۰ هزار تومانی؛ پزشکیان و تشدید کمبود برق و گاز
-       https://www.youtube.com/watch?v=nmdy_Nmures
+    29. [2026-11-30 22:53:32]
+       احتمال از سرگیری جنگ
+       https://www.youtube.com/shorts/jGtEfAr85gI
 
-    30. [2026-11-30 14:57:55]
-       پزشکیان: استفاده از کرسی برای کاهش مصرف انرژی نباید مسخره شود
-       https://www.youtube.com/shorts/GcSa8bRdMo4
+    30. [2026-11-30 22:32:38]
+       پیروزی اطلاعاتی اسرائیل بر جمهوری اسلامی
+       https://www.youtube.com/shorts/7Mr3jw0ZSAE
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار شبانگاهی | سه‌شنبه ۱۰ آذر
+       https://soundcloud.com/iranintl/x49pafa0uhew
+
+    32. [Unknown]
+       سیاست با مراد ویسی: سرنگونی فرسایشی یا سرنگونی ضربتی؟
+       https://soundcloud.com/iranintl/oh4zdj0f2ypn
+
+    33. [Unknown]
+       چشم‌انداز: سناریونویسی مضحک «نظام» درباره اعتراضات احتمالی
+       https://soundcloud.com/iranintl/d3lbf9ue4oct
+
+    34. [Unknown]
+       ۲۴ با فرداد فرحزاد: دستور آماده‌باش ارتش آمریکا برای آغاز حملات
+       https://soundcloud.com/iranintl/pnp0jpjke6nw
+
+    35. [Unknown]
        تیتراول با نیوشا صارمی: آماده‌باش ارتش آمریکا برای حمله به ایران؛ مخالفت ترامپ با حمله فوری اسرائیل
        https://soundcloud.com/iranintl/allpmw5amcj3
 
-    32. [Unknown]
+    36. [Unknown]
        اخبار عصرگاهی | دوشنبه ۹ آذر
        https://soundcloud.com/iranintl/hi2lqf1jp68x
 
-    33. [Unknown]
+    37. [Unknown]
        اخبار نیمروزی | دوشنبه ۹ آذر
        https://soundcloud.com/iranintl/rh1ta3vxkz99
 
-    34. [Unknown]
+    38. [Unknown]
        اخبار بامدادی | دوشنبه ۹ آذر
        https://soundcloud.com/iranintl/rhcyhj0rekna
 
-    35. [Unknown]
+    39. [Unknown]
        اخبار شبانگاهی | دوشنبه ۹ آذر
        https://soundcloud.com/iranintl/rhlyvz8xrt1m
 
-    36. [Unknown]
+    40. [Unknown]
        سیاست با مراد ویسی: بالاترین تورم قرن در ایران
        https://soundcloud.com/iranintl/dqvj6nmpbpej
 
-    37. [Unknown]
+    41. [Unknown]
        چشم‌انداز: چرا مجتبی خامنه‌ای به جان وزارت اطلاعات افتاده است؟!
        https://soundcloud.com/iranintl/kl8bkt8li1t2
 
-    38. [Unknown]
+    42. [Unknown]
        تیتراول با نیوشا صارمی:  شرط تازه نتانیاهو درباره ایران برای واگذاری نخست‌وزیری
        https://soundcloud.com/iranintl/kmxfz434luqo
 
-    39. [Unknown]
+    43. [Unknown]
        اخبار عصرگاهی | یکشنبه ۸ آذر
        https://soundcloud.com/iranintl/mdpya7vneu4u
 
-    40. [Unknown]
+    44. [Unknown]
        اخبار نیمروزی | یکشنبه ۸ آذر
        https://soundcloud.com/iranintl/j1xvizlzqq7h
 
-    41. [Unknown]
+    45. [Unknown]
        اخبار بامدادی | یکشنبه ۸ آذر
        https://soundcloud.com/iranintl/zzroix3eps3h
 
-    42. [Unknown]
+    46. [Unknown]
        اخبار شبانگاهی | یکشنبه ۸ آذر
        https://soundcloud.com/iranintl/fonqttadxfh9
 
-    43. [Unknown]
+    47. [Unknown]
        سیاست با مراد ویسی: ایران در آستانه هفته‌های متلاطم
        https://soundcloud.com/iranintl/h48hcxjijfd1
 
-    44. [Unknown]
+    48. [Unknown]
        تیتراول با نیوشا صارمی: آمادگی اسرائیل برای حمله به ایران در بالاترین سطح با هماهنگی آمریکا
        https://soundcloud.com/iranintl/dtkk6r1jq3vf
 
-    45. [Unknown]
+    49. [Unknown]
        اخبار عصرگاهی | شنبه ۷ آذر
        https://soundcloud.com/iranintl/glsquwvmt28f
 
-    46. [Unknown]
+    50. [Unknown]
        اخبار نیم‌روزی | شنبه ۷ آذر
        https://soundcloud.com/iranintl/ok8cjorg3mld
-
-    47. [Unknown]
-       اخبار بامدادی | شنبه ۷ آذر
-       https://soundcloud.com/iranintl/3h7ihj0mvrel
-
-    48. [Unknown]
-       اخبار شبانگاهی | شنبه ۷ آذر
-       https://soundcloud.com/iranintl/hldk9dl3eeeb
-
-    49. [Unknown]
-       ۲۴ با فرداد فرحزاد: افزایش احتمال حمله یک‌جانبه اسرائیل به جمهوری اسلامی
-       https://soundcloud.com/iranintl/wfpfr3iywwvo
-
-    50. [Unknown]
-       اخبار عصرگاهی | جمعه ۶ آذر
-       https://soundcloud.com/iranintl/sl5qqlc2j1hc
 
 ----------------------------------------
 
