@@ -9,3 +9,4 @@
 2026-12-02T11:30:43.040604+00:00 | soundcloud | اخبار بامدادی | چهارشنبه ۱۱ آذر | 0 minutes ago | SKIP_DEDUP(youtube) | https://soundcloud.com/iranintl/xxafqaowr6rn
 2026-12-02T11:30:43.041686+00:00 | soundcloud | اخبار نیمروزی | چهارشنبه ۱۱ آذر | 0 minutes ago | https://soundcloud.com/iranintl/bmyvbryz8unm
 2026-12-02T11:30:43.533098+00:00 | youtube | اخبار نیمروزی | چهارشنبه ۱۱ آذر | 31 minutes ago | SKIP_DEDUP(soundcloud) | https://www.youtube.com/watch?v=sgMjyN_OXc4
+2026-12-02T15:15:41.036104+00:00 | youtube | اخبار ساعت شش عصر- چهارشنبه ۱۱ آذر | 12 minutes ago | https://www.youtube.com/watch?v=lXgGNxzZ6lk
