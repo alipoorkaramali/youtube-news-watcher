@@ -4,3 +4,4 @@
 2026-12-04T11:30:44.155442+00:00 | youtube | اخبار نیمروزی | جمعه ۱۳ آذر | 28 minutes ago | SKIP_DEDUP(soundcloud) | https://www.youtube.com/watch?v=H1t1UXPT56Q
 2026-12-04T15:15:35.525668+00:00 | youtube | اخبار ساعت شش عصر | 14 minutes ago | https://www.youtube.com/watch?v=F-cuwwWJBHM
 2026-12-04T15:30:44.707339+00:00 | soundcloud | اخبار شبانگاهی | جمعه ۱۳ آذر | 0 minutes ago | https://soundcloud.com/iranintl/hwpcm5v2cs5s
+2026-12-04T18:30:47.991578+00:00 | soundcloud | جام جهان‌نما ۴ دسامبر۲۰۲۶ / ۱۳ آذر ۱۴۰۵ | 0 minutes ago | https://soundcloud.com/bbcpersian/tetphjy318pp
