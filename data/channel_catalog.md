@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-03T19:01:10.359507+00:00
-Generated (Iran): 2026-12-03T22:31:10.359526+00:00
+Generated (UTC):  2026-12-04T07:00:58.857775+00:00
+Generated (Iran): 2026-12-04T10:30:58.857793+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-03 18:30:06]
+    1. [2026-12-03 19:30:39]
+       به‌روز؛ بدن زن در گریز از چارچوب
+       https://www.youtube.com/watch?v=GntyT8dwHLI
+
+    2. [2026-12-03 18:30:06]
        وزیر خارجه آمریکا: اقتصاد ایران رو به وخامت است، نیازی به حمله نظامی نیست و بیشتر: خبرنگاران
        https://www.youtube.com/watch?v=DAsuERvafPU
 
-    2. [2026-12-03 18:20:18]
+    3. [2026-12-03 18:20:18]
        ایران کنار اربیل می‌ماند یا بغداد؟ صفحه ۲
        https://www.youtube.com/watch?v=pywWFUe2o8U
 
-    3. [2026-12-03 17:47:59]
+    4. [2026-12-03 17:47:59]
        رنگآهنگ: کنسرت مشترک ناصر رزازی و فرج علی‌پور
        https://www.youtube.com/watch?v=JLmGEZSL-EA
 
-    4. [2026-12-03 17:13:09]
+    5. [2026-12-03 17:13:09]
        جام جهان‌نما
        https://www.youtube.com/watch?v=_hQwrFG35wM
 
-    5. [2026-12-03 15:00:46]
+    6. [2026-12-03 15:00:46]
        اخبار ساعت شش عصر- پنج‌شنبه ۱۲ آذر- بدهی سوریه به ایران و روسیه
        https://www.youtube.com/watch?v=bZb6fpnidk8
 
-    6. [2026-12-03 15:00:08]
+    7. [2026-12-03 15:00:08]
        دیسلکسیا چیست؟ نشانه‌ها و راه‌های کمک به بچه‌هایی که در خواندن و املا مشکل دارند
        https://www.youtube.com/watch?v=KBLladhiIdw
 
-    7. [2026-12-03 14:55:26]
+    8. [2026-12-03 14:55:26]
        قتل‌های زنجیره‌ای؛ «ژرفنای شب»
        https://www.youtube.com/shorts/LdtKNbUq1Go
 
-    8. [2026-12-03 12:31:18]
+    9. [2026-12-03 12:31:18]
        لحظه اصابت موشک روسیه به نزدیکی ساختمان اپرای ملی اوکراین
        https://www.youtube.com/shorts/8CTpydmLalw
 
-    9. [2026-12-02 19:31:37]
+    10. [2026-12-02 19:31:37]
        روبیو: اقتصاد ایران رو به وخامت است، نیازی به حمله نظامی نیست - ۶۰ دقیقه چهارشنبه ۱۱ آذر
        https://www.youtube.com/watch?v=TXI9EKLR8U0
 
-    10. [2026-12-02 17:09:42]
+    11. [2026-12-02 17:09:42]
        افزایش ۸۰ درصدی نرخ تورم و صدمین روز کارزار انزوای اقتصادی علیه ایران - جام جهان‌نما چهارشنبه ۱۱ آذر
        https://www.youtube.com/watch?v=kpdWF6YGLPI
 
-    11. [2026-12-02 15:02:46]
+    12. [2026-12-02 15:02:46]
        اخبار ساعت شش عصر- چهارشنبه ۱۱ آذر
        https://www.youtube.com/watch?v=lXgGNxzZ6lk
 
-    12. [2026-12-02 15:00:33]
+    13. [2026-12-02 15:00:33]
        پرگار پلاس: مذهبی بار آوردن کودک، حق والدین؟
        https://www.youtube.com/watch?v=hoTU1Yeejx8
 
-    13. [2026-12-02 14:18:05]
+    14. [2026-12-02 14:18:05]
        گزارش‌های ضد و نقیض از تلفات یک کشتی غرق شده در لنگرگاه بندرانزلی
        https://www.youtube.com/shorts/9EBzWiPXiLc
 
-    14. [2026-12-02 09:38:49]
+    15. [2026-12-02 09:38:49]
        قیمت دلار در بازار آزاد ایران از خط نمادین ۳۰۰ هزار تومان رد شد
        https://www.youtube.com/shorts/nrPNtMSFvxk
-
-    15. [2026-12-02 09:34:44]
-       اولین سفر رسمی رهبر کره شمالی به چین
-       https://www.youtube.com/shorts/1s8lWDq3N50
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-03 18:50:06]
-       گفت‌وگوی ویژه با ایلای هولاتا
-       https://www.youtube.com/watch?v=fxFRDZINsfA
+    16. [2026-12-04 05:14:53]
+       گشایش موزه حقوق مدنی با روایت ۴۰۰ سال مبارزه در نیویورک
+       https://www.youtube.com/watch?v=MMvNJkxVjjk
 
-    17. [2026-12-03 18:42:56]
-       دومینو: تنگ‌تر شدن محاصره در زمین و دریا
-       https://www.youtube.com/watch?v=1Ee5Yvo7gp8
+    17. [2026-12-04 04:49:59]
+       اخبار بامدادی | جمعه ۱۳ آذر
+       https://www.youtube.com/watch?v=EaqgPxaRXX0
 
-    18. [2026-12-03 17:18:20]
-       لحظه اصابت یک پرتابه در مرکز کی‌یف در جریان حمله روسیه
-       https://www.youtube.com/shorts/7INQHZNDV88
+    18. [2026-12-04 04:42:19]
+       سیامک آرام: چین سپر جمهوری اسلامی نیست و منافع خودش را دنبال می‌کند
+       https://www.youtube.com/watch?v=SPNaG91uvxI
 
-    19. [2026-12-03 17:02:15]
-       حمله روسیه به مرکز خریدی در کی‌یف؛ چهار کشته و ۲۹ زخمی
-       https://www.youtube.com/watch?v=0QfOJLKpj3g
+    19. [2026-12-04 04:41:23]
+       رضا گوهرزاد: ترامپ فکر می‌کند می‌تواند توافق با ایران را تسلیم تهران بنامد
+       https://www.youtube.com/watch?v=ueDpB4mctSY
 
-    20. [2026-12-03 16:10:09]
-       ارتش اسرائیل از کشته شدن دو فرمانده شاخه نظامی حماس در غزه خبر داد
-       https://www.youtube.com/watch?v=4iI7Mawu1rA
+    20. [2026-12-04 04:34:41]
+       هشدار تازه سازمان اطلاعات و امنیت استرالیا درباره تهدید جمهوری اسلامی
+       https://www.youtube.com/watch?v=LPSX2aqkRoY
 
-    21. [2026-12-03 16:01:51]
-       ترامپ گزارش‌ها درباره تلاش برای یافتن جایگزین پیت هگست را رد کرد
-       https://www.youtube.com/watch?v=QzhyqFMqkvQ
+    21. [2026-12-04 04:32:27]
+       محمد قائدی: خروج دریانوردان از خلیج فارس لزوما به توافق تهران و واشینگتن نیاز ندارد
+       https://www.youtube.com/watch?v=7wUAmO2YQGE
 
-    22. [2026-12-03 15:40:22]
-       اخبار عصرگاهی | پنجشنبه ۱۲ آذر
-       https://www.youtube.com/watch?v=f4WiQrYJsfY
+    22. [2026-12-04 04:27:39]
+       فرشته پزشک: مواضع روبیو درباره روسیه با رویکرد ترامپ تفاوت دارد
+       https://www.youtube.com/watch?v=lOnp8SNHIgg
 
-    23. [2026-12-03 15:20:20]
-       واژگونی تریلی حامل روغن جامد در جاده قدیم قزوین ـ رشت
-       https://www.youtube.com/shorts/hue76S1_s88
+    23. [2026-12-04 04:25:06]
+       درخواست عفو بین‌الملل برای ایجاد سازوکار ویژه تحقق عدالت در ایران
+       https://www.youtube.com/watch?v=EqlsYpqU2Jo
 
-    24. [2026-12-03 15:18:31]
-       جمشید برزگر: واشینگتن با ادامه محاصره دریایی به‌دنبال گرفتن امتیاز از جمهوری اسلامی است
-       https://www.youtube.com/watch?v=OBarkh53XZc
+    24. [2026-12-04 04:18:18]
+       صدور احکام اعدام برای معترضان بازداشت‌شده اعتراضات دی‌ماه
+       https://www.youtube.com/watch?v=UYoZNxVMErs
 
-    25. [2026-12-03 14:56:36]
-       ابهام درباره سرنوشت خدمه کشتی باری غرق‌شده در بندر انزلی
-       https://www.youtube.com/shorts/e_B-fnWzUZM
+    25. [2026-12-04 04:16:27]
+       تشدید فشارهای آمریکا بر جمهوری اسلامی و تحرکات کنگره برای افزایش بودجه پنتاگون
+       https://www.youtube.com/watch?v=KTo5LEkeqHk
 
-    26. [2026-12-03 14:32:28]
-       مقایسه آیزنکوت و نتانیاهو: آیا جنگ اجتناب ناپذیر است؟
-       https://www.youtube.com/watch?v=70-VlXgqHA4
+    26. [2026-12-03 23:37:52]
+       اخبار شبانگاهی | جمعه ۱۳ آذر
+       https://www.youtube.com/watch?v=hJrsYc1HBsU
 
-    27. [2026-12-03 14:18:36]
-       طوفان‌های توییتری برای توقف اعدام بازداشت‌شدگان انقلاب ملی ایرانیان
-       https://www.youtube.com/watch?v=dVlgx_3Qtvc
+    27. [2026-12-03 23:27:18]
+       اسرائیل، جمهوری اسلامی و اقلیت‌های مذهبی
+       https://www.youtube.com/shorts/nyCP1o3EvII
 
-    28. [2026-12-03 14:13:09]
-       محرومیت دو روحانی مرتبط با جمهوری اسلامی از مدیریت خیریه‌ها در انگلستان و ولز
-       https://www.youtube.com/watch?v=mjTh4uLUEGo
+    28. [2026-12-03 23:23:09]
+       ناسیونالیسم عربی در اسرائیل
+       https://www.youtube.com/shorts/RmvR0WLwQew
 
-    29. [2026-12-03 14:03:06]
-       رییس ستاد و معاون هماهنگ‌کننده ارتش: آماده جنگ هستیم
-       https://www.youtube.com/shorts/K1ZJsOBH1EU
+    29. [2026-12-03 23:17:27]
+       حضور مسلمانان اسرائیل در بالاترین مناصب کشوری
+       https://www.youtube.com/shorts/nJamXoBt0C0
 
-    30. [2026-12-03 13:36:49]
-       بسام حسن، مشاور ارشد امنیتی بشار اسد، پس از استرداد از لبنان در پاریس بازداشت شد
-       https://www.youtube.com/watch?v=l9bJkT6VyPA
+    30. [2026-12-03 23:13:53]
+       لیبرال دموکراسی مقتدر در اسرائیل
+       https://www.youtube.com/shorts/xSgnhIzniXE
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار بامدادی | جمعه ۱۳ آذر
+       https://soundcloud.com/iranintl/csb8i9syba2k
+
+    32. [Unknown]
+       اخبار شبانگاهی | جمعه ۱۳ آذر
+       https://soundcloud.com/iranintl/hwpcm5v2cs5s
+
+    33. [Unknown]
+       برنامه با کامبیز حسینی | تریبون آزاد پنج‌شنبه؛ این هفته جای کدام قصه در خبرها خالی بود؟
+       https://soundcloud.com/iranintl/zdijcckyc6jn
+
+    34. [Unknown]
+       ۲۴ با فرداد فرحزاد: ترامپ: جمهوری‌اسلامی را فلج کرده‌ایم و پیروز می‌شویم
+       https://soundcloud.com/iranintl/uefkveddqcqw
+
+    35. [Unknown]
        دومینو: تنگ‌تر شدن محاصره در زمین و دریا
        https://soundcloud.com/iranintl/3fyuuvh77zps
 
-    32. [Unknown]
+    36. [Unknown]
        اخبار عصرگاهی | پنجشنبه ۱۲ آذر
        https://soundcloud.com/iranintl/r75v0pk6zpxr
 
-    33. [Unknown]
+    37. [Unknown]
        اخبار بامدادی | پنجشنبه ۱۲ آذر
        https://soundcloud.com/iranintl/qdfg96sxd7sv
 
-    34. [Unknown]
+    38. [Unknown]
        اخبار شبانگاهی | پنج‌شنبه ۱۲ آذر
        https://soundcloud.com/iranintl/g2s2fvf8ozwk
 
-    35. [Unknown]
+    39. [Unknown]
        سیاست با مراد ویسی: افزایش احتمال حمله سپاه به همسایگان جنوبی
        https://soundcloud.com/iranintl/ukmjz7phhl71
 
-    36. [Unknown]
+    40. [Unknown]
        برنامه با کامبیز حسینی | بعد از صد روز «طرد اقتصادی»؛ زندگی‌تان چه تغییری کرده است؟
        https://soundcloud.com/iranintl/z7fnkksrjstx
 
-    37. [Unknown]
+    41. [Unknown]
        ۲۴ با فرداد فرحزاد: وزیر دفاع اسرائیل: حمله فوری به جمهوری‌اسلامی الزامی است
        https://soundcloud.com/iranintl/qdl8vddfhhuu
 
-    38. [Unknown]
+    42. [Unknown]
        نیتراول با نیوشا صارمی: اختلاف آمریکا و اسراییل بر سر فوریت ازسرگیری جنگ با جمهوری اسلامی
        https://soundcloud.com/iranintl/slt5tlsxjedp
 
-    39. [Unknown]
+    43. [Unknown]
        اخبار عصرگاهی | چهارشنبه ۱۱ آذر
        https://soundcloud.com/iranintl/kwtk2jwvhukg
 
-    40. [Unknown]
+    44. [Unknown]
        اخبار نیمروزی | چهارشنبه ۱۱ آذر
        https://soundcloud.com/iranintl/bmyvbryz8unm
 
-    41. [Unknown]
+    45. [Unknown]
        اخبار بامدادی | چهارشنبه ۱۱ آذر
        https://soundcloud.com/iranintl/xxafqaowr6rn
 
-    42. [Unknown]
+    46. [Unknown]
        اخبار شبانگاهی | چهارشنبه ۱۱ آذر
        https://soundcloud.com/iranintl/owh1dldmz4bk
 
-    43. [Unknown]
+    47. [Unknown]
        سیاست با مراد ویسی: دو فاجعه در کمین ایران و ایرانیان
        https://soundcloud.com/iranintl/hxelddkokbdd
 
-    44. [Unknown]
+    48. [Unknown]
        برنامه با کامبیز حسینی | چرا دانشجوی ایرانی باید تاوان سیاست‌های جمهوری اسلامی را بدهد؟
        https://soundcloud.com/iranintl/n2mksdsh8pyz
 
-    45. [Unknown]
+    49. [Unknown]
        ۲۴ با فرداد فرحزاد: تلاش نتانیاهو برای آغاز حملات
        https://soundcloud.com/iranintl/xtseceqlouu3
 
-    46. [Unknown]
+    50. [Unknown]
        چشم‌انداز: نتانیاهو در یک قدمی حمله به ایران در آستانه حذف از قدرت
        https://soundcloud.com/iranintl/ygjoin2mbcdb
-
-    47. [Unknown]
-       تیتراول با نیوشا صارمی: نتانیاهو در یک قدمی حمله یکجانبه به ایران، آمادگی موساد و ارتش اسرائیل
-       https://soundcloud.com/iranintl/1hlalcxcvx0c
-
-    48. [Unknown]
-       اخبار عصرگاهی | سه‌شنبه ۱۰ آذر
-       https://soundcloud.com/iranintl/1ebgtlap21vi
-
-    49. [Unknown]
-       اخبار نیم‌روزی | سه‌شنبه ۱۰ آذر
-       https://soundcloud.com/iranintl/qje4jgffkmgh
-
-    50. [Unknown]
-       اخبار بامدادی | سه‌شنبه ۱۰ آذر
-       https://soundcloud.com/iranintl/19ttg301ldud
 
 ----------------------------------------
 
