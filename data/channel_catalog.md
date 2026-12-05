@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-04T19:01:01.026466+00:00
-Generated (Iran): 2026-12-04T22:31:01.026482+00:00
+Generated (UTC):  2026-12-05T07:01:04.847090+00:00
+Generated (Iran): 2026-12-05T10:31:04.847106+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-04 18:29:22]
-       حرف آخر با پوریا زراعتی - تماس محرمانه‌ی ترامپ و آیزنکوت درباره‌ی ایران
-       https://www.youtube.com/watch?v=qKqwa_-COA4
+    16. [2026-12-05 04:58:05]
+       محمد قائدی: ترامپ منتظر مشخص شدن دولت اسرائیل برای حمله دوباره  به جمهوری اسلامی است
+       https://www.youtube.com/watch?v=ObrbaMJHapo
 
-    17. [2026-12-04 18:19:40]
-       گفت‌وگوی ویژه با مسعود مصاحب
-       https://www.youtube.com/watch?v=RhOgsOXTSKQ
+    17. [2026-12-05 04:46:00]
+       اخبار بامدادی | شنبه ۱۴ آذر
+       https://www.youtube.com/watch?v=-n6ZX6_suhQ
 
-    18. [2026-12-04 17:44:38]
-       Is US pressure weakening Iran’s machinery of repression? | Eye for Iran | EP 132 |
-       https://www.youtube.com/watch?v=tghgmZUy_vA
+    18. [2026-12-05 04:42:06]
+       صادق بیگدلی: اعتراضات دی‌ماه ۱۴۰۴ به تهدیدی وجودی برای جمهوری اسلامی تبدیل شد
+       https://www.youtube.com/watch?v=a6btA8JQpDw
 
-    19. [2026-12-04 17:00:27]
-       ترامپ: حمله به جمهوری اسلامی پس از تشکیل دولت جدید اسرائیل منطقی خواهد بود
-       https://www.youtube.com/watch?v=V5EbPEoiO6w
+    19. [2026-12-05 04:40:36]
+       ابراهیم روشندل: اگر سقوط جنگنده آمریکایی به دست ایران باشد تنش‌ها دوباره اوج می‌گیرد
+       https://www.youtube.com/watch?v=Fp2DbwF-NGg
 
-    20. [2026-12-04 16:33:18]
-       مسیر عبور نفتکش‌ها از آب‌های عمان چگونه به کانون حملات در تنگه هرمز تبدیل شد؟
-       https://www.youtube.com/watch?v=4zsQR2ocT7w
+    20. [2026-12-05 04:35:15]
+       شهروند ایرانی‌ـ‌بریتانیایی اتهام همکاری با نیروی قدس سپاه را رد کرد
+       https://www.youtube.com/shorts/u48eRBbVP_g
 
-    21. [2026-12-04 15:37:38]
-       علی‌حسین قاضی‌زاده: تلاش برای جلب حمایت مراجع نجف از مجتبی خامنه‌ای شکست خواهد خورد
-       https://www.youtube.com/watch?v=Nrs6lJgS30A
+    21. [2026-12-05 04:30:25]
+       امید معماریان: دولت بایدن برای حفاظت از جان بولتون بودجه قابل توجهی اختصاص داده بود
+       https://www.youtube.com/watch?v=NEs_8aKpuiA
 
-    22. [2026-12-04 15:27:52]
-       درگیری حامیان حزب‌الله با نیروهای امنیتی در بیروت
-       https://www.youtube.com/shorts/psbp9b-xbos
+    22. [2026-12-05 04:27:35]
+       عرفان قانعی‌فرد: اروپا بازدارندگی راهبردی در برابر شبکه‌های ترور جمهوری اسلامی ندارد
+       https://www.youtube.com/watch?v=LHNIytxVmCw
 
-    23. [2026-12-04 15:27:34]
-       یک مرجع تقلید نجف: مجتبی خامنه‌ای را شایسته مرجعیت نمی‌دانم
-       https://www.youtube.com/shorts/8inn7K-7F7I
+    23. [2026-12-05 04:27:18]
+       فرزین ندیمی: آمریکا ممکن است مراکز پدافندی جمهوری اسلامی را هدف قرار دهد
+       https://www.youtube.com/watch?v=NLp_W2p7Rw8
 
-    24. [2026-12-04 15:09:10]
-       جیران مقدم: توصیه به زنان برای بیرون نرفتن در شب، مسئولیت خشونت را به دوش آن‌ها می‌اندازد
-       https://www.youtube.com/watch?v=BfHQm2kzKH8
+    24. [2026-12-05 04:20:20]
+       ترامپ: تمام منابع مالی ماشین جنگی جمهوری اسلامی قطع شده است
+       https://www.youtube.com/shorts/MK-6oUVjEaA
 
-    25. [2026-12-04 15:01:19]
-       چین از ربات انسان‌نمای نظامی رونمایی کرد
-       https://www.youtube.com/shorts/tlOM9n26HjQ
+    25. [2026-12-05 04:11:00]
+       سقوط جنگنده اف‌۱۶ آمریکا در نزدیکی تنگه هرمز
+       https://www.youtube.com/watch?v=rpSAJfF0yiE
 
-    26. [2026-12-04 14:58:56]
-       اخبار عصرگاهی | جمعه ۱۳ آذر
-       https://www.youtube.com/watch?v=GCAFC1hKTCA
+    26. [2026-12-04 23:16:04]
+       اخبار شبانگاهی | شنبه ۱۴ آذر
+       https://www.youtube.com/watch?v=m3Uvtdd7aA4
 
-    27. [2026-12-04 14:42:14]
-       از بحران معیشت تا بحران بیکاری
-       https://www.youtube.com/watch?v=BOVVkaR9Xb8
+    27. [2026-12-04 22:50:56]
+       آژانس امنیت ملی آمریکا درباره رمزنگاری اینترنت هشدار داد؛ کاربران چه کنند؟
+       https://www.youtube.com/shorts/vIm81rT_mqc
 
-    28. [2026-12-04 14:08:58]
-       دادگاه یک متهم به همکاری با سپاه در لندن
-       https://www.youtube.com/watch?v=S8xSd9sKpkA
+    28. [2026-12-04 22:39:30]
+       شهرام خلدی: پرونده قضایی حزب‌الله می‌تواند زمینه‌ساز خلع سلاح این گروه شود
+       https://www.youtube.com/watch?v=fwBIPKMw95k
 
-    29. [2026-12-04 13:26:50]
-       بازداشت سرکرده یک شبکه تبهکاری در عملیات مشترک سوریه و ترکیه
-       https://www.youtube.com/watch?v=lYqMh0E1MDo
+    29. [2026-12-04 22:33:15]
+       گروه هکری حنظله اطلاعات زندانیان چند ایالت آمریکا را سرقت کرد
+       https://www.youtube.com/watch?v=Cy61eqmhKbM
 
-    30. [2026-12-04 13:19:07]
-       هواداران مقتدی صدر در نماز جمعه بغداد تجمع کردند
-       https://www.youtube.com/shorts/cu5jZnhq8cg
+    30. [2026-12-04 21:31:20]
+       خالد عزیزی: حزب دموکرات از خاک عراق علیه جمهوری اسلامی استفاده نمی‌کند
+       https://www.youtube.com/watch?v=ZYxke_ErHV4
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار بامدادی | شنبه ۱۴ آذر
+       https://soundcloud.com/iranintl/53uxckw1ench
+
+    32. [Unknown]
+       اخبار شبانگاهی | شنبه ۱۴ آذر
+       https://soundcloud.com/iranintl/zemaz8yqkkuh
+
+    33. [Unknown]
+       ۲۴ با فرداد فرحزاد: حمایت ترامپ از حملات مجدد اسرائیل به جمهوری‌اسلامی
+       https://soundcloud.com/iranintl/fh8aaevhyo8w
+
+    34. [Unknown]
        اخبار عصرگاهی | جمعه ۱۳ آذر
        https://soundcloud.com/iranintl/x9r2scsimskg
 
-    32. [Unknown]
+    35. [Unknown]
        اخبار نیمروزی | جمعه ۱۳ آذر
        https://soundcloud.com/iranintl/egzvxoecjvbh
 
-    33. [Unknown]
+    36. [Unknown]
        اخبار بامدادی | جمعه ۱۳ آذر
        https://soundcloud.com/iranintl/csb8i9syba2k
 
-    34. [Unknown]
+    37. [Unknown]
        اخبار شبانگاهی | جمعه ۱۳ آذر
        https://soundcloud.com/iranintl/hwpcm5v2cs5s
 
-    35. [Unknown]
+    38. [Unknown]
        برنامه با کامبیز حسینی | تریبون آزاد پنج‌شنبه؛ این هفته جای کدام قصه در خبرها خالی بود؟
        https://soundcloud.com/iranintl/zdijcckyc6jn
 
-    36. [Unknown]
+    39. [Unknown]
        ۲۴ با فرداد فرحزاد: ترامپ: جمهوری‌اسلامی را فلج کرده‌ایم و پیروز می‌شویم
        https://soundcloud.com/iranintl/uefkveddqcqw
 
-    37. [Unknown]
+    40. [Unknown]
        دومینو: تنگ‌تر شدن محاصره در زمین و دریا
        https://soundcloud.com/iranintl/3fyuuvh77zps
 
-    38. [Unknown]
+    41. [Unknown]
        اخبار عصرگاهی | پنجشنبه ۱۲ آذر
        https://soundcloud.com/iranintl/r75v0pk6zpxr
 
-    39. [Unknown]
+    42. [Unknown]
        اخبار بامدادی | پنجشنبه ۱۲ آذر
        https://soundcloud.com/iranintl/qdfg96sxd7sv
 
-    40. [Unknown]
+    43. [Unknown]
        اخبار شبانگاهی | پنج‌شنبه ۱۲ آذر
        https://soundcloud.com/iranintl/g2s2fvf8ozwk
 
-    41. [Unknown]
+    44. [Unknown]
        سیاست با مراد ویسی: افزایش احتمال حمله سپاه به همسایگان جنوبی
        https://soundcloud.com/iranintl/ukmjz7phhl71
 
-    42. [Unknown]
+    45. [Unknown]
        برنامه با کامبیز حسینی | بعد از صد روز «طرد اقتصادی»؛ زندگی‌تان چه تغییری کرده است؟
        https://soundcloud.com/iranintl/z7fnkksrjstx
 
-    43. [Unknown]
+    46. [Unknown]
        ۲۴ با فرداد فرحزاد: وزیر دفاع اسرائیل: حمله فوری به جمهوری‌اسلامی الزامی است
        https://soundcloud.com/iranintl/qdl8vddfhhuu
 
-    44. [Unknown]
+    47. [Unknown]
        نیتراول با نیوشا صارمی: اختلاف آمریکا و اسراییل بر سر فوریت ازسرگیری جنگ با جمهوری اسلامی
        https://soundcloud.com/iranintl/slt5tlsxjedp
 
-    45. [Unknown]
+    48. [Unknown]
        اخبار عصرگاهی | چهارشنبه ۱۱ آذر
        https://soundcloud.com/iranintl/kwtk2jwvhukg
 
-    46. [Unknown]
+    49. [Unknown]
        اخبار نیمروزی | چهارشنبه ۱۱ آذر
        https://soundcloud.com/iranintl/bmyvbryz8unm
 
-    47. [Unknown]
+    50. [Unknown]
        اخبار بامدادی | چهارشنبه ۱۱ آذر
        https://soundcloud.com/iranintl/xxafqaowr6rn
-
-    48. [Unknown]
-       اخبار شبانگاهی | چهارشنبه ۱۱ آذر
-       https://soundcloud.com/iranintl/owh1dldmz4bk
-
-    49. [Unknown]
-       سیاست با مراد ویسی: دو فاجعه در کمین ایران و ایرانیان
-       https://soundcloud.com/iranintl/hxelddkokbdd
-
-    50. [Unknown]
-       برنامه با کامبیز حسینی | چرا دانشجوی ایرانی باید تاوان سیاست‌های جمهوری اسلامی را بدهد؟
-       https://soundcloud.com/iranintl/n2mksdsh8pyz
 
 ----------------------------------------
 
