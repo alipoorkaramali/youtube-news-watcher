@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-05T11:01:00.913372+00:00
-Generated (Iran): 2026-12-05T14:31:00.913386+00:00
+Generated (UTC):  2026-12-05T15:00:56.446255+00:00
+Generated (Iran): 2026-12-05T18:30:56.446276+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-05 10:44:18]
+    1. [2026-12-05 15:00:41]
+       اخبار ساعت شش عصرـ ۱۴ آذر ۱۴۰۵- سرنگونی اف ۱۶ آمریکا نزدیک تنگه هرمز
+       https://www.youtube.com/watch?v=PSr55rj9xDw
+
+    2. [2026-12-05 13:45:08]
+       روایت ملوان نجات‌یافته از کشتی غرق شده انزلی
+       https://www.youtube.com/shorts/XDJlpoWdPaI
+
+    3. [2026-12-05 10:44:18]
        سیلاب در پی بارش شدید باران در جنوب ایران
        https://www.youtube.com/shorts/Ran1rpZB2VM
 
-    2. [2026-12-05 10:32:05]
+    4. [2026-12-05 10:32:05]
        اجلاس اکو در تهران
        https://www.youtube.com/shorts/9p-zk3bCcFs
 
-    3. [2026-12-04 18:30:10]
+    5. [2026-12-04 18:30:10]
        قتل‌های زنجیره‌ای؛ «ژرفنای شب»
        https://www.youtube.com/watch?v=YV5R9_F3dUw
 
-    4. [2026-12-04 17:55:17]
+    6. [2026-12-04 17:55:17]
        جام جهان‌نما
        https://www.youtube.com/watch?v=wW1sJ0elY24
 
-    5. [2026-12-04 17:00:39]
+    7. [2026-12-04 17:00:39]
        کلیک؛ حل فرضیه ریمان با هوش مصنوعی
        https://www.youtube.com/watch?v=Wa7cP3hX1g8
 
-    6. [2026-12-04 15:00:46]
+    8. [2026-12-04 15:00:46]
        اخبار ساعت شش عصر- جمعه ۱۳ اذر- اجلاس اکو در تهران در سایه جنگ
        https://www.youtube.com/watch?v=F-cuwwWJBHM
 
-    7. [2026-12-04 11:52:07]
+    9. [2026-12-04 11:52:07]
        بازداشت دو ایرانی به اتهام قاچاق انسان از طریق عمل زیبایی
        https://www.youtube.com/shorts/Ii_-vpk9llU
 
-    8. [2026-12-03 19:30:39]
+    10. [2026-12-03 19:30:39]
        به‌روز؛ بدن زن در گریز از چارچوب
        https://www.youtube.com/watch?v=GntyT8dwHLI
 
-    9. [2026-12-03 18:30:06]
+    11. [2026-12-03 18:30:06]
        وزیر خارجه آمریکا: اقتصاد ایران رو به وخامت است، نیازی به حمله نظامی نیست و بیشتر: خبرنگاران
        https://www.youtube.com/watch?v=DAsuERvafPU
 
-    10. [2026-12-03 18:20:18]
+    12. [2026-12-03 18:20:18]
        ایران کنار اربیل می‌ماند یا بغداد؟ صفحه ۲
        https://www.youtube.com/watch?v=pywWFUe2o8U
 
-    11. [2026-12-03 17:47:59]
+    13. [2026-12-03 17:47:59]
        رنگآهنگ: کنسرت مشترک ناصر رزازی و فرج علی‌پور
        https://www.youtube.com/watch?v=JLmGEZSL-EA
 
-    12. [2026-12-03 17:13:09]
+    14. [2026-12-03 17:13:09]
        جام جهان‌نما:تشدید ال‌نینیو و تهدید هوش مصنوعی علیه امنیت تراکنش‌های بانکی
        https://www.youtube.com/watch?v=_hQwrFG35wM
 
-    13. [2026-12-03 15:00:46]
+    15. [2026-12-03 15:00:46]
        اخبار ساعت شش عصر- پنج‌شنبه ۱۲ آذر- بدهی سوریه به ایران و روسیه
        https://www.youtube.com/watch?v=bZb6fpnidk8
-
-    14. [2026-12-03 15:00:08]
-       دیسلکسیا چیست؟ نشانه‌ها و راه‌های کمک به بچه‌هایی که در خواندن و املا مشکل دارند
-       https://www.youtube.com/watch?v=KBLladhiIdw
-
-    15. [2026-12-03 14:55:26]
-       قتل‌های زنجیره‌ای؛ «ژرفنای شب»
-       https://www.youtube.com/shorts/LdtKNbUq1Go
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-05 10:21:59]
+    16. [2026-12-05 14:39:22]
+       نمایش فیلم یک کارگردان ایرانی‌تبار در افتتاحیه هفتادوهفتمین جشنواره بین‌المللی فیلم برلین
+       https://www.youtube.com/watch?v=QnildWTZDN0
+
+    17. [2026-12-05 14:12:26]
+       ادامه تجمع‌های اعتراضی ایرانیان در استکهلم برای دوازدهمین ماه متوالی
+       https://www.youtube.com/watch?v=TLUc_qcwQEQ
+
+    18. [2026-12-05 14:04:01]
+       رییس سازمان اطلاعات خارجی بریتانیا در نشست مجمع جهانی به شعری از مولوی اشاره کرد
+       https://www.youtube.com/shorts/-hIPgqXBw5c
+
+    19. [2026-12-05 13:28:07]
+       شهران طبری: بریتانیا می‌تواند در صورت وقوع جنگی دیگر، نقشی تعیین‌کننده ایفا کند
+       https://www.youtube.com/watch?v=ZWyvZj6ppVs
+
+    20. [2026-12-05 13:22:04]
+       واکنش کاربران رسانه‌های اجتماعی به سانسور دف‌نوازی زنان در پوشش اجلاس اکو از سوی صداوسیما
+       https://www.youtube.com/watch?v=JAZILWOLMSQ
+
+    21. [2026-12-05 13:21:42]
+       چشم‌اندازی زیبا از آبشار کوهرنگ در میان برف
+       https://www.youtube.com/shorts/t0Q7dQ5r-Vc
+
+    22. [2026-12-05 12:09:53]
+       فرمانده نیروی دریایی ارتش: غافل‌گیری‌های جدید در راه است
+       https://www.youtube.com/shorts/3IPwSkOQiyU
+
+    23. [2026-12-05 11:37:26]
+       رییس سازمان اطلاعات خارجی بریتانیا: اقدامات تهران ممکن است به ازسرگیری جنگ منجر شود
+       https://www.youtube.com/shorts/WamTh-rclXA
+
+    24. [2026-12-05 11:30:10]
+       ایمان آقایاری: تمام نهادهای امنیتی جمهوری اسلامی نگران دور تازه اعتراضات در ایران هستند
+       https://www.youtube.com/watch?v=Fd_iL62aLXc
+
+    25. [2026-12-05 11:26:35]
+       تشدید فشارهای امنیتی بر خانواده‌های دادخواه در آستانه سالگرد اعتراضات دی ۱۴۰۴
+       https://www.youtube.com/watch?v=9Hwb3sXGbfI
+
+    26. [2026-12-05 11:09:18]
+       اخبار نیم‌روزی | شنبه ۱۴ آذر
+       https://www.youtube.com/watch?v=vBSHngtmwNY
+
+    27. [2026-12-05 10:21:59]
        قالیباف: در شرایط جنگ اُحد هستیم و پیروزیم
        https://www.youtube.com/shorts/ShOGw78LE7A
 
-    17. [2026-12-05 10:13:30]
+    28. [2026-12-05 10:13:30]
        ناکامی هیات جمهوری اسلامی در میانجی‌گری میان حزب‌الله و نبیه بری
        https://www.youtube.com/watch?v=Fir-Bp_0dbY
 
-    18. [2026-12-05 10:09:06]
+    29. [2026-12-05 10:09:06]
        افزایش دوباره قیمت لبنیات هم‌زمان با عبور تورم از ۹۰ درصد
        https://www.youtube.com/watch?v=QfMXVX8vuVs
 
-    19. [2026-12-05 09:36:49]
+    30. [2026-12-05 09:36:49]
        ترامپ: خلبان جنگنده اف-۱۶ نجات یافته و حالش خوب است
        https://www.youtube.com/shorts/MD7RrKpnyAE
-
-    20. [2026-12-05 08:58:30]
-       علی شیرازی: جمهوری اسلامی اعتراضات دوباره مردم را حتمی و قطعی می‌داند
-       https://www.youtube.com/watch?v=T2NBTagUnWc
-
-    21. [2026-12-05 08:57:14]
-       لیلا مروتی: سقوط جنگنده اف۱۶ می‌تواند به تشدید تنش نظامی در منطقه منجر شود
-       https://www.youtube.com/watch?v=s1YcQmn0KcE
-
-    22. [2026-12-05 07:44:18]
-       دیدار آیزنکوت با مقام‌های ارشد نظامی و امنیتی اسرائیل درباره تهدیدهای جمهوری اسلامی
-       https://www.youtube.com/watch?v=Gr0FE1eTa0Q
-
-    23. [2026-12-05 07:10:18]
-       روح‌الله رحیم‌پور: اقتصاد و معیشت مردم وجه‌المعامله سیاست‌های جمهوری اسلامی شده است
-       https://www.youtube.com/watch?v=damHG9beI7w
-
-    24. [2026-12-05 07:07:10]
-       ابهام در انتخاب جانشین آنتونیو گوترش در سازمان ملل
-       https://www.youtube.com/watch?v=mg4ZYo8hZ9Y
-
-    25. [2026-12-05 07:03:57]
-       قرار گرفتن علی خضریان، نماینده مجلس، در فهرست افراد نامطلوب جمهوری آذربایجان
-       https://www.youtube.com/watch?v=KpdaqfQCLAQ
-
-    26. [2026-12-05 04:58:05]
-       محمد قائدی: ترامپ منتظر مشخص شدن دولت اسرائیل برای حمله دوباره  به جمهوری اسلامی است
-       https://www.youtube.com/watch?v=ObrbaMJHapo
-
-    27. [2026-12-05 04:46:00]
-       اخبار بامدادی | شنبه ۱۴ آذر
-       https://www.youtube.com/watch?v=-n6ZX6_suhQ
-
-    28. [2026-12-05 04:42:06]
-       صادق بیگدلی: اعتراضات دی‌ماه ۱۴۰۴ به تهدیدی وجودی برای جمهوری اسلامی تبدیل شد
-       https://www.youtube.com/watch?v=a6btA8JQpDw
-
-    29. [2026-12-05 04:40:36]
-       ابراهیم روشندل: اگر سقوط جنگنده آمریکایی به دست ایران باشد تنش‌ها دوباره اوج می‌گیرد
-       https://www.youtube.com/watch?v=Fp2DbwF-NGg
-
-    30. [2026-12-05 04:35:15]
-       شهروند ایرانی‌ـ‌بریتانیایی اتهام همکاری با نیروی قدس سپاه را رد کرد
-       https://www.youtube.com/shorts/u48eRBbVP_g
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار نیم‌روزی | شنبه ۱۴ آذر
+       https://soundcloud.com/iranintl/5pvuqtp6p1uc
+
+    32. [Unknown]
        اخبار بامدادی | شنبه ۱۴ آذر
        https://soundcloud.com/iranintl/53uxckw1ench
 
-    32. [Unknown]
+    33. [Unknown]
        اخبار شبانگاهی | شنبه ۱۴ آذر
        https://soundcloud.com/iranintl/zemaz8yqkkuh
 
-    33. [Unknown]
+    34. [Unknown]
        ۲۴ با فرداد فرحزاد: حمایت ترامپ از حملات مجدد اسرائیل به جمهوری‌اسلامی
        https://soundcloud.com/iranintl/fh8aaevhyo8w
 
-    34. [Unknown]
+    35. [Unknown]
        اخبار عصرگاهی | جمعه ۱۳ آذر
        https://soundcloud.com/iranintl/x9r2scsimskg
 
-    35. [Unknown]
+    36. [Unknown]
        اخبار نیمروزی | جمعه ۱۳ آذر
        https://soundcloud.com/iranintl/egzvxoecjvbh
 
-    36. [Unknown]
+    37. [Unknown]
        اخبار بامدادی | جمعه ۱۳ آذر
        https://soundcloud.com/iranintl/csb8i9syba2k
 
-    37. [Unknown]
+    38. [Unknown]
        اخبار شبانگاهی | جمعه ۱۳ آذر
        https://soundcloud.com/iranintl/hwpcm5v2cs5s
 
-    38. [Unknown]
+    39. [Unknown]
        برنامه با کامبیز حسینی | تریبون آزاد پنج‌شنبه؛ این هفته جای کدام قصه در خبرها خالی بود؟
        https://soundcloud.com/iranintl/zdijcckyc6jn
 
-    39. [Unknown]
+    40. [Unknown]
        ۲۴ با فرداد فرحزاد: ترامپ: جمهوری‌اسلامی را فلج کرده‌ایم و پیروز می‌شویم
        https://soundcloud.com/iranintl/uefkveddqcqw
 
-    40. [Unknown]
+    41. [Unknown]
        دومینو: تنگ‌تر شدن محاصره در زمین و دریا
        https://soundcloud.com/iranintl/3fyuuvh77zps
 
-    41. [Unknown]
+    42. [Unknown]
        اخبار عصرگاهی | پنجشنبه ۱۲ آذر
        https://soundcloud.com/iranintl/r75v0pk6zpxr
 
-    42. [Unknown]
+    43. [Unknown]
        اخبار بامدادی | پنجشنبه ۱۲ آذر
        https://soundcloud.com/iranintl/qdfg96sxd7sv
 
-    43. [Unknown]
+    44. [Unknown]
        اخبار شبانگاهی | پنج‌شنبه ۱۲ آذر
        https://soundcloud.com/iranintl/g2s2fvf8ozwk
 
-    44. [Unknown]
+    45. [Unknown]
        سیاست با مراد ویسی: افزایش احتمال حمله سپاه به همسایگان جنوبی
        https://soundcloud.com/iranintl/ukmjz7phhl71
 
-    45. [Unknown]
+    46. [Unknown]
        برنامه با کامبیز حسینی | بعد از صد روز «طرد اقتصادی»؛ زندگی‌تان چه تغییری کرده است؟
        https://soundcloud.com/iranintl/z7fnkksrjstx
 
-    46. [Unknown]
+    47. [Unknown]
        ۲۴ با فرداد فرحزاد: وزیر دفاع اسرائیل: حمله فوری به جمهوری‌اسلامی الزامی است
        https://soundcloud.com/iranintl/qdl8vddfhhuu
 
-    47. [Unknown]
+    48. [Unknown]
        نیتراول با نیوشا صارمی: اختلاف آمریکا و اسراییل بر سر فوریت ازسرگیری جنگ با جمهوری اسلامی
        https://soundcloud.com/iranintl/slt5tlsxjedp
 
-    48. [Unknown]
+    49. [Unknown]
        اخبار عصرگاهی | چهارشنبه ۱۱ آذر
        https://soundcloud.com/iranintl/kwtk2jwvhukg
 
-    49. [Unknown]
+    50. [Unknown]
        اخبار نیمروزی | چهارشنبه ۱۱ آذر
        https://soundcloud.com/iranintl/bmyvbryz8unm
-
-    50. [Unknown]
-       اخبار بامدادی | چهارشنبه ۱۱ آذر
-       https://soundcloud.com/iranintl/xxafqaowr6rn
 
 ----------------------------------------
 
