@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-05T19:00:56.193413+00:00
-Generated (Iran): 2026-12-05T22:30:56.193427+00:00
+Generated (UTC):  2026-12-06T07:00:59.264807+00:00
+Generated (Iran): 2026-12-06T10:30:59.264825+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-05 18:00:00]
+    1. [2026-12-05 19:39:33]
+       سقوط آزاد بیت‌کوین؛ چه بر سر بزرگترین رمزارز جهان آمد؟
+       https://www.youtube.com/watch?v=cBrRyPrhmBA
+
+    2. [2026-12-05 19:31:28]
        رئیس ام آی سیکس: رفتار تهاجمی ایران به جنگ می‌انجامد - ۶۰ دقیقه شنبه ۱۴ آذر
        https://www.youtube.com/watch?v=vcBsd5l4OTE
 
-    2. [2026-12-05 17:22:22]
+    3. [2026-12-05 19:30:32]
+       فوادحسین، وزیر خارجه عراق: تا وقتی فضا جنگی است، خلع‌سلاح سخت است- گفت‌وگوی ویژه
+       https://www.youtube.com/watch?v=MEQpyy_GN_U
+
+    4. [2026-12-05 18:56:41]
+       واکنش‌ها به دف‌نوازی زنان در نشست اکو در تهران
+       https://www.youtube.com/shorts/4xaIpGMU1og
+
+    5. [2026-12-05 17:22:22]
        اعتراض به وضعیت نامناسب معیشتی افراد دارای معلولیت
        https://www.youtube.com/shorts/4PIiOEewqdI
 
-    3. [2026-12-05 17:20:13]
+    6. [2026-12-05 17:20:13]
        گفتگوی وزیرخارجه عراق با بی‌بی‌سی فارسی
        https://www.youtube.com/shorts/lI_fLXX2kqg
 
-    4. [2026-12-05 17:09:16]
+    7. [2026-12-05 17:09:16]
        سوال سناتورها از جنسن هوانگ
        https://www.youtube.com/shorts/lCA9sdhw75M
 
-    5. [2026-12-05 17:07:10]
-       جام جهان‌نما
+    8. [2026-12-05 17:07:10]
+       جام جهان‌نما؛ توضیح ضد و نقیض تهران و واشنگتن درباره سقوط جنگنده آمریکایی
        https://www.youtube.com/watch?v=50tRagFwej4
 
-    6. [2026-12-05 17:05:15]
+    9. [2026-12-05 17:05:15]
        مکالمه فارسی پزشکیان٬ رحمان و متقی در حاشیه اجلاس اکو
        https://www.youtube.com/shorts/S2-pSJXeZCo
 
-    7. [2026-12-05 16:05:15]
+    10. [2026-12-05 16:05:15]
        نگاهی به زندگی محمدجان شکوری صدسال بعد از تولد
        https://www.youtube.com/watch?v=wF7Pqw7baa8
 
-    8. [2026-12-05 15:00:41]
+    11. [2026-12-05 15:00:41]
        اخبار ساعت شش عصرـ ۱۴ آذر ۱۴۰۵- سرنگونی اف ۱۶ آمریکا نزدیک تنگه هرمز
        https://www.youtube.com/watch?v=PSr55rj9xDw
 
-    9. [2026-12-05 15:00:24]
+    12. [2026-12-05 15:00:24]
        پرگار: ظاهر شاه، توسعه تدریجی، ناکامی بر اثر کودتا؟
        https://www.youtube.com/watch?v=4aqBTsTRLlA
 
-    10. [2026-12-05 13:45:08]
+    13. [2026-12-05 13:45:08]
        روایت ملوان نجات‌یافته از کشتی غرق شده انزلی
        https://www.youtube.com/shorts/XDJlpoWdPaI
 
-    11. [2026-12-05 10:44:18]
+    14. [2026-12-05 10:44:18]
        سیلاب در پی بارش شدید باران در جنوب ایران
        https://www.youtube.com/shorts/Ran1rpZB2VM
 
-    12. [2026-12-05 10:32:05]
+    15. [2026-12-05 10:32:05]
        اجلاس اکو در تهران
        https://www.youtube.com/shorts/9p-zk3bCcFs
-
-    13. [2026-12-04 18:30:10]
-       قتل‌های زنجیره‌ای؛ «ژرفنای شب»
-       https://www.youtube.com/watch?v=YV5R9_F3dUw
-
-    14. [2026-12-04 17:55:17]
-       جام جهان‌نما
-       https://www.youtube.com/watch?v=wW1sJ0elY24
-
-    15. [2026-12-04 17:00:39]
-       کلیک؛ حل فرضیه ریمان با هوش مصنوعی
-       https://www.youtube.com/watch?v=Wa7cP3hX1g8
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-05 17:40:10]
-       تیتراول با نیوشا صارمی: ظن پنتاگون به سرنگونی اف‌ـ۱۶ به دست سپاه؛ اسرائیل در آماده‌باش نظامی
-       https://www.youtube.com/watch?v=XeAV6mupRD4
+    16. [2026-12-06 06:49:59]
+       تجمع‌های اعتراضی ایرانیان علیه جمهوری اسلامی در استکهلم وارد دوازدهمین ماه شد
+       https://www.youtube.com/watch?v=rXq6Bo1M-RQ
 
-    17. [2026-12-05 16:30:04]
-       گزارش روز با مجتبا پورمحسن: جزئیات تازه از اعضای جوخه‌های ترور جمهوری اسلامی در اروپا
-       https://www.youtube.com/watch?v=aa6rcJ3HTr8
+    17. [2026-12-06 06:25:35]
+       بازگشت «غرور و تعصب» به صفحه نمایش پس از بیش از دو قرن از انتشار رمان
+       https://www.youtube.com/watch?v=74UYN63n4Fs
 
-    18. [2026-12-05 15:37:47]
-       گفت‌وگوی ویژه با شان دورنز، مدیر مرکز پژوهش‌های مقابله با افراط‌گرایی
-       https://www.youtube.com/watch?v=lWLoGMgzuhY
+    18. [2026-12-06 06:22:36]
+       ثمانه قدرخان: حکومت در واکنش به نافرمانی مدنی زنان، دست مردان خشونت‌گر را باز گذاشته است
+       https://www.youtube.com/watch?v=HAba_ko_kjI
 
-    19. [2026-12-05 15:29:21]
-       اقتصاد و بازار: ترامپ و وضعیت بحرانی اقتصاد ایران؛ ۱۲ برابر شدن هزینه واردات کالا از چین
-       https://www.youtube.com/watch?v=I5D8jtUJWIU
+    19. [2026-12-06 06:02:45]
+       هگست: جمهوری اسلامی از نظر نظامی نابود شده و در حال خفگی اقتصادی است
+       https://www.youtube.com/shorts/D4JBaVbeItw
 
-    20. [2026-12-05 15:15:40]
-       اخبار عصرگاهی | شنبه ۱۴ آذر
-       https://www.youtube.com/watch?v=tPPBT1Zmi14
+    20. [2026-12-06 05:40:44]
+       شایان سمیعی: آمریکا می‌خواهد فرصت بازسازی را از جمهوری اسلامی بگیرد
+       https://www.youtube.com/watch?v=iSrxAMCqKvE
 
-    21. [2026-12-05 14:52:56]
-       بررسی تهدیدهای جمهوری اسلامی در نشست مجمع دوحه
-       https://www.youtube.com/watch?v=hNYjm4Wnj2s
+    21. [2026-12-06 05:00:36]
+       رقیه رضایی: سیاست‌های جمهوری اسلامی در تربیت ایدئولوژیک دانش‌آموزان شکست خورده است
+       https://www.youtube.com/watch?v=GYJazBNGFpA
 
-    22. [2026-12-05 14:39:22]
-       نمایش فیلم یک کارگردان ایرانی‌تبار در افتتاحیه هفتادوهفتمین جشنواره بین‌المللی فیلم برلین
-       https://www.youtube.com/watch?v=QnildWTZDN0
+    22. [2026-12-06 04:45:42]
+       اخبار بامدادی | یکشنبه ۱۵ آذر
+       https://www.youtube.com/watch?v=Q8wcOULBLSs
 
-    23. [2026-12-05 14:12:26]
-       ادامه تجمع‌های اعتراضی ایرانیان در استکهلم برای دوازدهمین ماه متوالی
-       https://www.youtube.com/watch?v=TLUc_qcwQEQ
+    23. [2026-12-06 04:40:09]
+       حسین قاضیان: وضعیت وخیم آموزش در ایران به کاهش سرمایه انسانی منجر خواهد شد
+       https://www.youtube.com/watch?v=zEu-byLRjgk
 
-    24. [2026-12-05 14:04:01]
-       رییس سازمان اطلاعات خارجی بریتانیا در نشست مجمع جهانی به شعری از مولوی اشاره کرد
-       https://www.youtube.com/shorts/-hIPgqXBw5c
+    24. [2026-12-06 04:28:49]
+       اردشیر زارع‌زاده: جمهوری اسلامی با قطع ارتباط زندانیان در پی جلوگیری از افشای اطلاعات است
+       https://www.youtube.com/watch?v=2QYiPnb9dU8
 
-    25. [2026-12-05 13:28:07]
-       شهران طبری: بریتانیا می‌تواند در صورت وقوع جنگی دیگر، نقشی تعیین‌کننده ایفا کند
-       https://www.youtube.com/watch?v=ZWyvZj6ppVs
+    25. [2026-12-06 04:14:38]
+       رضا عرب: مهار جمهوری اسلامی در منطقه بدون همکاری آمریکا برای اسرائیل دشوار است
+       https://www.youtube.com/watch?v=jgwLBUTys6Q
 
-    26. [2026-12-05 13:22:04]
-       واکنش کاربران رسانه‌های اجتماعی به سانسور دف‌نوازی زنان در پوشش اجلاس اکو از سوی صداوسیما
-       https://www.youtube.com/watch?v=JAZILWOLMSQ
+    26. [2026-12-05 23:03:00]
+       اخبار شبانگاهی | یکشنبه ۱۵ آذر
+       https://www.youtube.com/watch?v=BnSUY7WVFbs
 
-    27. [2026-12-05 13:21:42]
-       چشم‌اندازی زیبا از آبشار کوهرنگ در میان برف
-       https://www.youtube.com/shorts/t0Q7dQ5r-Vc
+    27. [2026-12-05 22:57:11]
+       عراقچی: گاهی ممکن است یک موشک در جنگ از کنترل خارج شود
+       https://www.youtube.com/shorts/bZZWRGPAnZ8
 
-    28. [2026-12-05 12:09:53]
-       فرمانده نیروی دریایی ارتش: غافل‌گیری‌های جدید در راه است
-       https://www.youtube.com/shorts/3IPwSkOQiyU
+    28. [2026-12-05 22:20:07]
+       محمد قائدی: پذیرش مسئولیت سرنگونی جنگنده آمریکایی می‌تواند به تشدید تنش با ترامپ منجر شود
+       https://www.youtube.com/watch?v=HWPzUEekYNA
 
-    29. [2026-12-05 11:37:26]
-       رییس سازمان اطلاعات خارجی بریتانیا: اقدامات تهران ممکن است به ازسرگیری جنگ منجر شود
-       https://www.youtube.com/shorts/WamTh-rclXA
+    29. [2026-12-05 22:10:06]
+       سیاست با مراد ویسی: ۹ ماه در مخفیگاه؛ مجتبی رهبر قایم غایب
+       https://www.youtube.com/watch?v=1X5vX7KF8f8
 
-    30. [2026-12-05 11:30:10]
-       ایمان آقایاری: تمام نهادهای امنیتی جمهوری اسلامی نگران دور تازه اعتراضات در ایران هستند
-       https://www.youtube.com/watch?v=Fd_iL62aLXc
+    30. [2026-12-05 22:05:22]
+       روایت‌های متناقض درباره سقوط جنگنده آمریکایی در نزدیکی تنگه هرمز
+       https://www.youtube.com/watch?v=Vn0Qcqi0ukA
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار بامدادی | یکشنبه ۱۵ آذر
+       https://soundcloud.com/iranintl/g01gjybnspcu
+
+    32. [Unknown]
+       اخبار شبانگاهی | یکشنبه ۱۵ آذر
+       https://soundcloud.com/iranintl/z3o7ttpqnowg
+
+    33. [Unknown]
+       سیاست با مراد ویسی: ۹ ماه در مخفیگاه؛ مجتبی رهبر قایم غایب
+       https://soundcloud.com/iranintl/bwq8cnn6uclu
+
+    34. [Unknown]
+       چشم‌انداز: نفس‌های آخر میراث خامنه‌ای در عراق، سوریه و لبنان
+       https://soundcloud.com/iranintl/bqe7kzjcbstd
+
+    35. [Unknown]
        تیتراول با نیوشا صارمی: ظن پنتاگون به سرنگونی اف‌ـ۱۶ به دست سپاه؛ اسرائیل در آماده‌باش نظامی
        https://soundcloud.com/iranintl/3v3ghkdviz0a
 
-    32. [Unknown]
+    36. [Unknown]
        اخبار عصرگاهی | شنبه ۱۴ آذر
        https://soundcloud.com/iranintl/3ltlt5vebjzx
 
-    33. [Unknown]
+    37. [Unknown]
        اخبار نیم‌روزی | شنبه ۱۴ آذر
        https://soundcloud.com/iranintl/5pvuqtp6p1uc
 
-    34. [Unknown]
+    38. [Unknown]
        اخبار بامدادی | شنبه ۱۴ آذر
        https://soundcloud.com/iranintl/53uxckw1ench
 
-    35. [Unknown]
+    39. [Unknown]
        اخبار شبانگاهی | شنبه ۱۴ آذر
        https://soundcloud.com/iranintl/zemaz8yqkkuh
 
-    36. [Unknown]
+    40. [Unknown]
        ۲۴ با فرداد فرحزاد: حمایت ترامپ از حملات مجدد اسرائیل به جمهوری‌اسلامی
        https://soundcloud.com/iranintl/fh8aaevhyo8w
 
-    37. [Unknown]
+    41. [Unknown]
        اخبار عصرگاهی | جمعه ۱۳ آذر
        https://soundcloud.com/iranintl/x9r2scsimskg
 
-    38. [Unknown]
+    42. [Unknown]
        اخبار نیمروزی | جمعه ۱۳ آذر
        https://soundcloud.com/iranintl/egzvxoecjvbh
 
-    39. [Unknown]
+    43. [Unknown]
        اخبار بامدادی | جمعه ۱۳ آذر
        https://soundcloud.com/iranintl/csb8i9syba2k
 
-    40. [Unknown]
+    44. [Unknown]
        اخبار شبانگاهی | جمعه ۱۳ آذر
        https://soundcloud.com/iranintl/hwpcm5v2cs5s
 
-    41. [Unknown]
+    45. [Unknown]
        برنامه با کامبیز حسینی | تریبون آزاد پنج‌شنبه؛ این هفته جای کدام قصه در خبرها خالی بود؟
        https://soundcloud.com/iranintl/zdijcckyc6jn
 
-    42. [Unknown]
+    46. [Unknown]
        ۲۴ با فرداد فرحزاد: ترامپ: جمهوری‌اسلامی را فلج کرده‌ایم و پیروز می‌شویم
        https://soundcloud.com/iranintl/uefkveddqcqw
 
-    43. [Unknown]
+    47. [Unknown]
        دومینو: تنگ‌تر شدن محاصره در زمین و دریا
        https://soundcloud.com/iranintl/3fyuuvh77zps
 
-    44. [Unknown]
+    48. [Unknown]
        اخبار عصرگاهی | پنجشنبه ۱۲ آذر
        https://soundcloud.com/iranintl/r75v0pk6zpxr
 
-    45. [Unknown]
+    49. [Unknown]
        اخبار بامدادی | پنجشنبه ۱۲ آذر
        https://soundcloud.com/iranintl/qdfg96sxd7sv
 
-    46. [Unknown]
+    50. [Unknown]
        اخبار شبانگاهی | پنج‌شنبه ۱۲ آذر
        https://soundcloud.com/iranintl/g2s2fvf8ozwk
-
-    47. [Unknown]
-       سیاست با مراد ویسی: افزایش احتمال حمله سپاه به همسایگان جنوبی
-       https://soundcloud.com/iranintl/ukmjz7phhl71
-
-    48. [Unknown]
-       برنامه با کامبیز حسینی | بعد از صد روز «طرد اقتصادی»؛ زندگی‌تان چه تغییری کرده است؟
-       https://soundcloud.com/iranintl/z7fnkksrjstx
-
-    49. [Unknown]
-       ۲۴ با فرداد فرحزاد: وزیر دفاع اسرائیل: حمله فوری به جمهوری‌اسلامی الزامی است
-       https://soundcloud.com/iranintl/qdl8vddfhhuu
-
-    50. [Unknown]
-       نیتراول با نیوشا صارمی: اختلاف آمریکا و اسراییل بر سر فوریت ازسرگیری جنگ با جمهوری اسلامی
-       https://soundcloud.com/iranintl/slt5tlsxjedp
 
 ----------------------------------------
 
