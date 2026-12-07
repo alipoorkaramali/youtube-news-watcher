@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-06T19:00:59.230405+00:00
-Generated (Iran): 2026-12-06T22:30:59.230423+00:00
+Generated (UTC):  2026-12-07T07:00:56.756958+00:00
+Generated (Iran): 2026-12-07T10:30:56.756977+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,7 +34,7 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-06 18:00:00]
+    1. [2026-12-06 19:32:44]
        رئیس سیا: سپاه صحنه‌گردان همه امور در ایران است - ۶۰ دقیقه یکشنبه ۱۵ آذر
        https://www.youtube.com/watch?v=BaCzffOywqY
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-06 18:06:41]
-       لحظه غرق‌شدن کشتی «مروارید دریا» در بندر انزلی
-       https://www.youtube.com/shorts/MbBeJhjYNvw
+    16. [2026-12-07 05:17:54]
+       گزارش زندانیان شیبان اهواز از شکنجه، محرومیت از آب و غذا و اقدام به خودکشی یک زندانی
+       https://www.youtube.com/watch?v=b_tBkcfLE_s
 
-    17. [2026-12-06 17:30:31]
-       تیتراول با نیوشا صارمی: اظهارات کم‌سابقه رئیس سیا: سپاه می‌تواند مجتبی خامنه‌ای را برکنار کند
-       https://www.youtube.com/watch?v=oAHP1VYxamg
+    17. [2026-12-07 05:00:38]
+       اخبار بامدادی | دوشنبه ۱۶ آذر
+       https://www.youtube.com/watch?v=KYFfz2wDuPY
 
-    18. [2026-12-06 16:32:13]
-       گزارش روز با مجتبا پورمحسن: زمان پایان صبر استراتژیک ترامپ در قبال ایران
-       https://www.youtube.com/watch?v=xG9W1szhbYo
+    18. [2026-12-07 05:00:17]
+       تشدید رقابت آمریکا و چین در آستانه جنگ سرد دوم در آسیا
+       https://www.youtube.com/watch?v=NqATtnbmxFc
 
-    19. [2026-12-06 16:03:56]
-       اقتصاد و بازار: تشدید بحران انرژی و صنعت‌زدایی در ایران؛ چند برابر شدن قیمت خوراکی‌ها
-       https://www.youtube.com/watch?v=R1-P4W6i7RM
+    19. [2026-12-07 04:57:00]
+       مهدی صارمی‌فر: رایانه‌های کوانتومی می‌توانند امنیت روش‌های رمزنگاری را به خطر بیندازند
+       https://www.youtube.com/watch?v=Zk8QcDWfRlQ
 
-    20. [2026-12-06 16:01:37]
-       علم‌الهدی: کنسرت حرام است، حتی اگر در آن دعا بخوانند
-       https://www.youtube.com/shorts/lP-VYIjaBDA
+    20. [2026-12-07 04:49:50]
+       تشکل‌های کارگری و بازنشستگان خواستار پایان سرکوب دانشجویان شدند
+       https://www.youtube.com/watch?v=icr_E50WMDM
 
-    21. [2026-12-06 15:40:33]
-       سیلاب گسترده بخش‌هایی از اکوادر را زیر آب برد
-       https://www.youtube.com/shorts/4oqWs0kiHlw
+    21. [2026-12-07 04:41:54]
+       فرزین ندیمی: نزدیکی نیروهای دوست و دشمن در تنگه هرمز شرایط عملیاتی را پیچیده کرده است
+       https://www.youtube.com/watch?v=sw6WFbCKTZE
 
-    22. [2026-12-06 15:27:33]
-       اخبار عصرگاهی | یکشنبه ۱۵ آذر
-       https://www.youtube.com/watch?v=Lu0DipwkoAE
+    22. [2026-12-07 04:30:48]
+       راهپیمایی ایرانیان ونکوور در حمایت از مردم و زندانیان سیاسی ایران
+       https://www.youtube.com/watch?v=Hv-SSUfYOhU
 
-    23. [2026-12-06 14:59:33]
-       سقوط اتوبوس شهری در ازمیر ترکیه، ۲ زخمی بر جای گذاشت
-       https://www.youtube.com/shorts/ISNDiCb8mv8
+    23. [2026-12-07 04:29:44]
+       شهرام خلدی: آیزنکوت قائل به جنگ تمام‌عیار با جمهوری اسلامی نیست
+       https://www.youtube.com/watch?v=gPeXVr-CTDY
 
-    24. [2026-12-06 14:21:55]
-       انتقاد صادق نوجوکی از پخش بدون اجازه اثرش در تلویزیون جمهوری اسلامی
-       https://www.youtube.com/watch?v=NOp34poURBs
+    24. [2026-12-07 04:28:20]
+       بررسی محدودیت‌های گسترده آمریکا بر تحقیقات رمزنگاری با هوش مصنوعی
+       https://www.youtube.com/watch?v=nKNH8313Tx0
 
-    25. [2026-12-06 13:37:09]
-       یاسین اهوازی غبیشی: مواضع کشورهای عربی در اجلاس دوحه، جمهوری اسلامی را بیشتر منزوی می‌کند
-       https://www.youtube.com/watch?v=WGbAPDX5s2A
+    25. [2026-12-06 23:58:25]
+       نبویان در جمع دانشجویان: ظاهرا بمب اتم نداریم
+       https://www.youtube.com/shorts/O_5IakkjPks
 
-    26. [2026-12-06 13:28:10]
-       علی شیرازی: آمار جمهوری اسلامی از کشته‌شدگان اعتراضات دی‌ماه سراسر دروغ و ضدونقیض است
-       https://www.youtube.com/watch?v=p_d5c13wezA
+    26. [2026-12-06 23:42:18]
+       اخبار شبانگاهی | دوشنبه ۱۶ آذر
+       https://www.youtube.com/watch?v=rnm-NlmzdiY
 
-    27. [2026-12-06 12:51:47]
-       وزیر آموزش‌وپرورش: درباره آنفلوآنزا جوسازی نکنید
-       https://www.youtube.com/shorts/uRGYS5Xl50A
+    27. [2026-12-06 23:28:10]
+       ظریف به دنبال تغییر نام خلیج فارس
+       https://www.youtube.com/shorts/UnywxqmCgVc
 
-    28. [2026-12-06 11:33:52]
-       مروری بر روزنامه‌های ایران یکشنبه ۱۵ آذر، با مجتبی هاشمی
-       https://www.youtube.com/watch?v=9DIPvs9IyzA
+    28. [2026-12-06 23:23:28]
+       واکنش خشمگینانه مردم به حرف‌های عرافچی درباره گرانی
+       https://www.youtube.com/shorts/5p2hVA4ED_w
 
-    29. [2026-12-06 11:32:25]
-       حمایت ترکیه، عربستان، مصر و پاکستان از تلاش‌ها برای کاهش تنش‌های منطقه‌ای
-       https://www.youtube.com/watch?v=uqaJweBTVLs
+    29. [2026-12-06 23:18:26]
+       اعلام تشکیل دولت از سوی آیزنکوت
+       https://www.youtube.com/shorts/m4tioRDy9lg
 
-    30. [2026-12-06 11:32:22]
-       کشته شدن رییس شاخه نظامی حماس در نوار غزه؛ نافذ صبیح در حمله هوایی ارتش اسرائیل کشته شد
-       https://www.youtube.com/watch?v=OHlGeOH7FXM
+    30. [2026-12-06 23:07:08]
+       نمایش جنگنده رادارگریز «جی‌ـ۳۵‌ای» چین برای نخستین‌بار در «ایرشو چین»
+       https://www.youtube.com/shorts/Ldy6tL_VLbs
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار بامدادی | دوشنبه ۱۶ آذر
+       https://soundcloud.com/iranintl/bnacyffz7xye
+
+    32. [Unknown]
+       اخبار شبانگاهی | دوشنبه ۱۶ آذر
+       https://soundcloud.com/iranintl/zgjxdebxjsrz
+
+    33. [Unknown]
+       سیاست با مراد ویسی: اجماع در اسرائیل برای حمله
+       https://soundcloud.com/iranintl/pas4ufrtc3tb
+
+    34. [Unknown]
+       چشم‌انداز: چرا مقامات دولت پزشکیان به سیم آخر زده‌اند؟!
+       https://soundcloud.com/iranintl/nwiqtylauzdm
+
+    35. [Unknown]
        تیتراول با نیوشا صارمی: اظهارات کم‌سابقه رئیس سیا: سپاه می‌تواند مجتبی خامنه‌ای را برکنار کند
        https://soundcloud.com/iranintl/tdtaazx7xd54
 
-    32. [Unknown]
+    36. [Unknown]
        اخبار عصرگاهی | یکشنبه ۱۵ آذر
        https://soundcloud.com/iranintl/qhgw5adzhacn
 
-    33. [Unknown]
+    37. [Unknown]
        اخبار نیمروزی | یکشنبه ۱۵ آذر
        https://soundcloud.com/iranintl/lvil5d2w1pnl
 
-    34. [Unknown]
+    38. [Unknown]
        اخبار بامدادی | یکشنبه ۱۵ آذر
        https://soundcloud.com/iranintl/g01gjybnspcu
 
-    35. [Unknown]
+    39. [Unknown]
        اخبار شبانگاهی | یکشنبه ۱۵ آذر
        https://soundcloud.com/iranintl/z3o7ttpqnowg
 
-    36. [Unknown]
+    40. [Unknown]
        سیاست با مراد ویسی: ۹ ماه در مخفیگاه؛ مجتبی رهبر قایم غایب
        https://soundcloud.com/iranintl/bwq8cnn6uclu
 
-    37. [Unknown]
+    41. [Unknown]
        چشم‌انداز: نفس‌های آخر میراث خامنه‌ای در عراق، سوریه و لبنان
        https://soundcloud.com/iranintl/bqe7kzjcbstd
 
-    38. [Unknown]
+    42. [Unknown]
        تیتراول با نیوشا صارمی: ظن پنتاگون به سرنگونی اف‌ـ۱۶ به دست سپاه؛ اسرائیل در آماده‌باش نظامی
        https://soundcloud.com/iranintl/3v3ghkdviz0a
 
-    39. [Unknown]
+    43. [Unknown]
        اخبار عصرگاهی | شنبه ۱۴ آذر
        https://soundcloud.com/iranintl/3ltlt5vebjzx
 
-    40. [Unknown]
+    44. [Unknown]
        اخبار نیم‌روزی | شنبه ۱۴ آذر
        https://soundcloud.com/iranintl/5pvuqtp6p1uc
 
-    41. [Unknown]
+    45. [Unknown]
        اخبار بامدادی | شنبه ۱۴ آذر
        https://soundcloud.com/iranintl/53uxckw1ench
 
-    42. [Unknown]
+    46. [Unknown]
        اخبار شبانگاهی | شنبه ۱۴ آذر
        https://soundcloud.com/iranintl/zemaz8yqkkuh
 
-    43. [Unknown]
+    47. [Unknown]
        ۲۴ با فرداد فرحزاد: حمایت ترامپ از حملات مجدد اسرائیل به جمهوری‌اسلامی
        https://soundcloud.com/iranintl/fh8aaevhyo8w
 
-    44. [Unknown]
+    48. [Unknown]
        اخبار عصرگاهی | جمعه ۱۳ آذر
        https://soundcloud.com/iranintl/x9r2scsimskg
 
-    45. [Unknown]
+    49. [Unknown]
        اخبار نیمروزی | جمعه ۱۳ آذر
        https://soundcloud.com/iranintl/egzvxoecjvbh
 
-    46. [Unknown]
+    50. [Unknown]
        اخبار بامدادی | جمعه ۱۳ آذر
        https://soundcloud.com/iranintl/csb8i9syba2k
-
-    47. [Unknown]
-       اخبار شبانگاهی | جمعه ۱۳ آذر
-       https://soundcloud.com/iranintl/hwpcm5v2cs5s
-
-    48. [Unknown]
-       برنامه با کامبیز حسینی | تریبون آزاد پنج‌شنبه؛ این هفته جای کدام قصه در خبرها خالی بود؟
-       https://soundcloud.com/iranintl/zdijcckyc6jn
-
-    49. [Unknown]
-       ۲۴ با فرداد فرحزاد: ترامپ: جمهوری‌اسلامی را فلج کرده‌ایم و پیروز می‌شویم
-       https://soundcloud.com/iranintl/uefkveddqcqw
-
-    50. [Unknown]
-       دومینو: تنگ‌تر شدن محاصره در زمین و دریا
-       https://soundcloud.com/iranintl/3fyuuvh77zps
 
 ----------------------------------------
 
