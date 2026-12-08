@@ -2,3 +2,4 @@
 2026-12-08T07:00:52.144304+00:00 | soundcloud | اخبار بامدادی | سه‌شنبه ۱۷ آذر | 0 minutes ago | SKIP_DEDUP(youtube) | https://soundcloud.com/iranintl/bpcuvej74bpl
 2026-12-08T11:30:46.689249+00:00 | youtube | اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر | 41 minutes ago | https://www.youtube.com/watch?v=3wG9erJcLnA
 2026-12-08T15:15:44.606568+00:00 | youtube | اخبار ساعت شش عصر | 15 minutes ago | https://www.youtube.com/watch?v=5q82JC2cSDM
+2026-12-08T15:30:45.498125+00:00 | soundcloud | اخبار شبانگاهی سه‌شنبه ۱۷ آذر | 0 minutes ago | https://soundcloud.com/iranintl/7gckizbsyxrb
