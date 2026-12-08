@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-08T11:01:12.809263+00:00
-Generated (Iran): 2026-12-08T14:31:12.809278+00:00
+Generated (UTC):  2026-12-08T15:01:02.252961+00:00
+Generated (Iran): 2026-12-08T18:31:02.252977+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-07 19:37:02]
+    1. [2026-12-08 11:37:45]
+       پخش زنده نشست مطبوعاتی وزیر خزانه‌داری آمریکا، درباره برنامه «طرد اقتصادی» ایران
+       https://www.youtube.com/watch?v=6P5I-W7rTJM
+
+    2. [2026-12-08 15:00:42]
+       اخبار ساعت شش عصر
+       https://www.youtube.com/watch?v=5q82JC2cSDM
+
+    3. [2026-12-08 14:50:30]
+       سرخط خبرها، سه‌شنبه ۱۷ آذر ۱۴۰۵
+       https://www.youtube.com/shorts/8pcbXTZ43D4
+
+    4. [2026-12-08 11:47:37]
+       لحظه انفجار در شهر زرنج، مرکز ولایت نیمروز افغانستان
+       https://www.youtube.com/shorts/lGpf3GcWKJU
+
+    5. [2026-12-07 19:37:02]
        اعتراضات روز دانشجو در دانشگاه امیرکبیر
        https://www.youtube.com/shorts/uK7DsplebaU
 
-    2. [2026-12-07 19:35:28]
+    6. [2026-12-07 19:35:28]
        جواد ظریف در دوحه درباره خلیج فارس چه گفت؟
        https://www.youtube.com/shorts/J5nT9KQt0kQ
 
-    3. [2026-12-07 19:30:48]
+    7. [2026-12-07 19:30:48]
        آیزنکوت در یک قدمی نخست‌وزیری اسرائیل؛ پایان زندگی سیاسی نتانیاهو؟ ۶۰ دقیقه دوشنبه ۱۶ آذر
        https://www.youtube.com/watch?v=APgbaRdBb4s
 
-    4. [2026-12-07 17:23:19]
+    8. [2026-12-07 17:23:19]
        طرح تازه بانک مرکزی برای دلارهای خانگی؛ جام جهان‌نما دوشنبه ۱۶ آذر
        https://www.youtube.com/watch?v=OfJzFmpaUII
 
-    5. [2026-12-07 15:09:40]
+    9. [2026-12-07 15:09:40]
        سرخط خبرها، دوشنبه ۱۶ آذر ۱۴۰۵
        https://www.youtube.com/shorts/pHjqFTYbuqA
 
-    6. [2026-12-07 15:01:34]
+    10. [2026-12-07 15:01:34]
        پیشنهاد عراق برای تشکیل تیمی از وزرای خارجه منطقه؛ اخبار ساعت شش عصر دوشنبه ۱۶ آذر
        https://www.youtube.com/watch?v=DI71k4-otQE
 
-    7. [2026-12-07 14:16:33]
+    11. [2026-12-07 14:16:33]
        سلفی کل و بزهای وحشی در ارتفاعات برفی سوادکوه
        https://www.youtube.com/shorts/G3zSWJstYoU
 
-    8. [2026-12-07 13:16:45]
+    12. [2026-12-07 13:16:45]
        سیل در پرتغال بیش از «۲ میلیون یورو» خسارت زد
        https://www.youtube.com/shorts/IcY9rQfBOK8
 
-    9. [2026-12-07 10:04:08]
+    13. [2026-12-07 10:04:08]
        اصابت پهپاد به نزدیکی تجمعی در کنار یک درخت کریسمس در اوکراین
        https://www.youtube.com/shorts/TW0ucjlwg50
 
-    10. [2026-12-07 09:53:20]
+    14. [2026-12-07 09:53:20]
        سه نفر بر اثر فرونشست زمین در ترکیه مصدوم شدند
        https://www.youtube.com/shorts/NUpGa_16tHA
 
-    11. [2026-12-06 19:32:44]
+    15. [2026-12-06 19:32:44]
        رئیس سیا: سپاه صحنه‌گردان همه امور در ایران است - ۶۰ دقیقه یکشنبه ۱۵ آذر
        https://www.youtube.com/watch?v=BaCzffOywqY
-
-    12. [2026-12-06 18:40:25]
-       گواهینامه موتورسیکلت برای زنان همراه با شروط و محدودیت؛ جام جهان‌نما یکشنبه ۱۵ آذر
-       https://www.youtube.com/watch?v=ijuDr4PaoG4
-
-    13. [2026-12-06 17:00:33]
-       به‌روز؛ شاعر و شیرینی و خوشحال‌ترین آدم دنیا
-       https://www.youtube.com/watch?v=nX4FD9KVjV4
-
-    14. [2026-12-06 16:00:29]
-       پادکست هوش مصنوعی: آینده ضربدر هوشواره
-       https://www.youtube.com/watch?v=aWYARzUEAro
-
-    15. [2026-12-06 15:01:34]
-       تیم ملی نجات غریق زنان ایران  با کسب مدال طلا و قهرمانی جهان تاریخ ساز شد
-       https://www.youtube.com/shorts/D2HsuyG0rX0
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-08 10:46:04]
+    16. [2026-12-08 14:42:58]
+       فروغ کنعانی: هدف جمهوری اسلامی به فراموشی سپردن جاویدنامان است
+       https://www.youtube.com/watch?v=6GsNKgzCsPs
+
+    17. [2026-12-08 14:42:31]
+       پیش‌نویس پنتاگون برای توقف حمایت نظامی از اوکراین و خروج نیروهای آمریکایی از اروپا
+       https://www.youtube.com/watch?v=80KaWcvSxyM
+
+    18. [2026-12-08 14:38:19]
+       صورت‌حساب چند میلیارد دلاری تهران برای دمشق
+       https://www.youtube.com/watch?v=hxk2K9yR_Ag
+
+    19. [2026-12-08 14:25:19]
+       سوریه دومین سالگرد سقوط بشار اسد را با جشن‌های مردمی برگزار کرد
+       https://www.youtube.com/watch?v=smxDo9W8eFw
+
+    20. [2026-12-08 13:44:14]
+       ونس: با وجود افزایش خطر در تنگه هرمز، آمریکا قصد بازگشت به جنگ را ندارد
+       https://www.youtube.com/shorts/XfHVc86iPKQ
+
+    21. [2026-12-08 13:26:54]
+       بارزانی به ایران‌اینترنشنال: با عراقچی درباره اختلافات اربیل و بغداد گفت‌وگو می‌کنیم
+       https://www.youtube.com/watch?v=HoRY5lThXWs
+
+    22. [2026-12-08 13:11:48]
+       تشدید فشارهای امنیتی بر خانواده‌های جاویدنامان در آستانه سالگرد کشتار معترضان دی‌ماه
+       https://www.youtube.com/watch?v=AJ-9TmRGqco
+
+    23. [2026-12-08 12:10:18]
+       هزینه ۵۹۰ هزار یورویی آلمان برای نگهداری املاک مرکز اسلامی هامبورگ
+       https://www.youtube.com/watch?v=8Mag-W1uhLQ
+
+    24. [2026-12-08 11:51:14]
+       آتش‌سوزی در کارگاه تولید کیف و کفش در تهران
+       https://www.youtube.com/shorts/AdpmX_tS6Tk
+
+    25. [2026-12-08 11:18:58]
+       مروری بر روزنامه‌های ایران سه‌شنبه ۱۷ آذر، با مجتبی هاشمی
+       https://www.youtube.com/watch?v=RcjPInT2zYs
+
+    26. [2026-12-08 11:06:21]
+       واکنش کاربران ایرانی به سفر رسانه‌ای دیپلمات پیشین بریتانیا به ایران
+       https://www.youtube.com/watch?v=zJmjcWwfqww
+
+    27. [2026-12-08 10:49:34]
+       اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
+       https://www.youtube.com/watch?v=3wG9erJcLnA
+
+    28. [2026-12-08 10:46:04]
        عراقچی در گفت‌وگو با تاکر کارلسون از طرح تهران برای پایان جنگ خبر داد
        https://www.youtube.com/watch?v=S5gY422OwiA
 
-    17. [2026-12-08 10:36:15]
+    29. [2026-12-08 10:36:15]
        محمدجواد اکبرین: بازگشت روابط ایران و سوریه بدون تغییر جمهوری اسلامی بعید است
        https://www.youtube.com/watch?v=_Swk1RL5hdw
 
-    18. [2026-12-08 10:17:28]
+    30. [2026-12-08 10:17:28]
        آیزنکوت برای تشکیل دولت جدید اسرائیل هفت روز فرصت دارد
        https://www.youtube.com/watch?v=YfChQFf7dBQ
-
-    19. [2026-12-08 10:15:16]
-       قالیباف: آمریکا را در میدان جنگ شکست دادیم
-       https://www.youtube.com/shorts/ig51gFODql0
-
-    20. [2026-12-08 10:08:06]
-       علی‌حسین قاضی‌زاده: آمریکا در پی نابودی زیرساخت‌های دور زدن تحریم‌های جمهوری اسلامی است
-       https://www.youtube.com/watch?v=YsD12NHU4YU
-
-    21. [2026-12-08 09:27:40]
-       زلنسکی از کمک‌های تازه نظامی و مالی بریتانیا و هلند به اوکراین خبر داد
-       https://www.youtube.com/watch?v=h9e20HRwWjw
-
-    22. [2026-12-08 09:25:10]
-       اهورا محمودی، جوان ۲۷ ساله، پس از ضرب‌وجرح در پایگاه پلیس سنندج جان باخت
-       https://www.youtube.com/watch?v=gcAnswuPVUM
-
-    23. [2026-12-08 09:22:52]
-       حسین آقایی: دولت ترامپ با نپرداختن هزینه تغییر رژیم، فرصت راهبردی خود را از دست داد
-       https://www.youtube.com/watch?v=LFJVg4c7EKc
-
-    24. [2026-12-08 09:16:29]
-       بریتانیا در شورای امنیت: آژانس بیش از ۱۸ ماه است بر ذخایر اورانیوم ایران نظارت مستمر ندارد
-       https://www.youtube.com/watch?v=820N9dX39vw
-
-    25. [2026-12-08 08:30:05]
-       سخنگوی سپاه پاسداران: منتظر اشتباه دشمن هستیم
-       https://www.youtube.com/shorts/587_vuScc8c
-
-    26. [2026-12-08 08:11:24]
-       نشست شورای امنیت با محوریت برنامه هسته‌ای جمهوری اسلامی و اجرای تحریم‌ها
-       https://www.youtube.com/watch?v=dVA_mrqlABA
-
-    27. [2026-12-08 08:06:14]
-       ترامپ: جمهوری اسلامی به پایان راه رسیده و آمریکا نیازی به تعامل با آن ندارد
-       https://www.youtube.com/shorts/PPBgcRwsJE8
-
-    28. [2026-12-08 07:17:29]
-       حسین علیزاده: اختلاف شورای امنیت درباره تحریم‌های ایران، این شورا را به بن‌بست رسانده است
-       https://www.youtube.com/watch?v=R7EYBEo2njE
-
-    29. [2026-12-08 07:13:12]
-       روح‌الله رحیم‌پور: تهران برای ورود به مذاکره باید ابتدا امتیاز بدهد
-       https://www.youtube.com/watch?v=nBnKtF_cKaQ
-
-    30. [2026-12-08 05:24:28]
-       بهروز اسدی خواستار تحقیق آلمان درباره شبکه تهدید مخالفان جمهوری اسلامی شد
-       https://www.youtube.com/watch?v=vSy0qYECOpw
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
+       https://soundcloud.com/iranintl/rn2utxvxghfd
+
+    32. [Unknown]
        اخبار بامدادی | سه‌شنبه ۱۷ آذر
        https://soundcloud.com/iranintl/bpcuvej74bpl
 
-    32. [Unknown]
+    33. [Unknown]
        اخبار شبانگاهی سه‌شنبه ۱۷ آذر
        https://soundcloud.com/iranintl/7gckizbsyxrb
 
-    33. [Unknown]
+    34. [Unknown]
        برنامه با کامبیز حسینی | دانشجوی ایرانی چه آینده‌ای دارد؟
        https://soundcloud.com/iranintl/naxzgfljgwwr
 
-    34. [Unknown]
+    35. [Unknown]
        سیاست با مراد ویسی: چراغ سبز آیزنکوت به حمله مشترک آمریکا و اسرائیل
        https://soundcloud.com/iranintl/vtgncjfrpvky
 
-    35. [Unknown]
+    36. [Unknown]
        چشم‌انداز: دولت جدید اسرائیل و حمله دقیقه ۹۰ نتانیاهو به ایران
        https://soundcloud.com/iranintl/xzi9els8inqp
 
-    36. [Unknown]
+    37. [Unknown]
        ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از حمله نظامی به جمهوری اسلامی
        https://soundcloud.com/iranintl/anx2vsnwqjxz
 
-    37. [Unknown]
+    38. [Unknown]
        تیتراول با نیوشا صارمی: حمایت قاطع آیزنکوت از حمله جدید به ایران؛ بازگشت اعتراضات به دانشگاه
        https://soundcloud.com/iranintl/ddehqqnzuviz
 
-    38. [Unknown]
+    39. [Unknown]
        اخبار عصرگاهی | دوشنبه ۱۶ آذر
        https://soundcloud.com/iranintl/mgsfzshnnxzy
 
-    39. [Unknown]
+    40. [Unknown]
        اخبار نیم‌روزی | دوشنبه ۱۶ آذر
        https://soundcloud.com/iranintl/rwhut2xvdcof
 
-    40. [Unknown]
+    41. [Unknown]
        اخبار بامدادی | دوشنبه ۱۶ آذر
        https://soundcloud.com/iranintl/bnacyffz7xye
 
-    41. [Unknown]
+    42. [Unknown]
        اخبار شبانگاهی | دوشنبه ۱۶ آذر
        https://soundcloud.com/iranintl/zgjxdebxjsrz
 
-    42. [Unknown]
+    43. [Unknown]
        سیاست با مراد ویسی: اجماع در اسرائیل برای حمله
        https://soundcloud.com/iranintl/pas4ufrtc3tb
 
-    43. [Unknown]
+    44. [Unknown]
        چشم‌انداز: چرا مقامات دولت پزشکیان به سیم آخر زده‌اند؟!
        https://soundcloud.com/iranintl/nwiqtylauzdm
 
-    44. [Unknown]
+    45. [Unknown]
        تیتراول با نیوشا صارمی: اظهارات کم‌سابقه رئیس سیا: سپاه می‌تواند مجتبی خامنه‌ای را برکنار کند
        https://soundcloud.com/iranintl/tdtaazx7xd54
 
-    45. [Unknown]
+    46. [Unknown]
        اخبار عصرگاهی | یکشنبه ۱۵ آذر
        https://soundcloud.com/iranintl/qhgw5adzhacn
 
-    46. [Unknown]
+    47. [Unknown]
        اخبار نیمروزی | یکشنبه ۱۵ آذر
        https://soundcloud.com/iranintl/lvil5d2w1pnl
 
-    47. [Unknown]
+    48. [Unknown]
        اخبار بامدادی | یکشنبه ۱۵ آذر
        https://soundcloud.com/iranintl/g01gjybnspcu
 
-    48. [Unknown]
+    49. [Unknown]
        اخبار شبانگاهی | یکشنبه ۱۵ آذر
        https://soundcloud.com/iranintl/z3o7ttpqnowg
 
-    49. [Unknown]
+    50. [Unknown]
        سیاست با مراد ویسی: ۹ ماه در مخفیگاه؛ مجتبی رهبر قایم غایب
        https://soundcloud.com/iranintl/bwq8cnn6uclu
-
-    50. [Unknown]
-       چشم‌انداز: نفس‌های آخر میراث خامنه‌ای در عراق، سوریه و لبنان
-       https://soundcloud.com/iranintl/bqe7kzjcbstd
 
 ----------------------------------------
 
