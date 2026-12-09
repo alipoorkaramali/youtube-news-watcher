@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-09T11:00:59.827421+00:00
-Generated (Iran): 2026-12-09T14:30:59.827437+00:00
+Generated (UTC):  2026-12-09T15:01:07.857965+00:00
+Generated (Iran): 2026-12-09T18:31:07.857984+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-09 07:55:50]
+    1. [2026-12-09 15:00:18]
+       اخبار ساعت شش عصر
+       https://www.youtube.com/watch?v=K8OIQ3Ukh_k
+
+    2. [2026-12-09 13:01:07]
+       هشدار درباره خطر سقوط تخته‌سنگی ۲۰ تنی در دربند
+       https://www.youtube.com/shorts/37laxFsnz0w
+
+    3. [2026-12-09 07:55:50]
        وزیر دارایی آمریکا، ایران را به «کشتی در حال غرق شدن» تشبیه کرد
        https://www.youtube.com/shorts/37-2ND8YBLA
 
-    2. [2026-12-09 07:53:36]
+    4. [2026-12-09 07:53:36]
        چرا نسخه دیگری از هری پاتر در راه است؟
        https://www.youtube.com/shorts/8ancFkwV0TA
 
-    3. [2026-12-08 19:31:05]
+    5. [2026-12-08 19:31:05]
        بسنت: ایران دچار فروپاشی اقتصادی شده - ۶۰ دقیقه سه‌شنبه ۱۷ آذر
        https://www.youtube.com/watch?v=eXF_LWSbDhQ
 
-    4. [2026-12-08 19:30:31]
+    6. [2026-12-08 19:30:31]
        به‌روز؛ شاعر و شیرینی
        https://www.youtube.com/watch?v=jcHl7pwv130
 
-    5. [2026-12-08 18:03:06]
+    7. [2026-12-08 18:03:06]
        آیا گره تهران در بغداد باز می‌شود؟ صفحه ۲
        https://www.youtube.com/watch?v=0m-2U3o-zPk
 
-    6. [2026-12-08 17:27:00]
+    8. [2026-12-08 17:27:00]
        سخنان قالیباف درباره جنگ و مذاکرات
        https://www.youtube.com/shorts/sxgASKTYYQk
 
-    7. [2026-12-08 17:24:29]
+    9. [2026-12-08 17:24:29]
        مردانی که به‌طور «اتفاقی» سرنگونی حکومت اسد را از تلویزیون اعلام کردند
        https://www.youtube.com/shorts/dMXr3zbtUPg
 
-    8. [2026-12-08 17:02:28]
+    10. [2026-12-08 17:02:28]
        تهدید تازه آمریکا درباره «روزهای سیاه اقتصاد ایران»؛ جام جهان‌نما سه شنبه ۱۷ آذر ۱۴۰۵
        https://www.youtube.com/watch?v=SoWs2TulQUc
 
-    9. [2026-12-08 16:30:14]
+    11. [2026-12-08 16:30:14]
        آندریاس کریگ: روابط شبکه قدرت در ایران افقی شده و رهبر نمی تواند به سپاه دیکته کند - به عبارت دیگر
        https://www.youtube.com/watch?v=6bqErvCEGBE
 
-    10. [2026-12-08 15:08:59]
+    12. [2026-12-08 15:08:59]
        نشست مطبوعاتی اسکات بسنت، وزیر خزانه‌داری آمریکا، درباره برنامه «طرد اقتصادی» ایران
        https://www.youtube.com/watch?v=6P5I-W7rTJM
 
-    11. [2026-12-08 15:00:42]
+    13. [2026-12-08 15:00:42]
        نشست مطبوعاتی اسکات بسنت درباره برنامه «طرد اقتصادی» ایران - اخبار ساعت شش عصر- سه‌شنبه ۱۷ آذر
        https://www.youtube.com/watch?v=5q82JC2cSDM
 
-    12. [2026-12-08 14:50:30]
+    14. [2026-12-08 14:50:30]
        سرخط خبرها، سه‌شنبه ۱۷ آذر ۱۴۰۵
        https://www.youtube.com/shorts/8pcbXTZ43D4
 
-    13. [2026-12-08 11:47:37]
+    15. [2026-12-08 11:47:37]
        لحظه انفجار در شهر زرنج، مرکز ولایت نیمروز افغانستان
        https://www.youtube.com/shorts/lGpf3GcWKJU
-
-    14. [2026-12-07 19:37:02]
-       اعتراضات روز دانشجو در دانشگاه امیرکبیر
-       https://www.youtube.com/shorts/uK7DsplebaU
-
-    15. [2026-12-07 19:35:28]
-       جواد ظریف در دوحه درباره خلیج فارس چه گفت؟
-       https://www.youtube.com/shorts/J5nT9KQt0kQ
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-09 10:18:44]
+    16. [2026-12-09 14:37:30]
+       تداوم تمایل سرمایه‌گذاران بین‌المللی به کشورهای خلیج فارس با وجود جنگ ایران
+       https://www.youtube.com/watch?v=IEfLM1U4Joo
+
+    17. [2026-12-09 14:14:58]
+       ادامه اختلال در تامین آرد و نان در برخی مناطق ایران
+       https://www.youtube.com/watch?v=LGjIP0z51FA
+
+    18. [2026-12-09 14:01:24]
+       پوتین خواستار ادامه حملات به زیرساخت‌های نظامی اوکراین شد
+       https://www.youtube.com/watch?v=9t0o5rJ1cGg
+
+    19. [2026-12-09 13:15:17]
+       ترکیه حملات حوثی‌ها به عربستان سعودی و هدف قرار گرفتن کشتی حامل گاز قطر را محکوم کرد
+       https://www.youtube.com/watch?v=e-BnUjNImNM
+
+    20. [2026-12-09 13:08:37]
+       کمبود منابع مالی حزب‌الله هم‌زمان با تداوم اعتراض‌ها علیه دولت لبنان
+       https://www.youtube.com/watch?v=BcxLVc2CdQI
+
+    21. [2026-12-09 12:41:18]
+       دن جارویس، وزیر امنیت بریتانیا: عوامل جمهوری اسلامی به تجهیزات صنعتی در جهان حمله سایبری کردند
+       https://www.youtube.com/shorts/S7Ll8LtkzCA
+
+    22. [2026-12-09 12:17:46]
+       ریزش بخشی از کوه در منطقه دربند تهران
+       https://www.youtube.com/shorts/OndAjGQHa44
+
+    23. [2026-12-09 12:03:08]
+       مروری بر روزنامه‌های ایران چهارشنبه ۱۸ آذر، با مجتبی هاشمی
+       https://www.youtube.com/watch?v=1PMXjj2Seq0
+
+    24. [2026-12-09 11:43:32]
+       برج کینگدام در ریاض هدف حمله حوثی‌ها قرار گرفت
+       https://www.youtube.com/shorts/eWTbiVxJ3LU
+
+    25. [2026-12-09 11:16:37]
+       علی حسین قاضی‌زاده: جمهوری اسلامی بعید است از نفوذ خود در عراق دست بکشد
+       https://www.youtube.com/watch?v=rTT19wCe_Sk
+
+    26. [2026-12-09 11:03:07]
+       اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
+       https://www.youtube.com/watch?v=P5pT4xfgOvs
+
+    27. [2026-12-09 10:18:44]
        تغییر مسیر پروازهای جهانی برای دور زدن حریم هوایی محدودشده خاورمیانه
        https://www.youtube.com/watch?v=S4ao5zfqBck
 
-    17. [2026-12-09 10:12:49]
+    28. [2026-12-09 10:12:49]
        عراقچی: وضعیت نه جنگ و نه صلح باید تمام شود
        https://www.youtube.com/shorts/SU7Z8XAIQUc
 
-    18. [2026-12-09 09:55:08]
+    29. [2026-12-09 09:55:08]
        احضار سفیر جمهوری اسلامی در لندن در پی اتهام جاسوسی به یک شهروند ایرانی-بریتانیایی
        https://www.youtube.com/watch?v=D-8FSuPIvKE
 
-    19. [2026-12-09 09:37:23]
+    30. [2026-12-09 09:37:23]
        حمله موشکی حوثی‌ها به برجی در ریاض
        https://www.youtube.com/shorts/L8-nby8qfeA
-
-    20. [2026-12-09 09:32:30]
-       دیدار وزیران خارجه عراق و جمهوری اسلامی؛ استقبال عراقچی از میانجیگری بغداد در مذاکرات صلح
-       https://www.youtube.com/watch?v=Oj7FCF25Zb4
-
-    21. [2026-12-09 09:20:53]
-       محمدجواد اکبرین: حزب‌الله با اعمال قانون دولت لبنان علیه فعالیت‌های غیرقانونی مخالف است
-       https://www.youtube.com/watch?v=stFuWdlnZOA
-
-    22. [2026-12-09 09:17:35]
-       حسین آقایی: هدف نهایی آمریکا از تشدید فشار اقتصادی بر جمهوری اسلامی روشن نیست
-       https://www.youtube.com/watch?v=oHzRAbi6z0A
-
-    23. [2026-12-09 08:57:53]
-       نارضایتی حزب‌الله از کمک‌های مالی جمهوری اسلامی
-       https://www.youtube.com/watch?v=v4l1hKjUnuo
-
-    24. [2026-12-09 08:53:50]
-       روایت مخاطبان ایران‌اینترنشنال از پیامدهای تعطیلی‌های سراسری در ایران
-       https://www.youtube.com/watch?v=Wy_EWSOs40k
-
-    25. [2026-12-09 08:43:45]
-       هواداران حزب‌الله با آتش زدن لاستیک‌ها خیابان‌های بیروت را بستند
-       https://www.youtube.com/shorts/Q0b9_KSmxlo
-
-    26. [2026-12-09 07:19:36]
-       یک روز تا مراسم اهدای جوایز نوبل ۲۰۲۶
-       https://www.youtube.com/watch?v=c70oMKboiIk
-
-    27. [2026-12-09 07:16:00]
-       طالبان از حمله هوایی به مرکز اطلاعات ارتش پاکستان خبر داد
-       https://www.youtube.com/watch?v=5acu8rosMxQ
-
-    28. [2026-12-09 07:11:51]
-       فراخوان حزب‌الله برای اعتصاب و تظاهرات سراسری در لبنان
-       https://www.youtube.com/watch?v=9TjqbxyU5gg
-
-    29. [2026-12-09 06:06:45]
-       روح‌الله رحیم‌پور: راهبرد کلان آمریکا در قبال جمهوری اسلامی از فشار به فرسایش تغییر کرد
-       https://www.youtube.com/watch?v=M4ce8vVJvLQ
-
-    30. [2026-12-09 05:07:01]
-       اخبار بامدادی | چهارشنبه ۱۸ آذر
-       https://www.youtube.com/watch?v=snyZDPkkfHA
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
+       https://soundcloud.com/iranintl/wa3dhmsymn9v
+
+    32. [Unknown]
        اخبار بامدادی | چهارشنبه ۱۸ آذر
        https://soundcloud.com/iranintl/scyhccw9v8ag
 
-    32. [Unknown]
+    33. [Unknown]
        اخبار شبانگاهی | چهارشنبه ۱۸ آذر
        https://soundcloud.com/iranintl/5xjvayr7mbmd
 
-    33. [Unknown]
+    34. [Unknown]
        سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
        https://soundcloud.com/iranintl/fyccvpx00fju
 
-    34. [Unknown]
+    35. [Unknown]
        برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
        https://soundcloud.com/iranintl/fgrhsgnybldr
 
-    35. [Unknown]
+    36. [Unknown]
        ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی
        https://soundcloud.com/iranintl/5ueyrdmovba9
 
-    36. [Unknown]
+    37. [Unknown]
        چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
        https://soundcloud.com/iranintl/ssocq4qbpdio
 
-    37. [Unknown]
+    38. [Unknown]
        تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
        https://soundcloud.com/iranintl/fc15gwwzwxjz
 
-    38. [Unknown]
+    39. [Unknown]
        اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
        https://soundcloud.com/iranintl/uglyydaexdgr
 
-    39. [Unknown]
+    40. [Unknown]
        اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
        https://soundcloud.com/iranintl/rn2utxvxghfd
 
-    40. [Unknown]
+    41. [Unknown]
        اخبار بامدادی | سه‌شنبه ۱۷ آذر
        https://soundcloud.com/iranintl/bpcuvej74bpl
 
-    41. [Unknown]
+    42. [Unknown]
        اخبار شبانگاهی سه‌شنبه ۱۷ آذر
        https://soundcloud.com/iranintl/7gckizbsyxrb
 
-    42. [Unknown]
+    43. [Unknown]
        برنامه با کامبیز حسینی | دانشجوی ایرانی چه آینده‌ای دارد؟
        https://soundcloud.com/iranintl/naxzgfljgwwr
 
-    43. [Unknown]
+    44. [Unknown]
        سیاست با مراد ویسی: چراغ سبز آیزنکوت به حمله مشترک آمریکا و اسرائیل
        https://soundcloud.com/iranintl/vtgncjfrpvky
 
-    44. [Unknown]
+    45. [Unknown]
        چشم‌انداز: دولت جدید اسرائیل و حمله دقیقه ۹۰ نتانیاهو به ایران
        https://soundcloud.com/iranintl/xzi9els8inqp
 
-    45. [Unknown]
+    46. [Unknown]
        ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از حمله نظامی به جمهوری اسلامی
        https://soundcloud.com/iranintl/anx2vsnwqjxz
 
-    46. [Unknown]
+    47. [Unknown]
        تیتراول با نیوشا صارمی: حمایت قاطع آیزنکوت از حمله جدید به ایران؛ بازگشت اعتراضات به دانشگاه
        https://soundcloud.com/iranintl/ddehqqnzuviz
 
-    47. [Unknown]
+    48. [Unknown]
        اخبار عصرگاهی | دوشنبه ۱۶ آذر
        https://soundcloud.com/iranintl/mgsfzshnnxzy
 
-    48. [Unknown]
+    49. [Unknown]
        اخبار نیم‌روزی | دوشنبه ۱۶ آذر
        https://soundcloud.com/iranintl/rwhut2xvdcof
 
-    49. [Unknown]
+    50. [Unknown]
        اخبار بامدادی | دوشنبه ۱۶ آذر
        https://soundcloud.com/iranintl/bnacyffz7xye
-
-    50. [Unknown]
-       اخبار شبانگاهی | دوشنبه ۱۶ آذر
-       https://soundcloud.com/iranintl/zgjxdebxjsrz
 
 ----------------------------------------
 
