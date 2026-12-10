@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-10T15:01:05.537440+00:00
-Generated (Iran): 2026-12-10T18:31:05.537459+00:00
+Generated (UTC):  2026-12-10T19:00:59.458287+00:00
+Generated (Iran): 2026-12-10T22:30:59.458301+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-10 15:00:25]
-       اخبار ساعت شش عصر
+    1. [2026-12-10 18:30:34]
+       تعطیلی سراسری در ایران؛ چالش‌های ریاض در برابر حملات حوثی‌های یمن و بیشتر: خبرنگاران
+       https://www.youtube.com/watch?v=aHqTmh8b0ZY
+
+    2. [2026-12-10 16:30:00]
+       روز دانشجو، ۱۶ آذر؛ جمعی از دانشجویان دانشگاه تهران: مقام‌ها را در دانشگاه نمی‌پذیریم . صفحه ۲
+       https://www.youtube.com/watch?v=S5vNsx5yfu8
+
+    3. [2026-12-10 16:00:00]
+       جام جهان‌نما
+       https://www.youtube.com/watch?v=7RFD1cRl0OE
+
+    4. [2026-12-10 16:00:33]
+       رنگآهنگ: گفت‌وگو با روزبه اسفندارمز، دنیای موسیقی نامیتو و یادی از وحید صابری
+       https://www.youtube.com/watch?v=3jk04dgHrdU
+
+    5. [2026-12-10 15:46:56]
+       برخورد صاعقه‌ها با آسمان خراش در استرالیا
+       https://www.youtube.com/shorts/Vhx1zVR7nAY
+
+    6. [2026-12-10 15:00:25]
+       اخبار ساعت شش عصر- پنج‌شنبه ۱۹ آذر- دولت جدید نتانیاهو
        https://www.youtube.com/watch?v=VMhMu2g7zRY
 
-    2. [2026-12-10 14:50:54]
+    7. [2026-12-10 14:50:54]
        «من، مریم، بچه‌ها و ۲۶ نفر دیگر»
        https://www.youtube.com/shorts/mKekL6RVqIU
 
-    3. [2026-12-10 12:21:09]
+    8. [2026-12-10 12:21:09]
        ماجرای قلیان کشیدن سفیر پیشین بریتانیا در بندرعباس چه بود؟
        https://www.youtube.com/shorts/i8lvh_B2P9I
 
-    4. [2026-12-10 12:07:38]
+    9. [2026-12-10 12:07:38]
        حمله حوثی‌ها به یکی از بلندترین آسمان‌خراش‌های ریاض
        https://www.youtube.com/shorts/JTZr4idI-fI
 
-    5. [2026-12-09 19:32:34]
+    10. [2026-12-09 19:32:34]
        زمستان سرد و سخت؛ جنگ چه اثری بر تولید و تأمین گاز در ایران گذاشته؟ ۶۰ دقیقه چهارشنبه ۱۸ آذر
        https://www.youtube.com/watch?v=NRUEjHO7kFY
 
-    6. [2026-12-09 18:24:28]
+    11. [2026-12-09 18:24:28]
        تعطیلی سراسری؛ راه‌حل یا بحران تازه ایران؟؛ جام جهان‌نما چهارشنبه ۱۸ آذر ۱۴۰۵
        https://www.youtube.com/watch?v=jFzmPVyc_jE
 
-    7. [2026-12-09 18:02:13]
+    12. [2026-12-09 18:02:13]
        نشست خبری مارکو روبیو، وزیر امور خارجه آمریکا
        https://www.youtube.com/watch?v=Lv2In4kpd4E
 
-    8. [2026-12-09 17:48:22]
+    13. [2026-12-09 17:48:22]
        هوش مصنوعی حالا لمس می‌کند؟ رباتی با الهام از خرطوم فیل
        https://www.youtube.com/shorts/Q3WmODT-4BE
 
-    9. [2026-12-09 17:00:35]
+    14. [2026-12-09 17:00:35]
        پرگار پلاس: افغانستان ظاهرشاه، توسعه تدریجی ولی ناکافی؟
        https://www.youtube.com/watch?v=CzF4hGKEEZY
 
-    10. [2026-12-09 16:29:19]
+    15. [2026-12-09 16:29:19]
        آتش‌نشانی برای نجات ساکنان آپارتمان به دل آتش زد
        https://www.youtube.com/shorts/ryKYbsRa-oQ
-
-    11. [2026-12-09 16:25:51]
-       سرخط خبرهای چهارشنبه ۱۸ آذر ۱۴۰۵
-       https://www.youtube.com/shorts/dFZu3bPP2ZA
-
-    12. [2026-12-09 15:00:18]
-       پیام تهران به بغداد: با واشنگتن همراه نشوید - اخبار ساعت شش عصر- چهارشنبه ۱۸ آذر
-       https://www.youtube.com/watch?v=K8OIQ3Ukh_k
-
-    13. [2026-12-09 13:01:07]
-       هشدار درباره خطر سقوط تخته‌سنگی ۲۰ تنی در دربند
-       https://www.youtube.com/shorts/37laxFsnz0w
-
-    14. [2026-12-09 07:55:50]
-       وزیر دارایی آمریکا، ایران را به «کشتی در حال غرق شدن» تشبیه کرد
-       https://www.youtube.com/shorts/37-2ND8YBLA
-
-    15. [2026-12-09 07:53:36]
-       چرا نسخه دیگری از هری پاتر در راه است؟
-       https://www.youtube.com/shorts/8ancFkwV0TA
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-10 14:22:18]
+    16. [2026-12-10 18:35:13]
+       دومینو: تشدید محاصره تا تسلیم کامل
+       https://www.youtube.com/watch?v=lwF_HKxmBF8
+
+    17. [2026-12-10 17:25:07]
+       آیزنکوت: از دستیابی جمهوری اسلامی به توانایی هسته‌ای جلوگیری می‌کنیم
+       https://www.youtube.com/shorts/znx4ed_spBs
+
+    18. [2026-12-10 17:24:16]
+       ناکامی هیات جمهوری اسلامی در دیدار با رییس پارلمان لبنان
+       https://www.youtube.com/watch?v=4oFO-SjuW2c
+
+    19. [2026-12-10 17:23:21]
+       عضو حزب نتانیاهو: جمهوری‌ اسلامی زودتر از آنچه تصور می‌کنید سقوط خواهد کرد
+       https://www.youtube.com/shorts/0t7P_M1tl2E
+
+    20. [2026-12-10 17:02:55]
+       علی‌حسین قاضی‌زاده: آمریکا مسیر سقوط جمهوری اسلامی را تسهیل می‌کند
+       https://www.youtube.com/watch?v=403h0iEnGLk
+
+    21. [2026-12-10 17:02:16]
+       تشدید فشارهای امنیتی و تعرض جنسی به زنان زندانی در اوین
+       https://www.youtube.com/watch?v=Pznc2pcXi74
+
+    22. [2026-12-10 16:50:12]
+       تصاویری از لحظه ورود آیزنکوت و نتانیاهو به کنست برای رای اعتماد به دولت جدید
+       https://www.youtube.com/shorts/86C-178RaYE
+
+    23. [2026-12-10 16:36:56]
+       توافق اولیه اتحادیه اروپا بر سر طرح «شنگن نظامی»
+       https://www.youtube.com/watch?v=u5XsES7rcqM
+
+    24. [2026-12-10 16:04:35]
+       فرمانده سنتکام: توانایی سپاه برای بازسازی نظامی‌اش را از بین می‌بریم
+       https://www.youtube.com/watch?v=dKvEY2jhXlE
+
+    25. [2026-12-10 15:45:50]
+       آیزنکوت در آستانه تشکیل دولت جدید اسرائیل
+       https://www.youtube.com/shorts/Es9HttKM5l8
+
+    26. [2026-12-10 15:17:21]
+       اخبار عصرگاهی | پنجشنبه ۱۹ آذر
+       https://www.youtube.com/watch?v=cBwKriEoGlc
+
+    27. [2026-12-10 14:53:26]
+       رنج بی‌دارویی برای بیماران اسکیزوفرنی
+       https://www.youtube.com/watch?v=E-_gJN9S6SM
+
+    28. [2026-12-10 14:22:18]
        استکهلم و اسلو میزبان مراسم اهدای جوایز نوبل ۲۰۲۶
        https://www.youtube.com/watch?v=UKo470DChNA
 
-    17. [2026-12-10 14:18:00]
+    29. [2026-12-10 14:18:00]
        فروغ کنعانی: خشونت در ساختار جمهوری اسلامی نهادینه شده است
        https://www.youtube.com/watch?v=c4eDqTQc1L8
 
-    18. [2026-12-10 13:08:40]
+    30. [2026-12-10 13:08:40]
        پایان دوران نتانیاهو
        https://www.youtube.com/watch?v=5sy3-UtHSN0
-
-    19. [2026-12-10 12:23:44]
-       دیدار عراقچی با مقام‌های دولت عراق و اقلیم کردستان این کشور
-       https://www.youtube.com/shorts/oRcYMHAAMVs
-
-    20. [2026-12-10 12:19:22]
-       گفت‌وگوی مقام‌های سوریه و فرانسه درباره بازگشایی سفارت فرانسه در دمشق
-       https://www.youtube.com/watch?v=q18UNMZjJlw
-
-    21. [2026-12-10 11:55:44]
-       اعتراض هواداران حزب‌الله علیه دولت لبنان
-       https://www.youtube.com/watch?v=9Um2V4Bd5Yk
-
-    22. [2026-12-10 11:08:15]
-       آسیه امینی: هیاهوی جنگ موجب شده رسانه‌های جهان کمتر به سرکوب مردم ایران بپردازند
-       https://www.youtube.com/watch?v=HvBy8ocYBbc
-
-    23. [2026-12-10 10:59:01]
-       اخبار نیمروزی | پنجشنبه ۱۹ آذر
-       https://www.youtube.com/watch?v=lfTgnhZO8-Y
-
-    24. [2026-12-10 10:10:43]
-       ترکیه در حال مذاکره برای فروش اس ۴۰۰ است
-       https://www.youtube.com/watch?v=DpAhR9zVLRI
-
-    25. [2026-12-10 10:07:56]
-       اسرائیل در آستانه تغییر دولت؛ آیا دوران نتانیاهو به پایان می‌رسد؟
-       https://www.youtube.com/watch?v=Yr_MDfxojvY
-
-    26. [2026-12-10 10:07:46]
-       درگیری و نزاع در جلسه مجلس همراه با به کار بردن الفاض رکیک
-       https://www.youtube.com/shorts/4Z3IFDH6Q2U
-
-    27. [2026-12-10 10:00:47]
-       گزارش اتحاد علیه ایران هسته‌ای از شبکه سه‌لایه سپاه برای حفظ قدرت
-       https://www.youtube.com/watch?v=Fb9QKAzlUes
-
-    28. [2026-12-10 09:36:02]
-       مرتضی کاظمیان: دولت ترامپ بر انزوای اقتصادی جمهوری اسلامی و تشدید فشارها متمرکز شده است
-       https://www.youtube.com/watch?v=JknNU3ldjog
-
-    29. [2026-12-10 09:29:29]
-       مایکروسافت بر نظارت هوش مصنوعی تاکید کرد
-       https://www.youtube.com/watch?v=9aCgaoVw06A
-
-    30. [2026-12-10 09:17:24]
-       روایت مخاطبان ایران‌اینترنشنال از تداوم خاموشی‌ها و قطع آب و اینترنت
-       https://www.youtube.com/watch?v=XZ-zVvSjhcQ
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       دومینو: تشدید محاصره تا تسلیم کامل
+       https://soundcloud.com/iranintl/iu2tjiqzg5sb
+
+    32. [Unknown]
+       اخبار عصرگاهی | پنجشنبه ۱۹ آذر
+       https://soundcloud.com/iranintl/pcb9aoyyensv
+
+    33. [Unknown]
        اخبار نیمروزی | پنجشنبه ۱۹ آذر
        https://soundcloud.com/iranintl/wjqnwjrem0pv
 
-    32. [Unknown]
+    34. [Unknown]
        اخبار بامدادی | پنجشنبه ۱۹ آذر
        https://soundcloud.com/iranintl/cichcn6wbiob
 
-    33. [Unknown]
+    35. [Unknown]
        اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
        https://soundcloud.com/iranintl/pb4bticct2pi
 
-    34. [Unknown]
+    36. [Unknown]
        سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
        https://soundcloud.com/iranintl/knictseulouf
 
-    35. [Unknown]
+    37. [Unknown]
        برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
        https://soundcloud.com/iranintl/e7olj7puazvw
 
-    36. [Unknown]
+    38. [Unknown]
        ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
        https://soundcloud.com/iranintl/yzjt15x4xpo8
 
-    37. [Unknown]
+    39. [Unknown]
        چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
        https://soundcloud.com/iranintl/slik50we3y1o
 
-    38. [Unknown]
+    40. [Unknown]
        تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
        https://soundcloud.com/iranintl/addr69y82psk
 
-    39. [Unknown]
+    41. [Unknown]
        اخبار عصرگاهی | چهارشنبه ۱۸ آذر
        https://soundcloud.com/iranintl/kfuoqcczxpbj
 
-    40. [Unknown]
+    42. [Unknown]
        اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
        https://soundcloud.com/iranintl/wa3dhmsymn9v
 
-    41. [Unknown]
+    43. [Unknown]
        اخبار بامدادی | چهارشنبه ۱۸ آذر
        https://soundcloud.com/iranintl/scyhccw9v8ag
 
-    42. [Unknown]
+    44. [Unknown]
        اخبار شبانگاهی | چهارشنبه ۱۸ آذر
        https://soundcloud.com/iranintl/5xjvayr7mbmd
 
-    43. [Unknown]
+    45. [Unknown]
        سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
        https://soundcloud.com/iranintl/fyccvpx00fju
 
-    44. [Unknown]
+    46. [Unknown]
        برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
        https://soundcloud.com/iranintl/fgrhsgnybldr
 
-    45. [Unknown]
+    47. [Unknown]
        ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی
        https://soundcloud.com/iranintl/5ueyrdmovba9
 
-    46. [Unknown]
+    48. [Unknown]
        چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
        https://soundcloud.com/iranintl/ssocq4qbpdio
 
-    47. [Unknown]
+    49. [Unknown]
        تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
        https://soundcloud.com/iranintl/fc15gwwzwxjz
 
-    48. [Unknown]
+    50. [Unknown]
        اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
        https://soundcloud.com/iranintl/uglyydaexdgr
-
-    49. [Unknown]
-       اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
-       https://soundcloud.com/iranintl/rn2utxvxghfd
-
-    50. [Unknown]
-       اخبار بامدادی | سه‌شنبه ۱۷ آذر
-       https://soundcloud.com/iranintl/bpcuvej74bpl
 
 ----------------------------------------
 
@@ -276,84 +276,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     51. [Unknown]
+       جام جهان‌نما ۱۰ دسامبر۲۰۲۶ / ۱۹ آذر ۱۴۰۵
+       https://soundcloud.com/bbcpersian/pyzfuzmf4qr9
+
+    52. [Unknown]
        جام جهان‌نما ۹ دسامبر۲۰۲۶ / ۱۸ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/m5mszq7tpdtk
 
-    52. [Unknown]
+    53. [Unknown]
        جام جهان‌نما ۸ دسامبر۲۰۲۶ / ۱۷ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/0ig1hxrtgo0g
 
-    53. [Unknown]
+    54. [Unknown]
        جام جهان‌نما ۷ دسامبر۲۰۲۶ / ۱۶ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/wriuw2wohvfx
 
-    54. [Unknown]
+    55. [Unknown]
        جام جهان‌نما ۶ دسامبر۲۰۲۶ / ۱۵ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/883tml3t3kgj
 
-    55. [Unknown]
+    56. [Unknown]
        جام جهان‌نما ۵  دسامبر۲۰۲۶ /  ۱۴ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/tfqvznlgzns0
 
-    56. [Unknown]
+    57. [Unknown]
        جام جهان‌نما ۴ دسامبر۲۰۲۶ / ۱۳ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/tetphjy318pp
 
-    57. [Unknown]
+    58. [Unknown]
        جام جهان‌نما ۳ دسامبر۲۰۲۶ / ۱۲ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/sl2yflpuuilk
 
-    58. [Unknown]
+    59. [Unknown]
        جام جهان‌نما ۲ دسامبر۲۰۲۶ / ۱۱ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/lzpkwns83spg
 
-    59. [Unknown]
+    60. [Unknown]
        جام جهان‌نما ۱ دسامبر۲۰۲۶ / ۱۰ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/cw4ltg3032wm
 
-    60. [Unknown]
+    61. [Unknown]
        جام جهان‌نما ۳۰ نوامبر ۲۰۲۶ / ۹ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/mekioafxvzeu
 
-    61. [Unknown]
+    62. [Unknown]
        جام جهان‌نما ۲۹ نوامبر ۲۰۲۶ / ۸ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/qt8xw4d7kud3
 
-    62. [Unknown]
+    63. [Unknown]
        جام جهان‌نما ۲۸ نوامبر ۲۰۲۶ / ۷ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ncd5lawos3dg
 
-    63. [Unknown]
+    64. [Unknown]
        جام جهان‌نما ۲۷ نوامبر ۲۰۲۶ / ۶ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/lbfbartiy4m9
 
-    64. [Unknown]
+    65. [Unknown]
        جام جهان‌نما ۲۶ نوامبر ۲۰۲۶ / ۵ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ntvksjre3hwr
 
-    65. [Unknown]
+    66. [Unknown]
        جام جهان‌نما ۲۵ نوامبر ۲۰۲۶ / ۴ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/wo6uyq1did0b
 
-    66. [Unknown]
+    67. [Unknown]
        جام جهان‌نما ۲۴ نوامبر ۲۰۲۶ / ۳ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ws2yiiy7st69
 
-    67. [Unknown]
+    68. [Unknown]
        جام جهان‌نما ۲۳ نوامبر ۲۰۲۶ / ۲ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/l7thf8nlpmzj
 
-    68. [Unknown]
+    69. [Unknown]
        جام جهان‌نما ۲۲ نوامبر ۲۰۲۶ / ۱ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/taasuomj7aoc
 
-    69. [Unknown]
+    70. [Unknown]
        جام جهان‌نما ۲۱ نوامبر ۲۰۲۶ / ۳۰ آبان ۱۴۰۵
        https://soundcloud.com/bbcpersian/xusfnhsbtd54
-
-    70. [Unknown]
-       جام جهان‌نما ۲۰ نوامبر ۲۰۲۶ / ۲۹ آبان ۱۴۰۵
-       https://soundcloud.com/bbcpersian/8m96fiuqnglb
 
 ----------------------------------------
 
