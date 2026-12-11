@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-10T19:00:59.458287+00:00
-Generated (Iran): 2026-12-10T22:30:59.458301+00:00
+Generated (UTC):  2026-12-11T07:00:59.801577+00:00
+Generated (Iran): 2026-12-11T10:30:59.801592+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-10 18:30:34]
-       تعطیلی سراسری در ایران؛ چالش‌های ریاض در برابر حملات حوثی‌های یمن و بیشتر: خبرنگاران
-       https://www.youtube.com/watch?v=aHqTmh8b0ZY
+    1. [2026-12-10 19:30:01]
+       به‌روز؛ وقتی هنر زندگی روزمره را مملو از شادی می‌کند
+       https://www.youtube.com/watch?v=nbfE6JoJPGU
 
-    2. [2026-12-10 16:30:00]
-       روز دانشجو، ۱۶ آذر؛ جمعی از دانشجویان دانشگاه تهران: مقام‌ها را در دانشگاه نمی‌پذیریم . صفحه ۲
-       https://www.youtube.com/watch?v=S5vNsx5yfu8
-
-    3. [2026-12-10 16:00:00]
+    2. [2026-12-10 19:10:58]
        جام جهان‌نما
        https://www.youtube.com/watch?v=7RFD1cRl0OE
 
-    4. [2026-12-10 16:00:33]
+    3. [2026-12-10 19:01:52]
+       روز دانشجو، ۱۶ آذر؛ جمعی از دانشجویان دانشگاه تهران: مقام‌ها را در دانشگاه نمی‌پذیریم . صفحه ۲
+       https://www.youtube.com/watch?v=S5vNsx5yfu8
+
+    4. [2026-12-10 18:30:34]
+       تعطیلی سراسری در ایران؛ چالش‌های ریاض در برابر حملات حوثی‌های یمن و بیشتر: خبرنگاران
+       https://www.youtube.com/watch?v=aHqTmh8b0ZY
+
+    5. [2026-12-10 16:00:33]
        رنگآهنگ: گفت‌وگو با روزبه اسفندارمز، دنیای موسیقی نامیتو و یادی از وحید صابری
        https://www.youtube.com/watch?v=3jk04dgHrdU
 
-    5. [2026-12-10 15:46:56]
+    6. [2026-12-10 15:46:56]
        برخورد صاعقه‌ها با آسمان خراش در استرالیا
        https://www.youtube.com/shorts/Vhx1zVR7nAY
 
-    6. [2026-12-10 15:00:25]
+    7. [2026-12-10 15:00:25]
        اخبار ساعت شش عصر- پنج‌شنبه ۱۹ آذر- دولت جدید نتانیاهو
        https://www.youtube.com/watch?v=VMhMu2g7zRY
 
-    7. [2026-12-10 14:50:54]
+    8. [2026-12-10 14:50:54]
        «من، مریم، بچه‌ها و ۲۶ نفر دیگر»
        https://www.youtube.com/shorts/mKekL6RVqIU
 
-    8. [2026-12-10 12:21:09]
+    9. [2026-12-10 12:21:09]
        ماجرای قلیان کشیدن سفیر پیشین بریتانیا در بندرعباس چه بود؟
        https://www.youtube.com/shorts/i8lvh_B2P9I
 
-    9. [2026-12-10 12:07:38]
+    10. [2026-12-10 12:07:38]
        حمله حوثی‌ها به یکی از بلندترین آسمان‌خراش‌های ریاض
        https://www.youtube.com/shorts/JTZr4idI-fI
 
-    10. [2026-12-09 19:32:34]
+    11. [2026-12-09 19:32:34]
        زمستان سرد و سخت؛ جنگ چه اثری بر تولید و تأمین گاز در ایران گذاشته؟ ۶۰ دقیقه چهارشنبه ۱۸ آذر
        https://www.youtube.com/watch?v=NRUEjHO7kFY
 
-    11. [2026-12-09 18:24:28]
+    12. [2026-12-09 18:24:28]
        تعطیلی سراسری؛ راه‌حل یا بحران تازه ایران؟؛ جام جهان‌نما چهارشنبه ۱۸ آذر ۱۴۰۵
        https://www.youtube.com/watch?v=jFzmPVyc_jE
 
-    12. [2026-12-09 18:02:13]
+    13. [2026-12-09 18:02:13]
        نشست خبری مارکو روبیو، وزیر امور خارجه آمریکا
        https://www.youtube.com/watch?v=Lv2In4kpd4E
 
-    13. [2026-12-09 17:48:22]
+    14. [2026-12-09 17:48:22]
        هوش مصنوعی حالا لمس می‌کند؟ رباتی با الهام از خرطوم فیل
        https://www.youtube.com/shorts/Q3WmODT-4BE
 
-    14. [2026-12-09 17:00:35]
+    15. [2026-12-09 17:00:35]
        پرگار پلاس: افغانستان ظاهرشاه، توسعه تدریجی ولی ناکافی؟
        https://www.youtube.com/watch?v=CzF4hGKEEZY
-
-    15. [2026-12-09 16:29:19]
-       آتش‌نشانی برای نجات ساکنان آپارتمان به دل آتش زد
-       https://www.youtube.com/shorts/ryKYbsRa-oQ
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-10 18:35:13]
-       دومینو: تشدید محاصره تا تسلیم کامل
-       https://www.youtube.com/watch?v=lwF_HKxmBF8
+    16. [2026-12-11 05:34:06]
+       اهدای جایزه صلح نوبل به ناوی پیلای
+       https://www.youtube.com/watch?v=Lq9hQHfk8l4
 
-    17. [2026-12-10 17:25:07]
-       آیزنکوت: از دستیابی جمهوری اسلامی به توانایی هسته‌ای جلوگیری می‌کنیم
-       https://www.youtube.com/shorts/znx4ed_spBs
+    17. [2026-12-11 05:19:20]
+       جایزه حقوق بشر ۲۰۲۶ به اروین کاتلر و خسرو علیکردی اهدا شد
+       https://www.youtube.com/watch?v=heUiFbFY4j0
 
-    18. [2026-12-10 17:24:16]
-       ناکامی هیات جمهوری اسلامی در دیدار با رییس پارلمان لبنان
-       https://www.youtube.com/watch?v=4oFO-SjuW2c
+    18. [2026-12-11 05:17:54]
+       اخبار بامدادی | جمعه ۲۰ آذر
+       https://www.youtube.com/watch?v=VfYPKJWBdKU
 
-    19. [2026-12-10 17:23:21]
-       عضو حزب نتانیاهو: جمهوری‌ اسلامی زودتر از آنچه تصور می‌کنید سقوط خواهد کرد
-       https://www.youtube.com/shorts/0t7P_M1tl2E
+    19. [2026-12-11 05:13:51]
+       محمد قائدی: حزب‌الله در برابر دولت لبنان با یک معضل راهبردی روبه‌روست
+       https://www.youtube.com/watch?v=HKom1hTg3ac
 
-    20. [2026-12-10 17:02:55]
-       علی‌حسین قاضی‌زاده: آمریکا مسیر سقوط جمهوری اسلامی را تسهیل می‌کند
-       https://www.youtube.com/watch?v=403h0iEnGLk
+    20. [2026-12-11 05:09:29]
+       امید معماریان: آمادگی نظامی اسرائیل به معنای تصمیم برای آغاز جنگ با جمهوری اسلامی نیست
+       https://www.youtube.com/watch?v=uZTh5sgvXUo
 
-    21. [2026-12-10 17:02:16]
-       تشدید فشارهای امنیتی و تعرض جنسی به زنان زندانی در اوین
-       https://www.youtube.com/watch?v=Pznc2pcXi74
+    21. [2026-12-11 04:46:35]
+       میانجی‌گری محرمانه قاآنی میان دولت لبنان و حزب‌الله بی‌نتیجه ماند
+       https://www.youtube.com/watch?v=3nxDJweucLE
 
-    22. [2026-12-10 16:50:12]
-       تصاویری از لحظه ورود آیزنکوت و نتانیاهو به کنست برای رای اعتماد به دولت جدید
-       https://www.youtube.com/shorts/86C-178RaYE
+    22. [2026-12-11 04:45:07]
+       مجلس نمایندگان آمریکا برای چهارمین بار قطعنامه پایان جنگ با جمهوری اسلامی را تصویب کرد
+       https://www.youtube.com/watch?v=ldFiJOQBnxo
 
-    23. [2026-12-10 16:36:56]
-       توافق اولیه اتحادیه اروپا بر سر طرح «شنگن نظامی»
-       https://www.youtube.com/watch?v=u5XsES7rcqM
+    23. [2026-12-11 04:44:01]
+       شایان سمیعی: با تغییر دولت اسرائیل احتمال رویارویی نظامی با جمهوری اسلامی از بین نرفته است
+       https://www.youtube.com/watch?v=-g5ogXGOhU4
 
-    24. [2026-12-10 16:04:35]
-       فرمانده سنتکام: توانایی سپاه برای بازسازی نظامی‌اش را از بین می‌بریم
-       https://www.youtube.com/watch?v=dKvEY2jhXlE
+    24. [2026-12-11 01:43:42]
+       نماینده پارلمان ایتالیا در همبستگی با پرستو احمدی به فارسی آواز خواند
+       https://www.youtube.com/shorts/3Lm_xc6Lk7U
 
-    25. [2026-12-10 15:45:50]
-       آیزنکوت در آستانه تشکیل دولت جدید اسرائیل
-       https://www.youtube.com/shorts/Es9HttKM5l8
+    25. [2026-12-10 23:05:12]
+       گادی آیزنکوت با رای کنست نخست‌وزیر جدید اسرائیل شد
+       https://www.youtube.com/watch?v=C2JMap45dhU
 
-    26. [2026-12-10 15:17:21]
-       اخبار عصرگاهی | پنجشنبه ۱۹ آذر
-       https://www.youtube.com/watch?v=cBwKriEoGlc
+    26. [2026-12-10 22:51:27]
+       اخبار شبانگاهی | جمعه ۲۰ آذر
+       https://www.youtube.com/watch?v=n0Q_xhrbHuk
 
-    27. [2026-12-10 14:53:26]
-       رنج بی‌دارویی برای بیماران اسکیزوفرنی
-       https://www.youtube.com/watch?v=E-_gJN9S6SM
+    27. [2026-12-10 22:50:10]
+       کنست با ۵۸ رای موافق به دولت آیزنکوت رای اعتماد داد
+       https://www.youtube.com/shorts/Qq52W-pH3G8
 
-    28. [2026-12-10 14:22:18]
-       استکهلم و اسلو میزبان مراسم اهدای جوایز نوبل ۲۰۲۶
-       https://www.youtube.com/watch?v=UKo470DChNA
+    28. [2026-12-10 22:27:05]
+       مقایسه فشارهای آمریکا بر جمهوری اسلامی و شوروی
+       https://www.youtube.com/watch?v=0zmXElbMyUE
 
-    29. [2026-12-10 14:18:00]
-       فروغ کنعانی: خشونت در ساختار جمهوری اسلامی نهادینه شده است
-       https://www.youtube.com/watch?v=c4eDqTQc1L8
+    29. [2026-12-10 22:08:05]
+       پرونده مهدی شمس، تاجر ایرانی-بریتانیایی
+       https://www.youtube.com/shorts/Plt-qt8Ri00
 
-    30. [2026-12-10 13:08:40]
-       پایان دوران نتانیاهو
-       https://www.youtube.com/watch?v=5sy3-UtHSN0
+    30. [2026-12-10 22:06:27]
+       اعلام جنگ جمهوری اسلامی به ملت ایران
+       https://www.youtube.com/shorts/uECqZLVZyzE
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار بامدادی | جمعه ۲۰ آذر
+       https://soundcloud.com/iranintl/9uypkgnnjvaq
+
+    32. [Unknown]
+       اخبار شبانگاهی | جمعه ۲۰ آذر
+       https://soundcloud.com/iranintl/tl1ntmufjqen
+
+    33. [Unknown]
+       برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
+       https://soundcloud.com/iranintl/azd518dv0ja8
+
+    34. [Unknown]
+       ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
+       https://soundcloud.com/iranintl/fhdhdqlyomlt
+
+    35. [Unknown]
        دومینو: تشدید محاصره تا تسلیم کامل
        https://soundcloud.com/iranintl/iu2tjiqzg5sb
 
-    32. [Unknown]
+    36. [Unknown]
        اخبار عصرگاهی | پنجشنبه ۱۹ آذر
        https://soundcloud.com/iranintl/pcb9aoyyensv
 
-    33. [Unknown]
+    37. [Unknown]
        اخبار نیمروزی | پنجشنبه ۱۹ آذر
        https://soundcloud.com/iranintl/wjqnwjrem0pv
 
-    34. [Unknown]
+    38. [Unknown]
        اخبار بامدادی | پنجشنبه ۱۹ آذر
        https://soundcloud.com/iranintl/cichcn6wbiob
 
-    35. [Unknown]
+    39. [Unknown]
        اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
        https://soundcloud.com/iranintl/pb4bticct2pi
 
-    36. [Unknown]
+    40. [Unknown]
        سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
        https://soundcloud.com/iranintl/knictseulouf
 
-    37. [Unknown]
+    41. [Unknown]
        برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
        https://soundcloud.com/iranintl/e7olj7puazvw
 
-    38. [Unknown]
+    42. [Unknown]
        ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
        https://soundcloud.com/iranintl/yzjt15x4xpo8
 
-    39. [Unknown]
+    43. [Unknown]
        چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
        https://soundcloud.com/iranintl/slik50we3y1o
 
-    40. [Unknown]
+    44. [Unknown]
        تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
        https://soundcloud.com/iranintl/addr69y82psk
 
-    41. [Unknown]
+    45. [Unknown]
        اخبار عصرگاهی | چهارشنبه ۱۸ آذر
        https://soundcloud.com/iranintl/kfuoqcczxpbj
 
-    42. [Unknown]
+    46. [Unknown]
        اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
        https://soundcloud.com/iranintl/wa3dhmsymn9v
 
-    43. [Unknown]
+    47. [Unknown]
        اخبار بامدادی | چهارشنبه ۱۸ آذر
        https://soundcloud.com/iranintl/scyhccw9v8ag
 
-    44. [Unknown]
+    48. [Unknown]
        اخبار شبانگاهی | چهارشنبه ۱۸ آذر
        https://soundcloud.com/iranintl/5xjvayr7mbmd
 
-    45. [Unknown]
+    49. [Unknown]
        سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
        https://soundcloud.com/iranintl/fyccvpx00fju
 
-    46. [Unknown]
+    50. [Unknown]
        برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
        https://soundcloud.com/iranintl/fgrhsgnybldr
-
-    47. [Unknown]
-       ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی
-       https://soundcloud.com/iranintl/5ueyrdmovba9
-
-    48. [Unknown]
-       چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
-       https://soundcloud.com/iranintl/ssocq4qbpdio
-
-    49. [Unknown]
-       تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
-       https://soundcloud.com/iranintl/fc15gwwzwxjz
-
-    50. [Unknown]
-       اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
-       https://soundcloud.com/iranintl/uglyydaexdgr
 
 ----------------------------------------
 
