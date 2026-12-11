@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-11T11:00:58.316380+00:00
-Generated (Iran): 2026-12-11T14:30:58.316398+00:00
+Generated (UTC):  2026-12-11T15:01:02.169263+00:00
+Generated (Iran): 2026-12-11T18:31:02.169278+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-10 19:30:01]
+    1. [2026-12-11 14:00:00]
+       اخبار ساعت شش عصر
+       https://www.youtube.com/watch?v=psUVCdbDWGY
+
+    2. [2026-12-11 13:42:51]
+       فیلم جنجال اول آذر مجلس ایران
+       https://www.youtube.com/shorts/1apMX0iPw_4
+
+    3. [2026-12-10 19:30:01]
        به‌روز؛ وقتی هنر زندگی روزمره را مملو از شادی می‌کند
        https://www.youtube.com/watch?v=nbfE6JoJPGU
 
-    2. [2026-12-10 19:10:58]
-       جام جهان‌نما
+    4. [2026-12-10 19:10:58]
+       آیزنکوت:ایران همچنان تهدیدی برای اسرائیل است-پنجشنبه ۱۹ آذر
        https://www.youtube.com/watch?v=7RFD1cRl0OE
 
-    3. [2026-12-10 19:01:52]
+    5. [2026-12-10 19:01:52]
        روز دانشجو، ۱۶ آذر؛ جمعی از دانشجویان دانشگاه تهران: مقام‌ها را در دانشگاه نمی‌پذیریم . صفحه ۲
        https://www.youtube.com/watch?v=S5vNsx5yfu8
 
-    4. [2026-12-10 18:30:34]
+    6. [2026-12-10 18:30:34]
        تعطیلی سراسری در ایران؛ چالش‌های ریاض در برابر حملات حوثی‌های یمن و بیشتر: خبرنگاران
        https://www.youtube.com/watch?v=aHqTmh8b0ZY
 
-    5. [2026-12-10 16:00:33]
+    7. [2026-12-10 16:00:33]
        رنگآهنگ: گفت‌وگو با روزبه اسفندارمز، دنیای موسیقی نامیتو و یادی از وحید صابری
        https://www.youtube.com/watch?v=3jk04dgHrdU
 
-    6. [2026-12-10 15:46:56]
+    8. [2026-12-10 15:46:56]
        برخورد صاعقه‌ها با آسمان خراش در استرالیا
        https://www.youtube.com/shorts/Vhx1zVR7nAY
 
-    7. [2026-12-10 15:00:25]
+    9. [2026-12-10 15:00:25]
        اخبار ساعت شش عصر- پنج‌شنبه ۱۹ آذر- دولت جدید نتانیاهو
        https://www.youtube.com/watch?v=VMhMu2g7zRY
 
-    8. [2026-12-10 14:50:54]
+    10. [2026-12-10 14:50:54]
        «من، مریم، بچه‌ها و ۲۶ نفر دیگر»
        https://www.youtube.com/shorts/mKekL6RVqIU
 
-    9. [2026-12-10 12:21:09]
+    11. [2026-12-10 12:21:09]
        ماجرای قلیان کشیدن سفیر پیشین بریتانیا در بندرعباس چه بود؟
        https://www.youtube.com/shorts/i8lvh_B2P9I
 
-    10. [2026-12-10 12:07:38]
+    12. [2026-12-10 12:07:38]
        حمله حوثی‌ها به یکی از بلندترین آسمان‌خراش‌های ریاض
        https://www.youtube.com/shorts/JTZr4idI-fI
 
-    11. [2026-12-09 19:32:34]
+    13. [2026-12-09 19:32:34]
        زمستان سرد و سخت؛ جنگ چه اثری بر تولید و تأمین گاز در ایران گذاشته؟ ۶۰ دقیقه چهارشنبه ۱۸ آذر
        https://www.youtube.com/watch?v=NRUEjHO7kFY
 
-    12. [2026-12-09 18:24:28]
+    14. [2026-12-09 18:24:28]
        تعطیلی سراسری؛ راه‌حل یا بحران تازه ایران؟؛ جام جهان‌نما چهارشنبه ۱۸ آذر ۱۴۰۵
        https://www.youtube.com/watch?v=jFzmPVyc_jE
 
-    13. [2026-12-09 18:02:13]
+    15. [2026-12-09 18:02:13]
        نشست خبری مارکو روبیو، وزیر امور خارجه آمریکا
        https://www.youtube.com/watch?v=Lv2In4kpd4E
-
-    14. [2026-12-09 17:48:22]
-       هوش مصنوعی حالا لمس می‌کند؟ رباتی با الهام از خرطوم فیل
-       https://www.youtube.com/shorts/Q3WmODT-4BE
-
-    15. [2026-12-09 17:00:35]
-       پرگار پلاس: افغانستان ظاهرشاه، توسعه تدریجی ولی ناکافی؟
-       https://www.youtube.com/watch?v=CzF4hGKEEZY
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-11 10:38:52]
+    16. [2026-12-11 14:21:43]
+       درگیری حامیان حزب‌الله با نیروهای امنیتی لبنان در پی تاکید دولت بر خلع سلاح این گروه
+       https://www.youtube.com/watch?v=4rleaDEV9Wo
+
+    17. [2026-12-11 14:10:38]
+       شهرام خلدی: ترامپ میزان قاطعیت آیزنکوت در دفاع از امنیت اسرائیل را ارزیابی خواهد کرد
+       https://www.youtube.com/watch?v=JzU_sWYkPCo
+
+    18. [2026-12-11 14:08:45]
+       عراقچی: جمهوری اسلامی هم برای جنگ آماده است و هم برای مذاکره
+       https://www.youtube.com/shorts/0m3rlLxVQ54
+
+    19. [2026-12-11 14:00:04]
+       مئیر جاودانفر: سیاست ۴۷ ساله جمهوری اسلامی در قبال اسرائیل شکست خورده است
+       https://www.youtube.com/watch?v=iKClaHrIV-g
+
+    20. [2026-12-11 13:51:33]
+       نتانیاهو رفت، آیزنکوت آمد
+       https://www.youtube.com/watch?v=UgKIuVjzz_o
+
+    21. [2026-12-11 13:12:19]
+       نخست‌وزیر لبنان: در برابر فشارها برای خلع سلاح حزب‌الله عقب‌نشینی نمی‌کنیم
+       https://www.youtube.com/shorts/9QrKOMrjlls
+
+    22. [2026-12-11 12:16:28]
+       نتانیاهو خطاب به مردم ایران: نگران نباشید، من جایی نمی‌روم
+       https://www.youtube.com/watch?v=z8jwEQgreXw
+
+    23. [2026-12-11 11:33:17]
+       پیامدهای مخرب بهره‌برداری حکومت از کوهستان‌های ایران
+       https://www.youtube.com/watch?v=hMRUNmxkDZM
+
+    24. [2026-12-11 11:11:18]
+       علی حسین قاضی‌زاده: خواسته اصلی آمریکا، بازگشت بازرسان آژانس به سه سایت هسته‌ای است
+       https://www.youtube.com/watch?v=ooIIQKfK0xw
+
+    25. [2026-12-11 11:06:48]
+       اخبار نیم‌روزی | جمعه ۲۰ آذر
+       https://www.youtube.com/watch?v=Bi778Y5RgMM
+
+    26. [2026-12-11 10:38:52]
        پانچ، بچه‌میمون محبوب کاربران در سراسر جهان، درگذشت
        https://www.youtube.com/shorts/hbCqyX8pezc
 
-    17. [2026-12-11 10:33:37]
+    27. [2026-12-11 10:33:37]
        آغاز به کار دولت جدید اسرائیل و واکنش‌های بین‌المللی
        https://www.youtube.com/watch?v=IY4haB4Xe3s
 
-    18. [2026-12-11 10:00:47]
+    28. [2026-12-11 10:00:47]
        واکنش مخاطبان ایران‌اینترنشنال به تغییر دولت در اسرائیل و آینده جمهوری اسلامی
        https://www.youtube.com/watch?v=3sCdvIj7Xkk
 
-    19. [2026-12-11 09:41:33]
+    29. [2026-12-11 09:41:33]
        فراخوان دفتر شاهزاده رضا پهلوی برای برگزاری تجمع‌های جهانی در ۱۸ و ۱۹ دی
        https://www.youtube.com/shorts/TfgRhJ6S9LQ
 
-    20. [2026-12-11 09:19:13]
+    30. [2026-12-11 09:19:13]
        رابزنی آمریکا و پاکستان درباره فعالیت گروه‌های تروریستی در افغانستان
        https://www.youtube.com/watch?v=mk5wjP5VGN0
-
-    21. [2026-12-11 09:13:46]
-       مرتضی کاظمیان: در اسرائیل تغییر دولت رخ داده، نه تغییر رژیم
-       https://www.youtube.com/watch?v=GcowcJBrkro
-
-    22. [2026-12-11 08:28:04]
-       چشم‌اندازی زیبا از ارتفاعات برفی زردکوه
-       https://www.youtube.com/shorts/web--iiy6KM
-
-    23. [2026-12-11 07:55:22]
-       روح‌الله رحیم‌پور: فشار اقتصادی، توان اداره کشور را از جمهوری اسلامی گرفته است
-       https://www.youtube.com/watch?v=9HAuZLd3lhE
-
-    24. [2026-12-11 07:53:22]
-       ایمان آقایاری: دانشجوها بازیچه تصمیم‌گیری‌های امنیتی حکومت شده‌اند
-       https://www.youtube.com/watch?v=w5gMX3vJKRE
-
-    25. [2026-12-11 07:39:54]
-       ایران در رتبه ۱۷۷ آزادی مطبوعات جهان
-       https://www.youtube.com/watch?v=FkX4M-NY1xY
-
-    26. [2026-12-11 07:32:12]
-       تبریک استرالیا، نیوزیلند و هند به دولت جدید اسرائیل
-       https://www.youtube.com/watch?v=IfKYUb1eRYI
-
-    27. [2026-12-11 05:34:06]
-       اهدای جایزه صلح نوبل به ناوی پیلای
-       https://www.youtube.com/watch?v=Lq9hQHfk8l4
-
-    28. [2026-12-11 05:19:20]
-       جایزه حقوق بشر ۲۰۲۶ به اروین کاتلر و خسرو علیکردی اهدا شد
-       https://www.youtube.com/watch?v=heUiFbFY4j0
-
-    29. [2026-12-11 05:17:54]
-       اخبار بامدادی | جمعه ۲۰ آذر
-       https://www.youtube.com/watch?v=VfYPKJWBdKU
-
-    30. [2026-12-11 05:13:51]
-       محمد قائدی: حزب‌الله در برابر دولت لبنان با یک معضل راهبردی روبه‌روست
-       https://www.youtube.com/watch?v=HKom1hTg3ac
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار نیم‌روزی | جمعه ۲۰ آذر
+       https://soundcloud.com/iranintl/vn1weisafqfm
+
+    32. [Unknown]
        اخبار بامدادی | جمعه ۲۰ آذر
        https://soundcloud.com/iranintl/9uypkgnnjvaq
 
-    32. [Unknown]
+    33. [Unknown]
        اخبار شبانگاهی | جمعه ۲۰ آذر
        https://soundcloud.com/iranintl/tl1ntmufjqen
 
-    33. [Unknown]
+    34. [Unknown]
        برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
        https://soundcloud.com/iranintl/azd518dv0ja8
 
-    34. [Unknown]
+    35. [Unknown]
        ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
        https://soundcloud.com/iranintl/fhdhdqlyomlt
 
-    35. [Unknown]
+    36. [Unknown]
        دومینو: تشدید محاصره تا تسلیم کامل
        https://soundcloud.com/iranintl/iu2tjiqzg5sb
 
-    36. [Unknown]
+    37. [Unknown]
        اخبار عصرگاهی | پنجشنبه ۱۹ آذر
        https://soundcloud.com/iranintl/pcb9aoyyensv
 
-    37. [Unknown]
+    38. [Unknown]
        اخبار نیمروزی | پنجشنبه ۱۹ آذر
        https://soundcloud.com/iranintl/wjqnwjrem0pv
 
-    38. [Unknown]
+    39. [Unknown]
        اخبار بامدادی | پنجشنبه ۱۹ آذر
        https://soundcloud.com/iranintl/cichcn6wbiob
 
-    39. [Unknown]
+    40. [Unknown]
        اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
        https://soundcloud.com/iranintl/pb4bticct2pi
 
-    40. [Unknown]
+    41. [Unknown]
        سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
        https://soundcloud.com/iranintl/knictseulouf
 
-    41. [Unknown]
+    42. [Unknown]
        برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
        https://soundcloud.com/iranintl/e7olj7puazvw
 
-    42. [Unknown]
+    43. [Unknown]
        ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
        https://soundcloud.com/iranintl/yzjt15x4xpo8
 
-    43. [Unknown]
+    44. [Unknown]
        چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
        https://soundcloud.com/iranintl/slik50we3y1o
 
-    44. [Unknown]
+    45. [Unknown]
        تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
        https://soundcloud.com/iranintl/addr69y82psk
 
-    45. [Unknown]
+    46. [Unknown]
        اخبار عصرگاهی | چهارشنبه ۱۸ آذر
        https://soundcloud.com/iranintl/kfuoqcczxpbj
 
-    46. [Unknown]
+    47. [Unknown]
        اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
        https://soundcloud.com/iranintl/wa3dhmsymn9v
 
-    47. [Unknown]
+    48. [Unknown]
        اخبار بامدادی | چهارشنبه ۱۸ آذر
        https://soundcloud.com/iranintl/scyhccw9v8ag
 
-    48. [Unknown]
+    49. [Unknown]
        اخبار شبانگاهی | چهارشنبه ۱۸ آذر
        https://soundcloud.com/iranintl/5xjvayr7mbmd
 
-    49. [Unknown]
+    50. [Unknown]
        سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
        https://soundcloud.com/iranintl/fyccvpx00fju
-
-    50. [Unknown]
-       برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
-       https://soundcloud.com/iranintl/fgrhsgnybldr
 
 ----------------------------------------
 
