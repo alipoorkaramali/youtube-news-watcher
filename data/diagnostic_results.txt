@@ -4,388 +4,151 @@ Saved channels: 2 YouTube, 2 SoundCloud
 
 Item: platform=youtube, id=UCHZk9MrT3DGWmVqdsj5y0EA, keywords=['اخبار ساعت شش']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. «من، مریم، بچه‌ها و ۲۶ نفر دیگر»
-   https://www.youtube.com/watch?v=54ac9clU_qs
-   2026-12-11T18:30:02+00:00
-2. بحران سوخت و صف‌های نفت در ایران
-   https://www.youtube.com/shorts/qWFu4k17vR8
-   2026-12-11T18:15:54+00:00
-3. بحران سوخت؛ اعلام تعطیلی روز شنبه در ایران
-   https://www.youtube.com/shorts/dWEUXi53RO0
-   2026-12-11T18:01:54+00:00
-4. آیا تغییر دولت اسرائیل مسیر جنگ با ایران را تغییر می‌دهد؟ جام جهان‌نما - جمعه ۲۰ آذر
-   https://www.youtube.com/watch?v=dxviTyb_LXY
-   2026-12-11T17:23:04+00:00
-5. بلعیدن تلفن همراه توسط یک دختر نوجوان در هند
-   https://www.youtube.com/shorts/cZqaGI5HPAI
-   2026-12-11T16:17:24+00:00
-6. اخبار ساعت شش عصر- جمعه ۲۰ آذر: توقف نتانیاهو در اداره اسرائیل
-   https://www.youtube.com/watch?v=psUVCdbDWGY
-   2026-12-11T15:01:35+00:00
-7. فیلم جنجال اول آذر مجلس ایران
-   https://www.youtube.com/shorts/1apMX0iPw_4
-   2026-12-11T13:42:51+00:00
-8. به‌روز؛ وقتی هنر زندگی روزمره را مملو از شادی می‌کند
-   https://www.youtube.com/watch?v=nbfE6JoJPGU
-   2026-12-10T19:30:01+00:00
-9. آیزنکوت:ایران همچنان تهدیدی برای اسرائیل است-پنجشنبه ۱۹ آذر
-   https://www.youtube.com/watch?v=7RFD1cRl0OE
-   2026-12-10T19:10:58+00:00
-10. روز دانشجو، ۱۶ آذر؛ جمعی از دانشجویان دانشگاه تهران: مقام‌ها را در دانشگاه نمی‌پذیریم . صفحه ۲
-   https://www.youtube.com/watch?v=S5vNsx5yfu8
-   2026-12-10T19:01:52+00:00
-11. تعطیلی سراسری در ایران؛ چالش‌های ریاض در برابر حملات حوثی‌های یمن و بیشتر: خبرنگاران
-   https://www.youtube.com/watch?v=aHqTmh8b0ZY
-   2026-12-10T18:30:34+00:00
-12. رنگآهنگ: گفت‌وگو با روزبه اسفندارمز، دنیای موسیقی نامیتو و یادی از وحید صابری
-   https://www.youtube.com/watch?v=3jk04dgHrdU
-   2026-12-10T16:00:33+00:00
-13. برخورد صاعقه‌ها با آسمان خراش در استرالیا
-   https://www.youtube.com/shorts/Vhx1zVR7nAY
-   2026-12-10T15:46:56+00:00
-14. اخبار ساعت شش عصر- پنج‌شنبه ۱۹ آذر- دولت جدید نتانیاهو
-   https://www.youtube.com/watch?v=VMhMu2g7zRY
-   2026-12-10T15:00:25+00:00
-15. «من، مریم، بچه‌ها و ۲۶ نفر دیگر»
-   https://www.youtube.com/shorts/mKekL6RVqIU
-   2026-12-10T14:50:54+00:00
-Keyword matches:
-  [    ] «من، مریم، بچه‌ها و ۲۶ نفر دیگر»
-  [    ] بحران سوخت و صف‌های نفت در ایران
-  [    ] بحران سوخت؛ اعلام تعطیلی روز شنبه در ایران
-  [    ] آیا تغییر دولت اسرائیل مسیر جنگ با ایران را تغییر می‌دهد؟ جام جهان‌نما - جمعه ۲۰ آذر
-  [    ] بلعیدن تلفن همراه توسط یک دختر نوجوان در هند
-  [MATCH] اخبار ساعت شش عصر- جمعه ۲۰ آذر: توقف نتانیاهو در اداره اسرائیل
-  [    ] فیلم جنجال اول آذر مجلس ایران
-  [    ] به‌روز؛ وقتی هنر زندگی روزمره را مملو از شادی می‌کند
-  [    ] آیزنکوت:ایران همچنان تهدیدی برای اسرائیل است-پنجشنبه ۱۹ آذر
-  [    ] روز دانشجو، ۱۶ آذر؛ جمعی از دانشجویان دانشگاه تهران: مقام‌ها را در دانشگاه نمی‌پذیریم . صفحه ۲
-  [    ] تعطیلی سراسری در ایران؛ چالش‌های ریاض در برابر حملات حوثی‌های یمن و بیشتر: خبرنگاران
-  [    ] رنگآهنگ: گفت‌وگو با روزبه اسفندارمز، دنیای موسیقی نامیتو و یادی از وحید صابری
-  [    ] برخورد صاعقه‌ها با آسمان خراش در استرالیا
-  [MATCH] اخبار ساعت شش عصر- پنج‌شنبه ۱۹ آذر- دولت جدید نتانیاهو
-  [    ] «من، مریم، بچه‌ها و ۲۶ نفر دیگر»
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
+No titles
 
 Item: platform=youtube, id=UCHZk9MrT3DGWmVqdsj5y0EA, keywords=['۶۰ دقیقه']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. «من، مریم، بچه‌ها و ۲۶ نفر دیگر»
-   https://www.youtube.com/watch?v=54ac9clU_qs
-   2026-12-11T18:30:02+00:00
-2. بحران سوخت و صف‌های نفت در ایران
-   https://www.youtube.com/shorts/qWFu4k17vR8
-   2026-12-11T18:15:54+00:00
-3. بحران سوخت؛ اعلام تعطیلی روز شنبه در ایران
-   https://www.youtube.com/shorts/dWEUXi53RO0
-   2026-12-11T18:01:54+00:00
-4. آیا تغییر دولت اسرائیل مسیر جنگ با ایران را تغییر می‌دهد؟ جام جهان‌نما - جمعه ۲۰ آذر
-   https://www.youtube.com/watch?v=dxviTyb_LXY
-   2026-12-11T17:23:04+00:00
-5. بلعیدن تلفن همراه توسط یک دختر نوجوان در هند
-   https://www.youtube.com/shorts/cZqaGI5HPAI
-   2026-12-11T16:17:24+00:00
-6. اخبار ساعت شش عصر- جمعه ۲۰ آذر: توقف نتانیاهو در اداره اسرائیل
-   https://www.youtube.com/watch?v=psUVCdbDWGY
-   2026-12-11T15:01:35+00:00
-7. فیلم جنجال اول آذر مجلس ایران
-   https://www.youtube.com/shorts/1apMX0iPw_4
-   2026-12-11T13:42:51+00:00
-8. به‌روز؛ وقتی هنر زندگی روزمره را مملو از شادی می‌کند
-   https://www.youtube.com/watch?v=nbfE6JoJPGU
-   2026-12-10T19:30:01+00:00
-9. آیزنکوت:ایران همچنان تهدیدی برای اسرائیل است-پنجشنبه ۱۹ آذر
-   https://www.youtube.com/watch?v=7RFD1cRl0OE
-   2026-12-10T19:10:58+00:00
-10. روز دانشجو، ۱۶ آذر؛ جمعی از دانشجویان دانشگاه تهران: مقام‌ها را در دانشگاه نمی‌پذیریم . صفحه ۲
-   https://www.youtube.com/watch?v=S5vNsx5yfu8
-   2026-12-10T19:01:52+00:00
-11. تعطیلی سراسری در ایران؛ چالش‌های ریاض در برابر حملات حوثی‌های یمن و بیشتر: خبرنگاران
-   https://www.youtube.com/watch?v=aHqTmh8b0ZY
-   2026-12-10T18:30:34+00:00
-12. رنگآهنگ: گفت‌وگو با روزبه اسفندارمز، دنیای موسیقی نامیتو و یادی از وحید صابری
-   https://www.youtube.com/watch?v=3jk04dgHrdU
-   2026-12-10T16:00:33+00:00
-13. برخورد صاعقه‌ها با آسمان خراش در استرالیا
-   https://www.youtube.com/shorts/Vhx1zVR7nAY
-   2026-12-10T15:46:56+00:00
-14. اخبار ساعت شش عصر- پنج‌شنبه ۱۹ آذر- دولت جدید نتانیاهو
-   https://www.youtube.com/watch?v=VMhMu2g7zRY
-   2026-12-10T15:00:25+00:00
-15. «من، مریم، بچه‌ها و ۲۶ نفر دیگر»
-   https://www.youtube.com/shorts/mKekL6RVqIU
-   2026-12-10T14:50:54+00:00
-Keyword matches:
-  [    ] «من، مریم، بچه‌ها و ۲۶ نفر دیگر»
-  [    ] بحران سوخت و صف‌های نفت در ایران
-  [    ] بحران سوخت؛ اعلام تعطیلی روز شنبه در ایران
-  [    ] آیا تغییر دولت اسرائیل مسیر جنگ با ایران را تغییر می‌دهد؟ جام جهان‌نما - جمعه ۲۰ آذر
-  [    ] بلعیدن تلفن همراه توسط یک دختر نوجوان در هند
-  [    ] اخبار ساعت شش عصر- جمعه ۲۰ آذر: توقف نتانیاهو در اداره اسرائیل
-  [    ] فیلم جنجال اول آذر مجلس ایران
-  [    ] به‌روز؛ وقتی هنر زندگی روزمره را مملو از شادی می‌کند
-  [    ] آیزنکوت:ایران همچنان تهدیدی برای اسرائیل است-پنجشنبه ۱۹ آذر
-  [    ] روز دانشجو، ۱۶ آذر؛ جمعی از دانشجویان دانشگاه تهران: مقام‌ها را در دانشگاه نمی‌پذیریم . صفحه ۲
-  [    ] تعطیلی سراسری در ایران؛ چالش‌های ریاض در برابر حملات حوثی‌های یمن و بیشتر: خبرنگاران
-  [    ] رنگآهنگ: گفت‌وگو با روزبه اسفندارمز، دنیای موسیقی نامیتو و یادی از وحید صابری
-  [    ] برخورد صاعقه‌ها با آسمان خراش در استرالیا
-  [    ] اخبار ساعت شش عصر- پنج‌شنبه ۱۹ آذر- دولت جدید نتانیاهو
-  [    ] «من، مریم، بچه‌ها و ۲۶ نفر دیگر»
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار بامدادی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. حرف آخر با پوریا زراعتی- جلسات مخفی اسرائیل و آمریکا برای جنگ سوم
-   https://www.youtube.com/watch?v=UvQvDWSNAyI
-   2026-12-11T18:46:05+00:00
-2. «پانچ»، بچه‌میمون ژاپنی با عروسک نارنجی، در ۱۶ ماهگی درگذشت
-   https://www.youtube.com/shorts/JMOkshj97Lk
-   2026-12-11T17:24:21+00:00
-3. شیوع گسترده آنفلوانزا در ایران در پی بی‌کفایتی حکومت و کاهش واکسیناسیون
-   https://www.youtube.com/watch?v=hgfgqLRfkdk
-   2026-12-11T16:59:13+00:00
-4. ترامپ: تا آغاز سال آینده میلادی تصمیم مهمی درباره ایران نمی‌گیرم
-   https://www.youtube.com/watch?v=ClSHEVG24Uo
-   2026-12-11T16:39:23+00:00
-5. تداوم اعتراضات حزب‌الله و تاکید دولت لبنان بر عقب‌نشینی نکردن
-   https://www.youtube.com/watch?v=k7V6bGeiTnQ
-   2026-12-11T16:04:27+00:00
-6. عراقچی: روابط جمهوری اسلامی و اقلیم کردستان خوب و رو به گسترش است
-   https://www.youtube.com/shorts/brQxt1QWj4c
-   2026-12-11T16:03:24+00:00
-7. کشتار معترضان مقابل فرمانداری گرگان و رهاسازی پیکر جاویدنامان در جنگل
-   https://www.youtube.com/watch?v=z-QPBaIqcFc
-   2026-12-11T15:20:06+00:00
-8. تجمع دانشجویان دانشگاه تهران در اعتراض به تعطیلی خوابگاه‌ها
-   https://www.youtube.com/shorts/GOYHLbOr2FI
-   2026-12-11T15:10:35+00:00
-9. اخبار عصرگاهی | جمعه ۲۰ آذر
-   https://www.youtube.com/watch?v=vOhpiDBktTk
-   2026-12-11T15:04:25+00:00
-10. درگیری حامیان حزب‌الله با نیروهای امنیتی لبنان در پی تاکید دولت بر خلع سلاح این گروه
-   https://www.youtube.com/watch?v=4rleaDEV9Wo
-   2026-12-11T14:21:43+00:00
-11. شهرام خلدی: ترامپ میزان قاطعیت آیزنکوت در دفاع از امنیت اسرائیل را ارزیابی خواهد کرد
-   https://www.youtube.com/watch?v=JzU_sWYkPCo
-   2026-12-11T14:10:38+00:00
-12. عراقچی: جمهوری اسلامی هم برای جنگ آماده است و هم برای مذاکره
-   https://www.youtube.com/shorts/0m3rlLxVQ54
-   2026-12-11T14:08:45+00:00
-13. مئیر جاودانفر: سیاست ۴۷ ساله جمهوری اسلامی در قبال اسرائیل شکست خورده است
-   https://www.youtube.com/watch?v=iKClaHrIV-g
-   2026-12-11T14:00:04+00:00
-14. نتانیاهو رفت، آیزنکوت آمد
-   https://www.youtube.com/watch?v=UgKIuVjzz_o
-   2026-12-11T13:51:33+00:00
-15. نخست‌وزیر لبنان: در برابر فشارها برای خلع سلاح حزب‌الله عقب‌نشینی نمی‌کنیم
-   https://www.youtube.com/shorts/9QrKOMrjlls
-   2026-12-11T13:12:19+00:00
-Keyword matches:
-  [    ] حرف آخر با پوریا زراعتی- جلسات مخفی اسرائیل و آمریکا برای جنگ سوم
-  [    ] «پانچ»، بچه‌میمون ژاپنی با عروسک نارنجی، در ۱۶ ماهگی درگذشت
-  [    ] شیوع گسترده آنفلوانزا در ایران در پی بی‌کفایتی حکومت و کاهش واکسیناسیون
-  [    ] ترامپ: تا آغاز سال آینده میلادی تصمیم مهمی درباره ایران نمی‌گیرم
-  [    ] تداوم اعتراضات حزب‌الله و تاکید دولت لبنان بر عقب‌نشینی نکردن
-  [    ] عراقچی: روابط جمهوری اسلامی و اقلیم کردستان خوب و رو به گسترش است
-  [    ] کشتار معترضان مقابل فرمانداری گرگان و رهاسازی پیکر جاویدنامان در جنگل
-  [    ] تجمع دانشجویان دانشگاه تهران در اعتراض به تعطیلی خوابگاه‌ها
-  [    ] اخبار عصرگاهی | جمعه ۲۰ آذر
-  [    ] درگیری حامیان حزب‌الله با نیروهای امنیتی لبنان در پی تاکید دولت بر خلع سلاح این گروه
-  [    ] شهرام خلدی: ترامپ میزان قاطعیت آیزنکوت در دفاع از امنیت اسرائیل را ارزیابی خواهد کرد
-  [    ] عراقچی: جمهوری اسلامی هم برای جنگ آماده است و هم برای مذاکره
-  [    ] مئیر جاودانفر: سیاست ۴۷ ساله جمهوری اسلامی در قبال اسرائیل شکست خورده است
-  [    ] نتانیاهو رفت، آیزنکوت آمد
-  [    ] نخست‌وزیر لبنان: در برابر فشارها برای خلع سلاح حزب‌الله عقب‌نشینی نمی‌کنیم
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار شبانگاهی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. حرف آخر با پوریا زراعتی- جلسات مخفی اسرائیل و آمریکا برای جنگ سوم
-   https://www.youtube.com/watch?v=UvQvDWSNAyI
-   2026-12-11T18:46:05+00:00
-2. «پانچ»، بچه‌میمون ژاپنی با عروسک نارنجی، در ۱۶ ماهگی درگذشت
-   https://www.youtube.com/shorts/JMOkshj97Lk
-   2026-12-11T17:24:21+00:00
-3. شیوع گسترده آنفلوانزا در ایران در پی بی‌کفایتی حکومت و کاهش واکسیناسیون
-   https://www.youtube.com/watch?v=hgfgqLRfkdk
-   2026-12-11T16:59:13+00:00
-4. ترامپ: تا آغاز سال آینده میلادی تصمیم مهمی درباره ایران نمی‌گیرم
-   https://www.youtube.com/watch?v=ClSHEVG24Uo
-   2026-12-11T16:39:23+00:00
-5. تداوم اعتراضات حزب‌الله و تاکید دولت لبنان بر عقب‌نشینی نکردن
-   https://www.youtube.com/watch?v=k7V6bGeiTnQ
-   2026-12-11T16:04:27+00:00
-6. عراقچی: روابط جمهوری اسلامی و اقلیم کردستان خوب و رو به گسترش است
-   https://www.youtube.com/shorts/brQxt1QWj4c
-   2026-12-11T16:03:24+00:00
-7. کشتار معترضان مقابل فرمانداری گرگان و رهاسازی پیکر جاویدنامان در جنگل
-   https://www.youtube.com/watch?v=z-QPBaIqcFc
-   2026-12-11T15:20:06+00:00
-8. تجمع دانشجویان دانشگاه تهران در اعتراض به تعطیلی خوابگاه‌ها
-   https://www.youtube.com/shorts/GOYHLbOr2FI
-   2026-12-11T15:10:35+00:00
-9. اخبار عصرگاهی | جمعه ۲۰ آذر
-   https://www.youtube.com/watch?v=vOhpiDBktTk
-   2026-12-11T15:04:25+00:00
-10. درگیری حامیان حزب‌الله با نیروهای امنیتی لبنان در پی تاکید دولت بر خلع سلاح این گروه
-   https://www.youtube.com/watch?v=4rleaDEV9Wo
-   2026-12-11T14:21:43+00:00
-11. شهرام خلدی: ترامپ میزان قاطعیت آیزنکوت در دفاع از امنیت اسرائیل را ارزیابی خواهد کرد
-   https://www.youtube.com/watch?v=JzU_sWYkPCo
-   2026-12-11T14:10:38+00:00
-12. عراقچی: جمهوری اسلامی هم برای جنگ آماده است و هم برای مذاکره
-   https://www.youtube.com/shorts/0m3rlLxVQ54
-   2026-12-11T14:08:45+00:00
-13. مئیر جاودانفر: سیاست ۴۷ ساله جمهوری اسلامی در قبال اسرائیل شکست خورده است
-   https://www.youtube.com/watch?v=iKClaHrIV-g
-   2026-12-11T14:00:04+00:00
-14. نتانیاهو رفت، آیزنکوت آمد
-   https://www.youtube.com/watch?v=UgKIuVjzz_o
-   2026-12-11T13:51:33+00:00
-15. نخست‌وزیر لبنان: در برابر فشارها برای خلع سلاح حزب‌الله عقب‌نشینی نمی‌کنیم
-   https://www.youtube.com/shorts/9QrKOMrjlls
-   2026-12-11T13:12:19+00:00
-Keyword matches:
-  [    ] حرف آخر با پوریا زراعتی- جلسات مخفی اسرائیل و آمریکا برای جنگ سوم
-  [    ] «پانچ»، بچه‌میمون ژاپنی با عروسک نارنجی، در ۱۶ ماهگی درگذشت
-  [    ] شیوع گسترده آنفلوانزا در ایران در پی بی‌کفایتی حکومت و کاهش واکسیناسیون
-  [    ] ترامپ: تا آغاز سال آینده میلادی تصمیم مهمی درباره ایران نمی‌گیرم
-  [    ] تداوم اعتراضات حزب‌الله و تاکید دولت لبنان بر عقب‌نشینی نکردن
-  [    ] عراقچی: روابط جمهوری اسلامی و اقلیم کردستان خوب و رو به گسترش است
-  [    ] کشتار معترضان مقابل فرمانداری گرگان و رهاسازی پیکر جاویدنامان در جنگل
-  [    ] تجمع دانشجویان دانشگاه تهران در اعتراض به تعطیلی خوابگاه‌ها
-  [    ] اخبار عصرگاهی | جمعه ۲۰ آذر
-  [    ] درگیری حامیان حزب‌الله با نیروهای امنیتی لبنان در پی تاکید دولت بر خلع سلاح این گروه
-  [    ] شهرام خلدی: ترامپ میزان قاطعیت آیزنکوت در دفاع از امنیت اسرائیل را ارزیابی خواهد کرد
-  [    ] عراقچی: جمهوری اسلامی هم برای جنگ آماده است و هم برای مذاکره
-  [    ] مئیر جاودانفر: سیاست ۴۷ ساله جمهوری اسلامی در قبال اسرائیل شکست خورده است
-  [    ] نتانیاهو رفت، آیزنکوت آمد
-  [    ] نخست‌وزیر لبنان: در برابر فشارها برای خلع سلاح حزب‌الله عقب‌نشینی نمی‌کنیم
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار بامدادی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | جمعه ۲۰ آذر
+1. اخبار بامدادی | شنبه ۲۱ آذر
+   https://soundcloud.com/iranintl/kfvrqebciea6
+   Unknown
+2. اخبار شبانگاهی | شنبه ۲۱ آذر
+   https://soundcloud.com/iranintl/qgx1mimksgsy
+   Unknown
+3. ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
+   https://soundcloud.com/iranintl/xj8dvdpryj5f
+   Unknown
+4. اخبار عصرگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/xy7arkv27pry
    Unknown
-2. اخبار نیم‌روزی | جمعه ۲۰ آذر
+5. اخبار نیم‌روزی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/vn1weisafqfm
    Unknown
-3. اخبار بامدادی | جمعه ۲۰ آذر
+6. اخبار بامدادی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/9uypkgnnjvaq
    Unknown
-4. اخبار شبانگاهی | جمعه ۲۰ آذر
+7. اخبار شبانگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/tl1ntmufjqen
    Unknown
-5. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
+8. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
    https://soundcloud.com/iranintl/azd518dv0ja8
    Unknown
-6. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
+9. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
    https://soundcloud.com/iranintl/fhdhdqlyomlt
    Unknown
-7. دومینو: تشدید محاصره تا تسلیم کامل
+10. دومینو: تشدید محاصره تا تسلیم کامل
    https://soundcloud.com/iranintl/iu2tjiqzg5sb
    Unknown
-8. اخبار عصرگاهی | پنجشنبه ۱۹ آذر
+11. اخبار عصرگاهی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/pcb9aoyyensv
    Unknown
-9. اخبار نیمروزی | پنجشنبه ۱۹ آذر
+12. اخبار نیمروزی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/wjqnwjrem0pv
    Unknown
-10. اخبار بامدادی | پنجشنبه ۱۹ آذر
+13. اخبار بامدادی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/cichcn6wbiob
    Unknown
-11. اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
+14. اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
    https://soundcloud.com/iranintl/pb4bticct2pi
    Unknown
-12. سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
+15. سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
    https://soundcloud.com/iranintl/knictseulouf
    Unknown
-13. برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
+16. برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
    https://soundcloud.com/iranintl/e7olj7puazvw
    Unknown
-14. ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
+17. ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
    https://soundcloud.com/iranintl/yzjt15x4xpo8
    Unknown
-15. چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
+18. چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
    https://soundcloud.com/iranintl/slik50we3y1o
    Unknown
-16. تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
+19. تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
    https://soundcloud.com/iranintl/addr69y82psk
    Unknown
-17. اخبار عصرگاهی | چهارشنبه ۱۸ آذر
+20. اخبار عصرگاهی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/kfuoqcczxpbj
    Unknown
-18. اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
+21. اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/wa3dhmsymn9v
    Unknown
-19. اخبار بامدادی | چهارشنبه ۱۸ آذر
+22. اخبار بامدادی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/scyhccw9v8ag
    Unknown
-20. اخبار شبانگاهی | چهارشنبه ۱۸ آذر
+23. اخبار شبانگاهی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/5xjvayr7mbmd
    Unknown
-21. سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
+24. سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
    https://soundcloud.com/iranintl/fyccvpx00fju
    Unknown
-22. برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
+25. برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
    https://soundcloud.com/iranintl/fgrhsgnybldr
    Unknown
-23. ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی
+26. ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی
    https://soundcloud.com/iranintl/5ueyrdmovba9
    Unknown
-24. چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
+27. چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
    https://soundcloud.com/iranintl/ssocq4qbpdio
    Unknown
-25. تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
+28. تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
    https://soundcloud.com/iranintl/fc15gwwzwxjz
    Unknown
-26. اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
+29. اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
    https://soundcloud.com/iranintl/uglyydaexdgr
    Unknown
-27. اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
+30. اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
    https://soundcloud.com/iranintl/rn2utxvxghfd
    Unknown
-28. اخبار بامدادی | سه‌شنبه ۱۷ آذر
+31. اخبار بامدادی | سه‌شنبه ۱۷ آذر
    https://soundcloud.com/iranintl/bpcuvej74bpl
    Unknown
-29. اخبار شبانگاهی سه‌شنبه ۱۷ آذر
+32. اخبار شبانگاهی سه‌شنبه ۱۷ آذر
    https://soundcloud.com/iranintl/7gckizbsyxrb
    Unknown
-30. برنامه با کامبیز حسینی | دانشجوی ایرانی چه آینده‌ای دارد؟
+33. برنامه با کامبیز حسینی | دانشجوی ایرانی چه آینده‌ای دارد؟
    https://soundcloud.com/iranintl/naxzgfljgwwr
    Unknown
-31. سیاست با مراد ویسی: چراغ سبز آیزنکوت به حمله مشترک آمریکا و اسرائیل
+34. سیاست با مراد ویسی: چراغ سبز آیزنکوت به حمله مشترک آمریکا و اسرائیل
    https://soundcloud.com/iranintl/vtgncjfrpvky
    Unknown
-32. چشم‌انداز: دولت جدید اسرائیل و حمله دقیقه ۹۰ نتانیاهو به ایران
+35. چشم‌انداز: دولت جدید اسرائیل و حمله دقیقه ۹۰ نتانیاهو به ایران
    https://soundcloud.com/iranintl/xzi9els8inqp
    Unknown
-33. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از حمله نظامی به جمهوری اسلامی
+36. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از حمله نظامی به جمهوری اسلامی
    https://soundcloud.com/iranintl/anx2vsnwqjxz
    Unknown
-34. تیتراول با نیوشا صارمی: حمایت قاطع آیزنکوت از حمله جدید به ایران؛ بازگشت اعتراضات به دانشگاه
+37. تیتراول با نیوشا صارمی: حمایت قاطع آیزنکوت از حمله جدید به ایران؛ بازگشت اعتراضات به دانشگاه
    https://soundcloud.com/iranintl/ddehqqnzuviz
    Unknown
-35. اخبار عصرگاهی | دوشنبه ۱۶ آذر
+38. اخبار عصرگاهی | دوشنبه ۱۶ آذر
    https://soundcloud.com/iranintl/mgsfzshnnxzy
    Unknown
-36. اخبار نیم‌روزی | دوشنبه ۱۶ آذر
+39. اخبار نیم‌روزی | دوشنبه ۱۶ آذر
    https://soundcloud.com/iranintl/rwhut2xvdcof
    Unknown
-37. اخبار بامدادی | دوشنبه ۱۶ آذر
+40. اخبار بامدادی | دوشنبه ۱۶ آذر
    https://soundcloud.com/iranintl/bnacyffz7xye
    Unknown
-38. اخبار شبانگاهی | دوشنبه ۱۶ آذر
-   https://soundcloud.com/iranintl/zgjxdebxjsrz
-   Unknown
-39. سیاست با مراد ویسی: اجماع در اسرائیل برای حمله
-   https://soundcloud.com/iranintl/pas4ufrtc3tb
-   Unknown
-40. چشم‌انداز: چرا مقامات دولت پزشکیان به سیم آخر زده‌اند؟!
-   https://soundcloud.com/iranintl/nwiqtylauzdm
-   Unknown
 Titles:
+  [MATCH] اخبار بامدادی | شنبه ۲۱ آذر
+  [    ] اخبار شبانگاهی | شنبه ۲۱ آذر
+  [    ] ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
   [    ] اخبار عصرگاهی | جمعه ۲۰ آذر
   [    ] اخبار نیم‌روزی | جمعه ۲۰ آذر
   [MATCH] اخبار بامدادی | جمعه ۲۰ آذر
@@ -423,134 +186,134 @@ Titles:
   [    ] اخبار عصرگاهی | دوشنبه ۱۶ آذر
   [    ] اخبار نیم‌روزی | دوشنبه ۱۶ آذر
   [MATCH] اخبار بامدادی | دوشنبه ۱۶ آذر
-  [    ] اخبار شبانگاهی | دوشنبه ۱۶ آذر
-  [    ] سیاست با مراد ویسی: اجماع در اسرائیل برای حمله
-  [    ] چشم‌انداز: چرا مقامات دولت پزشکیان به سیم آخر زده‌اند؟!
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار نیمروزی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | جمعه ۲۰ آذر
+1. اخبار بامدادی | شنبه ۲۱ آذر
+   https://soundcloud.com/iranintl/kfvrqebciea6
+   Unknown
+2. اخبار شبانگاهی | شنبه ۲۱ آذر
+   https://soundcloud.com/iranintl/qgx1mimksgsy
+   Unknown
+3. ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
+   https://soundcloud.com/iranintl/xj8dvdpryj5f
+   Unknown
+4. اخبار عصرگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/xy7arkv27pry
    Unknown
-2. اخبار نیم‌روزی | جمعه ۲۰ آذر
+5. اخبار نیم‌روزی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/vn1weisafqfm
    Unknown
-3. اخبار بامدادی | جمعه ۲۰ آذر
+6. اخبار بامدادی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/9uypkgnnjvaq
    Unknown
-4. اخبار شبانگاهی | جمعه ۲۰ آذر
+7. اخبار شبانگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/tl1ntmufjqen
    Unknown
-5. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
+8. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
    https://soundcloud.com/iranintl/azd518dv0ja8
    Unknown
-6. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
+9. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
    https://soundcloud.com/iranintl/fhdhdqlyomlt
    Unknown
-7. دومینو: تشدید محاصره تا تسلیم کامل
+10. دومینو: تشدید محاصره تا تسلیم کامل
    https://soundcloud.com/iranintl/iu2tjiqzg5sb
    Unknown
-8. اخبار عصرگاهی | پنجشنبه ۱۹ آذر
+11. اخبار عصرگاهی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/pcb9aoyyensv
    Unknown
-9. اخبار نیمروزی | پنجشنبه ۱۹ آذر
+12. اخبار نیمروزی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/wjqnwjrem0pv
    Unknown
-10. اخبار بامدادی | پنجشنبه ۱۹ آذر
+13. اخبار بامدادی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/cichcn6wbiob
    Unknown
-11. اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
+14. اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
    https://soundcloud.com/iranintl/pb4bticct2pi
    Unknown
-12. سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
+15. سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
    https://soundcloud.com/iranintl/knictseulouf
    Unknown
-13. برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
+16. برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
    https://soundcloud.com/iranintl/e7olj7puazvw
    Unknown
-14. ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
+17. ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
    https://soundcloud.com/iranintl/yzjt15x4xpo8
    Unknown
-15. چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
+18. چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
    https://soundcloud.com/iranintl/slik50we3y1o
    Unknown
-16. تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
+19. تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
    https://soundcloud.com/iranintl/addr69y82psk
    Unknown
-17. اخبار عصرگاهی | چهارشنبه ۱۸ آذر
+20. اخبار عصرگاهی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/kfuoqcczxpbj
    Unknown
-18. اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
+21. اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/wa3dhmsymn9v
    Unknown
-19. اخبار بامدادی | چهارشنبه ۱۸ آذر
+22. اخبار بامدادی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/scyhccw9v8ag
    Unknown
-20. اخبار شبانگاهی | چهارشنبه ۱۸ آذر
+23. اخبار شبانگاهی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/5xjvayr7mbmd
    Unknown
-21. سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
+24. سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
    https://soundcloud.com/iranintl/fyccvpx00fju
    Unknown
-22. برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
+25. برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
    https://soundcloud.com/iranintl/fgrhsgnybldr
    Unknown
-23. ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی
+26. ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی
    https://soundcloud.com/iranintl/5ueyrdmovba9
    Unknown
-24. چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
+27. چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
    https://soundcloud.com/iranintl/ssocq4qbpdio
    Unknown
-25. تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
+28. تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
    https://soundcloud.com/iranintl/fc15gwwzwxjz
    Unknown
-26. اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
+29. اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
    https://soundcloud.com/iranintl/uglyydaexdgr
    Unknown
-27. اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
+30. اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
    https://soundcloud.com/iranintl/rn2utxvxghfd
    Unknown
-28. اخبار بامدادی | سه‌شنبه ۱۷ آذر
+31. اخبار بامدادی | سه‌شنبه ۱۷ آذر
    https://soundcloud.com/iranintl/bpcuvej74bpl
    Unknown
-29. اخبار شبانگاهی سه‌شنبه ۱۷ آذر
+32. اخبار شبانگاهی سه‌شنبه ۱۷ آذر
    https://soundcloud.com/iranintl/7gckizbsyxrb
    Unknown
-30. برنامه با کامبیز حسینی | دانشجوی ایرانی چه آینده‌ای دارد؟
+33. برنامه با کامبیز حسینی | دانشجوی ایرانی چه آینده‌ای دارد؟
    https://soundcloud.com/iranintl/naxzgfljgwwr
    Unknown
-31. سیاست با مراد ویسی: چراغ سبز آیزنکوت به حمله مشترک آمریکا و اسرائیل
+34. سیاست با مراد ویسی: چراغ سبز آیزنکوت به حمله مشترک آمریکا و اسرائیل
    https://soundcloud.com/iranintl/vtgncjfrpvky
    Unknown
-32. چشم‌انداز: دولت جدید اسرائیل و حمله دقیقه ۹۰ نتانیاهو به ایران
+35. چشم‌انداز: دولت جدید اسرائیل و حمله دقیقه ۹۰ نتانیاهو به ایران
    https://soundcloud.com/iranintl/xzi9els8inqp
    Unknown
-33. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از حمله نظامی به جمهوری اسلامی
+36. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از حمله نظامی به جمهوری اسلامی
    https://soundcloud.com/iranintl/anx2vsnwqjxz
    Unknown
-34. تیتراول با نیوشا صارمی: حمایت قاطع آیزنکوت از حمله جدید به ایران؛ بازگشت اعتراضات به دانشگاه
+37. تیتراول با نیوشا صارمی: حمایت قاطع آیزنکوت از حمله جدید به ایران؛ بازگشت اعتراضات به دانشگاه
    https://soundcloud.com/iranintl/ddehqqnzuviz
    Unknown
-35. اخبار عصرگاهی | دوشنبه ۱۶ آذر
+38. اخبار عصرگاهی | دوشنبه ۱۶ آذر
    https://soundcloud.com/iranintl/mgsfzshnnxzy
    Unknown
-36. اخبار نیم‌روزی | دوشنبه ۱۶ آذر
+39. اخبار نیم‌روزی | دوشنبه ۱۶ آذر
    https://soundcloud.com/iranintl/rwhut2xvdcof
    Unknown
-37. اخبار بامدادی | دوشنبه ۱۶ آذر
+40. اخبار بامدادی | دوشنبه ۱۶ آذر
    https://soundcloud.com/iranintl/bnacyffz7xye
    Unknown
-38. اخبار شبانگاهی | دوشنبه ۱۶ آذر
-   https://soundcloud.com/iranintl/zgjxdebxjsrz
-   Unknown
-39. سیاست با مراد ویسی: اجماع در اسرائیل برای حمله
-   https://soundcloud.com/iranintl/pas4ufrtc3tb
-   Unknown
-40. چشم‌انداز: چرا مقامات دولت پزشکیان به سیم آخر زده‌اند؟!
-   https://soundcloud.com/iranintl/nwiqtylauzdm
-   Unknown
 Titles:
+  [    ] اخبار بامدادی | شنبه ۲۱ آذر
+  [    ] اخبار شبانگاهی | شنبه ۲۱ آذر
+  [    ] ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
   [    ] اخبار عصرگاهی | جمعه ۲۰ آذر
   [    ] اخبار نیم‌روزی | جمعه ۲۰ آذر
   [    ] اخبار بامدادی | جمعه ۲۰ آذر
@@ -588,134 +351,134 @@ Titles:
   [    ] اخبار عصرگاهی | دوشنبه ۱۶ آذر
   [    ] اخبار نیم‌روزی | دوشنبه ۱۶ آذر
   [    ] اخبار بامدادی | دوشنبه ۱۶ آذر
-  [    ] اخبار شبانگاهی | دوشنبه ۱۶ آذر
-  [    ] سیاست با مراد ویسی: اجماع در اسرائیل برای حمله
-  [    ] چشم‌انداز: چرا مقامات دولت پزشکیان به سیم آخر زده‌اند؟!
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار شبانگاهی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | جمعه ۲۰ آذر
+1. اخبار بامدادی | شنبه ۲۱ آذر
+   https://soundcloud.com/iranintl/kfvrqebciea6
+   Unknown
+2. اخبار شبانگاهی | شنبه ۲۱ آذر
+   https://soundcloud.com/iranintl/qgx1mimksgsy
+   Unknown
+3. ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
+   https://soundcloud.com/iranintl/xj8dvdpryj5f
+   Unknown
+4. اخبار عصرگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/xy7arkv27pry
    Unknown
-2. اخبار نیم‌روزی | جمعه ۲۰ آذر
+5. اخبار نیم‌روزی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/vn1weisafqfm
    Unknown
-3. اخبار بامدادی | جمعه ۲۰ آذر
+6. اخبار بامدادی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/9uypkgnnjvaq
    Unknown
-4. اخبار شبانگاهی | جمعه ۲۰ آذر
+7. اخبار شبانگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/tl1ntmufjqen
    Unknown
-5. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
+8. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
    https://soundcloud.com/iranintl/azd518dv0ja8
    Unknown
-6. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
+9. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
    https://soundcloud.com/iranintl/fhdhdqlyomlt
    Unknown
-7. دومینو: تشدید محاصره تا تسلیم کامل
+10. دومینو: تشدید محاصره تا تسلیم کامل
    https://soundcloud.com/iranintl/iu2tjiqzg5sb
    Unknown
-8. اخبار عصرگاهی | پنجشنبه ۱۹ آذر
+11. اخبار عصرگاهی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/pcb9aoyyensv
    Unknown
-9. اخبار نیمروزی | پنجشنبه ۱۹ آذر
+12. اخبار نیمروزی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/wjqnwjrem0pv
    Unknown
-10. اخبار بامدادی | پنجشنبه ۱۹ آذر
+13. اخبار بامدادی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/cichcn6wbiob
    Unknown
-11. اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
+14. اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
    https://soundcloud.com/iranintl/pb4bticct2pi
    Unknown
-12. سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
+15. سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
    https://soundcloud.com/iranintl/knictseulouf
    Unknown
-13. برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
+16. برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
    https://soundcloud.com/iranintl/e7olj7puazvw
    Unknown
-14. ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
+17. ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
    https://soundcloud.com/iranintl/yzjt15x4xpo8
    Unknown
-15. چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
+18. چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
    https://soundcloud.com/iranintl/slik50we3y1o
    Unknown
-16. تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
+19. تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
    https://soundcloud.com/iranintl/addr69y82psk
    Unknown
-17. اخبار عصرگاهی | چهارشنبه ۱۸ آذر
+20. اخبار عصرگاهی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/kfuoqcczxpbj
    Unknown
-18. اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
+21. اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/wa3dhmsymn9v
    Unknown
-19. اخبار بامدادی | چهارشنبه ۱۸ آذر
+22. اخبار بامدادی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/scyhccw9v8ag
    Unknown
-20. اخبار شبانگاهی | چهارشنبه ۱۸ آذر
+23. اخبار شبانگاهی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/5xjvayr7mbmd
    Unknown
-21. سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
+24. سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
    https://soundcloud.com/iranintl/fyccvpx00fju
    Unknown
-22. برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
+25. برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
    https://soundcloud.com/iranintl/fgrhsgnybldr
    Unknown
-23. ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی
+26. ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی
    https://soundcloud.com/iranintl/5ueyrdmovba9
    Unknown
-24. چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
+27. چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
    https://soundcloud.com/iranintl/ssocq4qbpdio
    Unknown
-25. تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
+28. تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
    https://soundcloud.com/iranintl/fc15gwwzwxjz
    Unknown
-26. اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
+29. اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
    https://soundcloud.com/iranintl/uglyydaexdgr
    Unknown
-27. اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
+30. اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
    https://soundcloud.com/iranintl/rn2utxvxghfd
    Unknown
-28. اخبار بامدادی | سه‌شنبه ۱۷ آذر
+31. اخبار بامدادی | سه‌شنبه ۱۷ آذر
    https://soundcloud.com/iranintl/bpcuvej74bpl
    Unknown
-29. اخبار شبانگاهی سه‌شنبه ۱۷ آذر
+32. اخبار شبانگاهی سه‌شنبه ۱۷ آذر
    https://soundcloud.com/iranintl/7gckizbsyxrb
    Unknown
-30. برنامه با کامبیز حسینی | دانشجوی ایرانی چه آینده‌ای دارد؟
+33. برنامه با کامبیز حسینی | دانشجوی ایرانی چه آینده‌ای دارد؟
    https://soundcloud.com/iranintl/naxzgfljgwwr
    Unknown
-31. سیاست با مراد ویسی: چراغ سبز آیزنکوت به حمله مشترک آمریکا و اسرائیل
+34. سیاست با مراد ویسی: چراغ سبز آیزنکوت به حمله مشترک آمریکا و اسرائیل
    https://soundcloud.com/iranintl/vtgncjfrpvky
    Unknown
-32. چشم‌انداز: دولت جدید اسرائیل و حمله دقیقه ۹۰ نتانیاهو به ایران
+35. چشم‌انداز: دولت جدید اسرائیل و حمله دقیقه ۹۰ نتانیاهو به ایران
    https://soundcloud.com/iranintl/xzi9els8inqp
    Unknown
-33. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از حمله نظامی به جمهوری اسلامی
+36. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از حمله نظامی به جمهوری اسلامی
    https://soundcloud.com/iranintl/anx2vsnwqjxz
    Unknown
-34. تیتراول با نیوشا صارمی: حمایت قاطع آیزنکوت از حمله جدید به ایران؛ بازگشت اعتراضات به دانشگاه
+37. تیتراول با نیوشا صارمی: حمایت قاطع آیزنکوت از حمله جدید به ایران؛ بازگشت اعتراضات به دانشگاه
    https://soundcloud.com/iranintl/ddehqqnzuviz
    Unknown
-35. اخبار عصرگاهی | دوشنبه ۱۶ آذر
+38. اخبار عصرگاهی | دوشنبه ۱۶ آذر
    https://soundcloud.com/iranintl/mgsfzshnnxzy
    Unknown
-36. اخبار نیم‌روزی | دوشنبه ۱۶ آذر
+39. اخبار نیم‌روزی | دوشنبه ۱۶ آذر
    https://soundcloud.com/iranintl/rwhut2xvdcof
    Unknown
-37. اخبار بامدادی | دوشنبه ۱۶ آذر
+40. اخبار بامدادی | دوشنبه ۱۶ آذر
    https://soundcloud.com/iranintl/bnacyffz7xye
    Unknown
-38. اخبار شبانگاهی | دوشنبه ۱۶ آذر
-   https://soundcloud.com/iranintl/zgjxdebxjsrz
-   Unknown
-39. سیاست با مراد ویسی: اجماع در اسرائیل برای حمله
-   https://soundcloud.com/iranintl/pas4ufrtc3tb
-   Unknown
-40. چشم‌انداز: چرا مقامات دولت پزشکیان به سیم آخر زده‌اند؟!
-   https://soundcloud.com/iranintl/nwiqtylauzdm
-   Unknown
 Titles:
+  [    ] اخبار بامدادی | شنبه ۲۱ آذر
+  [MATCH] اخبار شبانگاهی | شنبه ۲۱ آذر
+  [    ] ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
   [    ] اخبار عصرگاهی | جمعه ۲۰ آذر
   [    ] اخبار نیم‌روزی | جمعه ۲۰ آذر
   [    ] اخبار بامدادی | جمعه ۲۰ آذر
@@ -753,9 +516,6 @@ Titles:
   [    ] اخبار عصرگاهی | دوشنبه ۱۶ آذر
   [    ] اخبار نیم‌روزی | دوشنبه ۱۶ آذر
   [    ] اخبار بامدادی | دوشنبه ۱۶ آذر
-  [MATCH] اخبار شبانگاهی | دوشنبه ۱۶ آذر
-  [    ] سیاست با مراد ویسی: اجماع در اسرائیل برای حمله
-  [    ] چشم‌انداز: چرا مقامات دولت پزشکیان به سیم آخر زده‌اند؟!
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/bbcpersian, keywords=['جام جهان\u200cنما']
 SoundCloud: https://soundcloud.com/bbcpersian
@@ -924,224 +684,74 @@ Titles:
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['نیم']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. حرف آخر با پوریا زراعتی- جلسات مخفی اسرائیل و آمریکا برای جنگ سوم
-   https://www.youtube.com/watch?v=UvQvDWSNAyI
-   2026-12-11T18:46:05+00:00
-2. «پانچ»، بچه‌میمون ژاپنی با عروسک نارنجی، در ۱۶ ماهگی درگذشت
-   https://www.youtube.com/shorts/JMOkshj97Lk
-   2026-12-11T17:24:21+00:00
-3. شیوع گسترده آنفلوانزا در ایران در پی بی‌کفایتی حکومت و کاهش واکسیناسیون
-   https://www.youtube.com/watch?v=hgfgqLRfkdk
-   2026-12-11T16:59:13+00:00
-4. ترامپ: تا آغاز سال آینده میلادی تصمیم مهمی درباره ایران نمی‌گیرم
-   https://www.youtube.com/watch?v=ClSHEVG24Uo
-   2026-12-11T16:39:23+00:00
-5. تداوم اعتراضات حزب‌الله و تاکید دولت لبنان بر عقب‌نشینی نکردن
-   https://www.youtube.com/watch?v=k7V6bGeiTnQ
-   2026-12-11T16:04:27+00:00
-6. عراقچی: روابط جمهوری اسلامی و اقلیم کردستان خوب و رو به گسترش است
-   https://www.youtube.com/shorts/brQxt1QWj4c
-   2026-12-11T16:03:24+00:00
-7. کشتار معترضان مقابل فرمانداری گرگان و رهاسازی پیکر جاویدنامان در جنگل
-   https://www.youtube.com/watch?v=z-QPBaIqcFc
-   2026-12-11T15:20:06+00:00
-8. تجمع دانشجویان دانشگاه تهران در اعتراض به تعطیلی خوابگاه‌ها
-   https://www.youtube.com/shorts/GOYHLbOr2FI
-   2026-12-11T15:10:35+00:00
-9. اخبار عصرگاهی | جمعه ۲۰ آذر
-   https://www.youtube.com/watch?v=vOhpiDBktTk
-   2026-12-11T15:04:25+00:00
-10. درگیری حامیان حزب‌الله با نیروهای امنیتی لبنان در پی تاکید دولت بر خلع سلاح این گروه
-   https://www.youtube.com/watch?v=4rleaDEV9Wo
-   2026-12-11T14:21:43+00:00
-11. شهرام خلدی: ترامپ میزان قاطعیت آیزنکوت در دفاع از امنیت اسرائیل را ارزیابی خواهد کرد
-   https://www.youtube.com/watch?v=JzU_sWYkPCo
-   2026-12-11T14:10:38+00:00
-12. عراقچی: جمهوری اسلامی هم برای جنگ آماده است و هم برای مذاکره
-   https://www.youtube.com/shorts/0m3rlLxVQ54
-   2026-12-11T14:08:45+00:00
-13. مئیر جاودانفر: سیاست ۴۷ ساله جمهوری اسلامی در قبال اسرائیل شکست خورده است
-   https://www.youtube.com/watch?v=iKClaHrIV-g
-   2026-12-11T14:00:04+00:00
-14. نتانیاهو رفت، آیزنکوت آمد
-   https://www.youtube.com/watch?v=UgKIuVjzz_o
-   2026-12-11T13:51:33+00:00
-15. نخست‌وزیر لبنان: در برابر فشارها برای خلع سلاح حزب‌الله عقب‌نشینی نمی‌کنیم
-   https://www.youtube.com/shorts/9QrKOMrjlls
-   2026-12-11T13:12:19+00:00
-Keyword matches:
-  [    ] حرف آخر با پوریا زراعتی- جلسات مخفی اسرائیل و آمریکا برای جنگ سوم
-  [    ] «پانچ»، بچه‌میمون ژاپنی با عروسک نارنجی، در ۱۶ ماهگی درگذشت
-  [    ] شیوع گسترده آنفلوانزا در ایران در پی بی‌کفایتی حکومت و کاهش واکسیناسیون
-  [    ] ترامپ: تا آغاز سال آینده میلادی تصمیم مهمی درباره ایران نمی‌گیرم
-  [    ] تداوم اعتراضات حزب‌الله و تاکید دولت لبنان بر عقب‌نشینی نکردن
-  [    ] عراقچی: روابط جمهوری اسلامی و اقلیم کردستان خوب و رو به گسترش است
-  [    ] کشتار معترضان مقابل فرمانداری گرگان و رهاسازی پیکر جاویدنامان در جنگل
-  [    ] تجمع دانشجویان دانشگاه تهران در اعتراض به تعطیلی خوابگاه‌ها
-  [    ] اخبار عصرگاهی | جمعه ۲۰ آذر
-  [    ] درگیری حامیان حزب‌الله با نیروهای امنیتی لبنان در پی تاکید دولت بر خلع سلاح این گروه
-  [    ] شهرام خلدی: ترامپ میزان قاطعیت آیزنکوت در دفاع از امنیت اسرائیل را ارزیابی خواهد کرد
-  [    ] عراقچی: جمهوری اسلامی هم برای جنگ آماده است و هم برای مذاکره
-  [    ] مئیر جاودانفر: سیاست ۴۷ ساله جمهوری اسلامی در قبال اسرائیل شکست خورده است
-  [    ] نتانیاهو رفت، آیزنکوت آمد
-  [MATCH] نخست‌وزیر لبنان: در برابر فشارها برای خلع سلاح حزب‌الله عقب‌نشینی نمی‌کنیم
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 Building channel_catalog.md
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. «من، مریم، بچه‌ها و ۲۶ نفر دیگر»
-   https://www.youtube.com/watch?v=54ac9clU_qs
-   2026-12-11T18:30:02+00:00
-2. بحران سوخت و صف‌های نفت در ایران
-   https://www.youtube.com/shorts/qWFu4k17vR8
-   2026-12-11T18:15:54+00:00
-3. بحران سوخت؛ اعلام تعطیلی روز شنبه در ایران
-   https://www.youtube.com/shorts/dWEUXi53RO0
-   2026-12-11T18:01:54+00:00
-4. آیا تغییر دولت اسرائیل مسیر جنگ با ایران را تغییر می‌دهد؟ جام جهان‌نما - جمعه ۲۰ آذر
-   https://www.youtube.com/watch?v=dxviTyb_LXY
-   2026-12-11T17:23:04+00:00
-5. بلعیدن تلفن همراه توسط یک دختر نوجوان در هند
-   https://www.youtube.com/shorts/cZqaGI5HPAI
-   2026-12-11T16:17:24+00:00
-6. اخبار ساعت شش عصر- جمعه ۲۰ آذر: توقف نتانیاهو در اداره اسرائیل
-   https://www.youtube.com/watch?v=psUVCdbDWGY
-   2026-12-11T15:01:35+00:00
-7. فیلم جنجال اول آذر مجلس ایران
-   https://www.youtube.com/shorts/1apMX0iPw_4
-   2026-12-11T13:42:51+00:00
-8. به‌روز؛ وقتی هنر زندگی روزمره را مملو از شادی می‌کند
-   https://www.youtube.com/watch?v=nbfE6JoJPGU
-   2026-12-10T19:30:01+00:00
-9. آیزنکوت:ایران همچنان تهدیدی برای اسرائیل است-پنجشنبه ۱۹ آذر
-   https://www.youtube.com/watch?v=7RFD1cRl0OE
-   2026-12-10T19:10:58+00:00
-10. روز دانشجو، ۱۶ آذر؛ جمعی از دانشجویان دانشگاه تهران: مقام‌ها را در دانشگاه نمی‌پذیریم . صفحه ۲
-   https://www.youtube.com/watch?v=S5vNsx5yfu8
-   2026-12-10T19:01:52+00:00
-11. تعطیلی سراسری در ایران؛ چالش‌های ریاض در برابر حملات حوثی‌های یمن و بیشتر: خبرنگاران
-   https://www.youtube.com/watch?v=aHqTmh8b0ZY
-   2026-12-10T18:30:34+00:00
-12. رنگآهنگ: گفت‌وگو با روزبه اسفندارمز، دنیای موسیقی نامیتو و یادی از وحید صابری
-   https://www.youtube.com/watch?v=3jk04dgHrdU
-   2026-12-10T16:00:33+00:00
-13. برخورد صاعقه‌ها با آسمان خراش در استرالیا
-   https://www.youtube.com/shorts/Vhx1zVR7nAY
-   2026-12-10T15:46:56+00:00
-14. اخبار ساعت شش عصر- پنج‌شنبه ۱۹ آذر- دولت جدید نتانیاهو
-   https://www.youtube.com/watch?v=VMhMu2g7zRY
-   2026-12-10T15:00:25+00:00
-15. «من، مریم، بچه‌ها و ۲۶ نفر دیگر»
-   https://www.youtube.com/shorts/mKekL6RVqIU
-   2026-12-10T14:50:54+00:00
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. حرف آخر با پوریا زراعتی- جلسات مخفی اسرائیل و آمریکا برای جنگ سوم
-   https://www.youtube.com/watch?v=UvQvDWSNAyI
-   2026-12-11T18:46:05+00:00
-2. «پانچ»، بچه‌میمون ژاپنی با عروسک نارنجی، در ۱۶ ماهگی درگذشت
-   https://www.youtube.com/shorts/JMOkshj97Lk
-   2026-12-11T17:24:21+00:00
-3. شیوع گسترده آنفلوانزا در ایران در پی بی‌کفایتی حکومت و کاهش واکسیناسیون
-   https://www.youtube.com/watch?v=hgfgqLRfkdk
-   2026-12-11T16:59:13+00:00
-4. ترامپ: تا آغاز سال آینده میلادی تصمیم مهمی درباره ایران نمی‌گیرم
-   https://www.youtube.com/watch?v=ClSHEVG24Uo
-   2026-12-11T16:39:23+00:00
-5. تداوم اعتراضات حزب‌الله و تاکید دولت لبنان بر عقب‌نشینی نکردن
-   https://www.youtube.com/watch?v=k7V6bGeiTnQ
-   2026-12-11T16:04:27+00:00
-6. عراقچی: روابط جمهوری اسلامی و اقلیم کردستان خوب و رو به گسترش است
-   https://www.youtube.com/shorts/brQxt1QWj4c
-   2026-12-11T16:03:24+00:00
-7. کشتار معترضان مقابل فرمانداری گرگان و رهاسازی پیکر جاویدنامان در جنگل
-   https://www.youtube.com/watch?v=z-QPBaIqcFc
-   2026-12-11T15:20:06+00:00
-8. تجمع دانشجویان دانشگاه تهران در اعتراض به تعطیلی خوابگاه‌ها
-   https://www.youtube.com/shorts/GOYHLbOr2FI
-   2026-12-11T15:10:35+00:00
-9. اخبار عصرگاهی | جمعه ۲۰ آذر
-   https://www.youtube.com/watch?v=vOhpiDBktTk
-   2026-12-11T15:04:25+00:00
-10. درگیری حامیان حزب‌الله با نیروهای امنیتی لبنان در پی تاکید دولت بر خلع سلاح این گروه
-   https://www.youtube.com/watch?v=4rleaDEV9Wo
-   2026-12-11T14:21:43+00:00
-11. شهرام خلدی: ترامپ میزان قاطعیت آیزنکوت در دفاع از امنیت اسرائیل را ارزیابی خواهد کرد
-   https://www.youtube.com/watch?v=JzU_sWYkPCo
-   2026-12-11T14:10:38+00:00
-12. عراقچی: جمهوری اسلامی هم برای جنگ آماده است و هم برای مذاکره
-   https://www.youtube.com/shorts/0m3rlLxVQ54
-   2026-12-11T14:08:45+00:00
-13. مئیر جاودانفر: سیاست ۴۷ ساله جمهوری اسلامی در قبال اسرائیل شکست خورده است
-   https://www.youtube.com/watch?v=iKClaHrIV-g
-   2026-12-11T14:00:04+00:00
-14. نتانیاهو رفت، آیزنکوت آمد
-   https://www.youtube.com/watch?v=UgKIuVjzz_o
-   2026-12-11T13:51:33+00:00
-15. نخست‌وزیر لبنان: در برابر فشارها برای خلع سلاح حزب‌الله عقب‌نشینی نمی‌کنیم
-   https://www.youtube.com/shorts/9QrKOMrjlls
-   2026-12-11T13:12:19+00:00
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | جمعه ۲۰ آذر
+1. اخبار بامدادی | شنبه ۲۱ آذر
+   https://soundcloud.com/iranintl/kfvrqebciea6
+   Unknown
+2. اخبار شبانگاهی | شنبه ۲۱ آذر
+   https://soundcloud.com/iranintl/qgx1mimksgsy
+   Unknown
+3. ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
+   https://soundcloud.com/iranintl/xj8dvdpryj5f
+   Unknown
+4. اخبار عصرگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/xy7arkv27pry
    Unknown
-2. اخبار نیم‌روزی | جمعه ۲۰ آذر
+5. اخبار نیم‌روزی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/vn1weisafqfm
    Unknown
-3. اخبار بامدادی | جمعه ۲۰ آذر
+6. اخبار بامدادی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/9uypkgnnjvaq
    Unknown
-4. اخبار شبانگاهی | جمعه ۲۰ آذر
+7. اخبار شبانگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/tl1ntmufjqen
    Unknown
-5. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
+8. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
    https://soundcloud.com/iranintl/azd518dv0ja8
    Unknown
-6. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
+9. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
    https://soundcloud.com/iranintl/fhdhdqlyomlt
    Unknown
-7. دومینو: تشدید محاصره تا تسلیم کامل
+10. دومینو: تشدید محاصره تا تسلیم کامل
    https://soundcloud.com/iranintl/iu2tjiqzg5sb
    Unknown
-8. اخبار عصرگاهی | پنجشنبه ۱۹ آذر
+11. اخبار عصرگاهی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/pcb9aoyyensv
    Unknown
-9. اخبار نیمروزی | پنجشنبه ۱۹ آذر
+12. اخبار نیمروزی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/wjqnwjrem0pv
    Unknown
-10. اخبار بامدادی | پنجشنبه ۱۹ آذر
+13. اخبار بامدادی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/cichcn6wbiob
    Unknown
-11. اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
+14. اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
    https://soundcloud.com/iranintl/pb4bticct2pi
    Unknown
-12. سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
+15. سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
    https://soundcloud.com/iranintl/knictseulouf
    Unknown
-13. برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
+16. برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
    https://soundcloud.com/iranintl/e7olj7puazvw
    Unknown
-14. ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
+17. ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
    https://soundcloud.com/iranintl/yzjt15x4xpo8
    Unknown
-15. چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
+18. چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
    https://soundcloud.com/iranintl/slik50we3y1o
    Unknown
-16. تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
+19. تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
    https://soundcloud.com/iranintl/addr69y82psk
    Unknown
-17. اخبار عصرگاهی | چهارشنبه ۱۸ آذر
+20. اخبار عصرگاهی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/kfuoqcczxpbj
-   Unknown
-18. اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
-   https://soundcloud.com/iranintl/wa3dhmsymn9v
-   Unknown
-19. اخبار بامدادی | چهارشنبه ۱۸ آذر
-   https://soundcloud.com/iranintl/scyhccw9v8ag
-   Unknown
-20. اخبار شبانگاهی | چهارشنبه ۱۸ آذر
-   https://soundcloud.com/iranintl/5xjvayr7mbmd
    Unknown
 SoundCloud: https://soundcloud.com/bbcpersian
 Found 80 tracks
@@ -1206,5 +816,5 @@ Found 80 tracks
    https://soundcloud.com/bbcpersian/taasuomj7aoc
    Unknown
 Saved: data/channel_catalog.md
-Saved: data/catalog_index.json (70 items)
+Saved: data/catalog_index.json (40 items)
 ✅ Catalog Issue updated: #4 → https://github.com/alipoorkaramali/youtube-news-watcher/issues/4
