@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-13T11:00:56.382894+00:00
-Generated (Iran): 2026-12-13T14:30:56.382913+00:00
+Generated (UTC):  2026-12-13T15:01:02.225575+00:00
+Generated (Iran): 2026-12-13T18:31:02.225591+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-12 19:33:05]
+    1. [2026-12-13 15:00:48]
+       اخبار ساعت شش عصر
+       https://www.youtube.com/watch?v=kDGdZYPBegM
+
+    2. [2026-12-12 19:33:05]
        بحث هزینه و فایدۀ ساخت سلاح هسته‌ای در ایران - ۶۰ دقیقه شنبه ۲۱ آذر
        https://www.youtube.com/watch?v=dPYBoF3f_e8
 
-    2. [2026-12-12 18:25:50]
+    3. [2026-12-12 18:25:50]
        پشت پرده تعطیلی دانشگاه‌ها و خوابگاه‌ها در ایران؛ جام جهان‌نما، شنبه ۲۱ آذر
        https://www.youtube.com/watch?v=BAU6s1RkguI
 
-    3. [2026-12-12 18:04:00]
+    4. [2026-12-12 18:04:00]
        تجمع اعتراضی کارگران فولاد روهینا
        https://www.youtube.com/shorts/iFaHISPB5l8
 
-    4. [2026-12-12 16:45:46]
+    5. [2026-12-12 16:45:46]
        سناتور آمریکایی برای اعتراض به جنگ ایران٬‌ با پاهای مصنوعی از پله‌های سنا رفت
        https://www.youtube.com/shorts/PasG90z-Jh4
 
-    5. [2026-12-12 16:02:33]
+    6. [2026-12-12 16:02:33]
        ادامه اعتراضات دانشجویان به تعطیلی خوابگاه در شیراز
        https://www.youtube.com/shorts/v75GJsXlNKk
 
-    6. [2026-12-12 15:11:35]
+    7. [2026-12-12 15:11:35]
        سالمندانی که از جی‌تی‌ای ۶ لذت می‌برند
        https://www.youtube.com/shorts/SLf6dfUQIL4
 
-    7. [2026-12-12 15:00:33]
+    8. [2026-12-12 15:00:33]
        اخبار ساعت شش عصر- ۲۱ آذر ۱۴۰۵- دارو و تحریم‌های آمریکا علیه ایران
        https://www.youtube.com/watch?v=d-drylyd5LM
 
-    8. [2026-12-12 15:00:08]
+    9. [2026-12-12 15:00:08]
        پرگار: مردان ایرانی مهاجر، بحران مردانگی؟
        https://www.youtube.com/watch?v=ERp5ZN6kLCg
 
-    9. [2026-12-12 12:56:55]
+    10. [2026-12-12 12:56:55]
        نظر عضو کمیسیون اقتصادی مجلس در مورد سلاح هسته‌ای
        https://www.youtube.com/shorts/Wj9UOJOVx6I
 
-    10. [2026-12-12 12:52:44]
+    11. [2026-12-12 12:52:44]
        انفجار در کارخانه مهمات‌سازی صربستان
        https://www.youtube.com/shorts/HuPESKZqLIU
 
-    11. [2026-12-11 19:30:27]
+    12. [2026-12-11 19:30:27]
        به‌روز؛ ناگهان به زندان گفتم خانه
        https://www.youtube.com/watch?v=nWyw0ISR9uw
 
-    12. [2026-12-11 18:30:02]
+    13. [2026-12-11 18:30:02]
        «من، مریم، بچه‌ها و ۲۶ نفر دیگر»
        https://www.youtube.com/watch?v=54ac9clU_qs
 
-    13. [2026-12-11 18:15:54]
+    14. [2026-12-11 18:15:54]
        بحران سوخت و صف‌های نفت در ایران
        https://www.youtube.com/shorts/qWFu4k17vR8
 
-    14. [2026-12-11 18:01:54]
+    15. [2026-12-11 18:01:54]
        بحران سوخت؛ اعلام تعطیلی روز شنبه در ایران
        https://www.youtube.com/shorts/dWEUXi53RO0
-
-    15. [2026-12-11 17:23:04]
-       آیا تغییر دولت اسرائیل مسیر جنگ با ایران را تغییر می‌دهد؟ جام جهان‌نما - جمعه ۲۰ آذر
-       https://www.youtube.com/watch?v=dxviTyb_LXY
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-13 10:59:20]
+    16. [2026-12-13 14:51:26]
+       اخبار عصرگاهی | یکشنبه ۲۲ آذر
+       https://www.youtube.com/watch?v=48qb4qhvahs
+
+    17. [2026-12-13 14:41:02]
+       ایمان آقایاری: سابقه سرکوب دانشجویان موجب بی‌اعتمادی آنها به حکومت شده است
+       https://www.youtube.com/watch?v=CSZehgZOqaY
+
+    18. [2026-12-13 14:22:08]
+       درگیری معترضان با پلیس در رم در اعتراض به گرانی و دولت ملونی
+       https://www.youtube.com/shorts/MQhHawfs4Ss
+
+    19. [2026-12-13 13:52:14]
+       لاپید و هرتزوگ بر ادامه مقابله اسرائیل با جمهوری اسلامی تاکید کردند
+       https://www.youtube.com/watch?v=BF-cGIrFKL4
+
+    20. [2026-12-13 13:25:15]
+       ترامپ زلنسکی را مانع صلح خواند
+       https://www.youtube.com/watch?v=5qendz61U3g
+
+    21. [2026-12-13 13:21:29]
+       یائیر لاپید: با حماس، حزب‌الله و جمهوری اسلامی خواهیم جنگید
+       https://www.youtube.com/shorts/z8voIdggqhY
+
+    22. [2026-12-13 12:21:29]
+       دیدار عراقچی با مقام‌های لیبی در طرابلس
+       https://www.youtube.com/shorts/oa7MAy_gqCg
+
+    23. [2026-12-13 12:06:53]
+       برف و یخبندان سفر صدراعظم آلمان به نشست گروه ۲۰ در فلوریدا  را به تاخیر انداخت
+       https://www.youtube.com/shorts/rjIMcLKzi8U
+
+    24. [2026-12-13 11:41:40]
+       مرور روزنامه‌های ایران یک‌شنبه ۲۲ آذر
+       https://www.youtube.com/watch?v=J4F_CQxftlE
+
+    25. [2026-12-13 11:11:24]
+       روح‌الله‌ رحیم‌پور: نتانیاهو و آیزنکوت در مقابله با جمهوری اسلامی اختلاف بنیادی ندارند
+       https://www.youtube.com/watch?v=LaY2KSVLI0Y
+
+    26. [2026-12-13 11:05:01]
+       اخبار نیم‌روزی | یکشنبه ۲۲ آذر
+       https://www.youtube.com/watch?v=Kgp2KpWBSgU
+
+    27. [2026-12-13 10:59:20]
        بحران انرژی در ایران؛ چمران و پزشکیان کمبود گاز و برق را به آمریکا نسبت دادند
        https://www.youtube.com/watch?v=_4XHFmH_dXo
 
-    17. [2026-12-13 10:54:06]
+    28. [2026-12-13 10:54:06]
        فایننشال تایمز: اسرائیل ممکن است عملیات اطلاعاتی را جایگزین جنگ آشکار با جمهوری اسلامی کند
        https://www.youtube.com/watch?v=l574ko7ERUM
 
-    18. [2026-12-13 10:10:19]
+    29. [2026-12-13 10:10:19]
        آسیه امینی: نسبت دادن اعتراضات به دشمن خارجی برای توجیه کشتار مردم است
        https://www.youtube.com/watch?v=m8cb6kOfs3Y
 
-    19. [2026-12-13 09:24:24]
+    30. [2026-12-13 09:24:24]
        دیدارهای ترامپ با رهبران ترکیه و ایتالیا در حاشیه نشست گروه ۲۰
        https://www.youtube.com/watch?v=KhFrVtq1EPk
-
-    20. [2026-12-13 09:24:18]
-       چمران: ترامپ کمبود گاز را به مردم ایران هدیه داد
-       https://www.youtube.com/shorts/gIPo0Je6ENY
-
-    21. [2026-12-13 09:05:37]
-       قالیباف خطاب به ثابتی: اینجا مجلس است، هر حرفی را نمی‌شود زد
-       https://www.youtube.com/shorts/19dQiaig4Z0
-
-    22. [2026-12-13 08:47:10]
-       روایت مخاطبان ایران‌اینترنشنال از قطع گاز و سرمای خوابگاه‌ها در ایران
-       https://www.youtube.com/watch?v=dR5NZZmf9RY
-
-    23. [2026-12-13 07:40:08]
-       مئیر جاودانفر: مقابله با جمهوری اسلامی برای همه دولت‌های اسرائیل اولویت دارد
-       https://www.youtube.com/watch?v=r3nZIUWacVo
-
-    24. [2026-12-13 07:37:03]
-       محمدجواد اکبرین: پیوند مرجعیت دینی و قدرت سیاسی، چالش اصلی طرح مرجعیت مجتبی خامنه‌ای است
-       https://www.youtube.com/watch?v=PeTKg2In97g
-
-    25. [2026-12-13 06:01:14]
-       توقف صادرات نفت ایران به چین در پی محاصره دریایی آمریکا
-       https://www.youtube.com/watch?v=7tduBrGHFOA
-
-    26. [2026-12-13 05:18:08]
-       رضا گوهرزاد: تغییر حکومت کوبا از بیرون به‌سادگی امکان‌پذیر نیست
-       https://www.youtube.com/watch?v=v2XNMY0JccQ
-
-    27. [2026-12-13 05:08:47]
-       اخبار بامدادی | یکشنبه ۲۲ آذر
-       https://www.youtube.com/watch?v=umXBICqPEi0
-
-    28. [2026-12-13 05:04:00]
-       برنامه ژاپن برای افزایش چشمگیر هزینه‌های دفاعی
-       https://www.youtube.com/watch?v=20tthK50t7c
-
-    29. [2026-12-13 05:03:09]
-       شایان سمیعی: آمریکا اهرم فشار جمهوری اسلامی را به پاشنه آشیل حکومت تبدیل کرده است
-       https://www.youtube.com/watch?v=6dvERhBw5qQ
-
-    30. [2026-12-13 04:55:44]
-       بسنت: محاصره دریایی، صادرات نفت ایران به چین را متوقف کرده است
-       https://www.youtube.com/watch?v=GywT224Q5Y0
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار نیم‌روزی | یکشنبه ۲۲ آذر
+       https://soundcloud.com/iranintl/sv3igzc6bqpu
+
+    32. [Unknown]
        اخبار بامدادی | یکشنبه ۲۲ آذر
        https://soundcloud.com/iranintl/jdtdbcngia0p
 
-    32. [Unknown]
+    33. [Unknown]
        اخبار شبانگاهی | یکشنبه ۲۲ آذر
        https://soundcloud.com/iranintl/wbz7umvc3jfi
 
-    33. [Unknown]
+    34. [Unknown]
        چشم‌انداز: چرا جمهوری اسلامی از نتانیاهو می‌ترسید؟!!
        https://soundcloud.com/iranintl/shmptz5i92zk
 
-    34. [Unknown]
+    35. [Unknown]
        تیتراول با نیوشا صارمی: پرونده ایران روی میز آیزنکوت و موساد؛ گسترش حملات سپاه به دریای عمان
        https://soundcloud.com/iranintl/dyiqqtnxhftd
 
-    35. [Unknown]
+    36. [Unknown]
        اخبار نیم‌روزی | شنبه ۲۱ آذر
        https://soundcloud.com/iranintl/dgcabhk2g9tq
 
-    36. [Unknown]
+    37. [Unknown]
        اخبار بامدادی | شنبه ۲۱ آذر
        https://soundcloud.com/iranintl/kfvrqebciea6
 
-    37. [Unknown]
+    38. [Unknown]
        اخبار شبانگاهی | شنبه ۲۱ آذر
        https://soundcloud.com/iranintl/qgx1mimksgsy
 
-    38. [Unknown]
+    39. [Unknown]
        ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
        https://soundcloud.com/iranintl/xj8dvdpryj5f
 
-    39. [Unknown]
+    40. [Unknown]
        اخبار عصرگاهی | جمعه ۲۰ آذر
        https://soundcloud.com/iranintl/xy7arkv27pry
 
-    40. [Unknown]
+    41. [Unknown]
        اخبار نیم‌روزی | جمعه ۲۰ آذر
        https://soundcloud.com/iranintl/vn1weisafqfm
 
-    41. [Unknown]
+    42. [Unknown]
        اخبار بامدادی | جمعه ۲۰ آذر
        https://soundcloud.com/iranintl/9uypkgnnjvaq
 
-    42. [Unknown]
+    43. [Unknown]
        اخبار شبانگاهی | جمعه ۲۰ آذر
        https://soundcloud.com/iranintl/tl1ntmufjqen
 
-    43. [Unknown]
+    44. [Unknown]
        برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
        https://soundcloud.com/iranintl/azd518dv0ja8
 
-    44. [Unknown]
+    45. [Unknown]
        ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
        https://soundcloud.com/iranintl/fhdhdqlyomlt
 
-    45. [Unknown]
+    46. [Unknown]
        دومینو: تشدید محاصره تا تسلیم کامل
        https://soundcloud.com/iranintl/iu2tjiqzg5sb
 
-    46. [Unknown]
+    47. [Unknown]
        اخبار عصرگاهی | پنجشنبه ۱۹ آذر
        https://soundcloud.com/iranintl/pcb9aoyyensv
 
-    47. [Unknown]
+    48. [Unknown]
        اخبار نیمروزی | پنجشنبه ۱۹ آذر
        https://soundcloud.com/iranintl/wjqnwjrem0pv
 
-    48. [Unknown]
+    49. [Unknown]
        اخبار بامدادی | پنجشنبه ۱۹ آذر
        https://soundcloud.com/iranintl/cichcn6wbiob
 
-    49. [Unknown]
+    50. [Unknown]
        اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
        https://soundcloud.com/iranintl/pb4bticct2pi
-
-    50. [Unknown]
-       سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
-       https://soundcloud.com/iranintl/knictseulouf
 
 ----------------------------------------
 
