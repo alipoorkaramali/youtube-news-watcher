@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-13T07:00:59.244963+00:00
-Generated (Iran): 2026-12-13T10:30:59.244980+00:00
+Generated (UTC):  2026-12-13T11:00:56.382894+00:00
+Generated (Iran): 2026-12-13T14:30:56.382913+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -21,7 +21,7 @@ YouTube channels (2)
 ========================================
 
   1) BBC Persian  —  15 videos
-  2) UCat6bC0Wrqq9Bcq7EkH_yQw [ERROR]  —  0 videos
+  2) Iran International ايران اينترنشنال  —  15 videos
 
 ----------------------------------------
 
@@ -96,17 +96,74 @@ YouTube channels (2)
 
 ----------------------------------------
 
-### 2. UCat6bC0Wrqq9Bcq7EkH_yQw
+### 2. Iran International ايران اينترنشنال
 
   channel_id : UCat6bC0Wrqq9Bcq7EkH_yQw
   channel_url: https://www.youtube.com/channel/UCat6bC0Wrqq9Bcq7EkH_yQw
   rss_feed   : https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
   keywords   : اخبار بامدادی, اخبار شبانگاهی, نیم
-  error      : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
 
-  Videos in RSS (0):
+  Videos in RSS (15):
 
-    (no items)
+    16. [2026-12-13 10:59:20]
+       بحران انرژی در ایران؛ چمران و پزشکیان کمبود گاز و برق را به آمریکا نسبت دادند
+       https://www.youtube.com/watch?v=_4XHFmH_dXo
+
+    17. [2026-12-13 10:54:06]
+       فایننشال تایمز: اسرائیل ممکن است عملیات اطلاعاتی را جایگزین جنگ آشکار با جمهوری اسلامی کند
+       https://www.youtube.com/watch?v=l574ko7ERUM
+
+    18. [2026-12-13 10:10:19]
+       آسیه امینی: نسبت دادن اعتراضات به دشمن خارجی برای توجیه کشتار مردم است
+       https://www.youtube.com/watch?v=m8cb6kOfs3Y
+
+    19. [2026-12-13 09:24:24]
+       دیدارهای ترامپ با رهبران ترکیه و ایتالیا در حاشیه نشست گروه ۲۰
+       https://www.youtube.com/watch?v=KhFrVtq1EPk
+
+    20. [2026-12-13 09:24:18]
+       چمران: ترامپ کمبود گاز را به مردم ایران هدیه داد
+       https://www.youtube.com/shorts/gIPo0Je6ENY
+
+    21. [2026-12-13 09:05:37]
+       قالیباف خطاب به ثابتی: اینجا مجلس است، هر حرفی را نمی‌شود زد
+       https://www.youtube.com/shorts/19dQiaig4Z0
+
+    22. [2026-12-13 08:47:10]
+       روایت مخاطبان ایران‌اینترنشنال از قطع گاز و سرمای خوابگاه‌ها در ایران
+       https://www.youtube.com/watch?v=dR5NZZmf9RY
+
+    23. [2026-12-13 07:40:08]
+       مئیر جاودانفر: مقابله با جمهوری اسلامی برای همه دولت‌های اسرائیل اولویت دارد
+       https://www.youtube.com/watch?v=r3nZIUWacVo
+
+    24. [2026-12-13 07:37:03]
+       محمدجواد اکبرین: پیوند مرجعیت دینی و قدرت سیاسی، چالش اصلی طرح مرجعیت مجتبی خامنه‌ای است
+       https://www.youtube.com/watch?v=PeTKg2In97g
+
+    25. [2026-12-13 06:01:14]
+       توقف صادرات نفت ایران به چین در پی محاصره دریایی آمریکا
+       https://www.youtube.com/watch?v=7tduBrGHFOA
+
+    26. [2026-12-13 05:18:08]
+       رضا گوهرزاد: تغییر حکومت کوبا از بیرون به‌سادگی امکان‌پذیر نیست
+       https://www.youtube.com/watch?v=v2XNMY0JccQ
+
+    27. [2026-12-13 05:08:47]
+       اخبار بامدادی | یکشنبه ۲۲ آذر
+       https://www.youtube.com/watch?v=umXBICqPEi0
+
+    28. [2026-12-13 05:04:00]
+       برنامه ژاپن برای افزایش چشمگیر هزینه‌های دفاعی
+       https://www.youtube.com/watch?v=20tthK50t7c
+
+    29. [2026-12-13 05:03:09]
+       شایان سمیعی: آمریکا اهرم فشار جمهوری اسلامی را به پاشنه آشیل حکومت تبدیل کرده است
+       https://www.youtube.com/watch?v=6dvERhBw5qQ
+
+    30. [2026-12-13 04:55:44]
+       بسنت: محاصره دریایی، صادرات نفت ایران به چین را متوقف کرده است
+       https://www.youtube.com/watch?v=GywT224Q5Y0
 
 ----------------------------------------
 
@@ -128,83 +185,83 @@ SoundCloud sources (2)
 
   Last posts (20):
 
-    16. [Unknown]
+    31. [Unknown]
        اخبار بامدادی | یکشنبه ۲۲ آذر
        https://soundcloud.com/iranintl/jdtdbcngia0p
 
-    17. [Unknown]
+    32. [Unknown]
        اخبار شبانگاهی | یکشنبه ۲۲ آذر
        https://soundcloud.com/iranintl/wbz7umvc3jfi
 
-    18. [Unknown]
+    33. [Unknown]
        چشم‌انداز: چرا جمهوری اسلامی از نتانیاهو می‌ترسید؟!!
        https://soundcloud.com/iranintl/shmptz5i92zk
 
-    19. [Unknown]
+    34. [Unknown]
        تیتراول با نیوشا صارمی: پرونده ایران روی میز آیزنکوت و موساد؛ گسترش حملات سپاه به دریای عمان
        https://soundcloud.com/iranintl/dyiqqtnxhftd
 
-    20. [Unknown]
+    35. [Unknown]
        اخبار نیم‌روزی | شنبه ۲۱ آذر
        https://soundcloud.com/iranintl/dgcabhk2g9tq
 
-    21. [Unknown]
+    36. [Unknown]
        اخبار بامدادی | شنبه ۲۱ آذر
        https://soundcloud.com/iranintl/kfvrqebciea6
 
-    22. [Unknown]
+    37. [Unknown]
        اخبار شبانگاهی | شنبه ۲۱ آذر
        https://soundcloud.com/iranintl/qgx1mimksgsy
 
-    23. [Unknown]
+    38. [Unknown]
        ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
        https://soundcloud.com/iranintl/xj8dvdpryj5f
 
-    24. [Unknown]
+    39. [Unknown]
        اخبار عصرگاهی | جمعه ۲۰ آذر
        https://soundcloud.com/iranintl/xy7arkv27pry
 
-    25. [Unknown]
+    40. [Unknown]
        اخبار نیم‌روزی | جمعه ۲۰ آذر
        https://soundcloud.com/iranintl/vn1weisafqfm
 
-    26. [Unknown]
+    41. [Unknown]
        اخبار بامدادی | جمعه ۲۰ آذر
        https://soundcloud.com/iranintl/9uypkgnnjvaq
 
-    27. [Unknown]
+    42. [Unknown]
        اخبار شبانگاهی | جمعه ۲۰ آذر
        https://soundcloud.com/iranintl/tl1ntmufjqen
 
-    28. [Unknown]
+    43. [Unknown]
        برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
        https://soundcloud.com/iranintl/azd518dv0ja8
 
-    29. [Unknown]
+    44. [Unknown]
        ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
        https://soundcloud.com/iranintl/fhdhdqlyomlt
 
-    30. [Unknown]
+    45. [Unknown]
        دومینو: تشدید محاصره تا تسلیم کامل
        https://soundcloud.com/iranintl/iu2tjiqzg5sb
 
-    31. [Unknown]
+    46. [Unknown]
        اخبار عصرگاهی | پنجشنبه ۱۹ آذر
        https://soundcloud.com/iranintl/pcb9aoyyensv
 
-    32. [Unknown]
+    47. [Unknown]
        اخبار نیمروزی | پنجشنبه ۱۹ آذر
        https://soundcloud.com/iranintl/wjqnwjrem0pv
 
-    33. [Unknown]
+    48. [Unknown]
        اخبار بامدادی | پنجشنبه ۱۹ آذر
        https://soundcloud.com/iranintl/cichcn6wbiob
 
-    34. [Unknown]
+    49. [Unknown]
        اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
        https://soundcloud.com/iranintl/pb4bticct2pi
 
-    35. [Unknown]
+    50. [Unknown]
        سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
        https://soundcloud.com/iranintl/knictseulouf
 
@@ -218,83 +275,83 @@ SoundCloud sources (2)
 
   Last posts (20):
 
-    36. [Unknown]
+    51. [Unknown]
        جام جهان‌نما ۱۲ دسامبر۲۰۲۶ / ۲۱ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ulme5onnmmhg
 
-    37. [Unknown]
+    52. [Unknown]
        جام جهان‌نما ۱۱ دسامبر۲۰۲۶ / ۲۰ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ffxbqhfprs9j
 
-    38. [Unknown]
+    53. [Unknown]
        جام جهان‌نما ۱۰ دسامبر۲۰۲۶ / ۱۹ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/pyzfuzmf4qr9
 
-    39. [Unknown]
+    54. [Unknown]
        جام جهان‌نما ۹ دسامبر۲۰۲۶ / ۱۸ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/m5mszq7tpdtk
 
-    40. [Unknown]
+    55. [Unknown]
        جام جهان‌نما ۸ دسامبر۲۰۲۶ / ۱۷ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/0ig1hxrtgo0g
 
-    41. [Unknown]
+    56. [Unknown]
        جام جهان‌نما ۷ دسامبر۲۰۲۶ / ۱۶ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/wriuw2wohvfx
 
-    42. [Unknown]
+    57. [Unknown]
        جام جهان‌نما ۶ دسامبر۲۰۲۶ / ۱۵ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/883tml3t3kgj
 
-    43. [Unknown]
+    58. [Unknown]
        جام جهان‌نما ۵  دسامبر۲۰۲۶ /  ۱۴ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/tfqvznlgzns0
 
-    44. [Unknown]
+    59. [Unknown]
        جام جهان‌نما ۴ دسامبر۲۰۲۶ / ۱۳ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/tetphjy318pp
 
-    45. [Unknown]
+    60. [Unknown]
        جام جهان‌نما ۳ دسامبر۲۰۲۶ / ۱۲ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/sl2yflpuuilk
 
-    46. [Unknown]
+    61. [Unknown]
        جام جهان‌نما ۲ دسامبر۲۰۲۶ / ۱۱ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/lzpkwns83spg
 
-    47. [Unknown]
+    62. [Unknown]
        جام جهان‌نما ۱ دسامبر۲۰۲۶ / ۱۰ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/cw4ltg3032wm
 
-    48. [Unknown]
+    63. [Unknown]
        جام جهان‌نما ۳۰ نوامبر ۲۰۲۶ / ۹ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/mekioafxvzeu
 
-    49. [Unknown]
+    64. [Unknown]
        جام جهان‌نما ۲۹ نوامبر ۲۰۲۶ / ۸ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/qt8xw4d7kud3
 
-    50. [Unknown]
+    65. [Unknown]
        جام جهان‌نما ۲۸ نوامبر ۲۰۲۶ / ۷ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ncd5lawos3dg
 
-    51. [Unknown]
+    66. [Unknown]
        جام جهان‌نما ۲۷ نوامبر ۲۰۲۶ / ۶ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/lbfbartiy4m9
 
-    52. [Unknown]
+    67. [Unknown]
        جام جهان‌نما ۲۶ نوامبر ۲۰۲۶ / ۵ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ntvksjre3hwr
 
-    53. [Unknown]
+    68. [Unknown]
        جام جهان‌نما ۲۵ نوامبر ۲۰۲۶ / ۴ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/wo6uyq1did0b
 
-    54. [Unknown]
+    69. [Unknown]
        جام جهان‌نما ۲۴ نوامبر ۲۰۲۶ / ۳ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ws2yiiy7st69
 
-    55. [Unknown]
+    70. [Unknown]
        جام جهان‌نما ۲۳ نوامبر ۲۰۲۶ / ۲ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/l7thf8nlpmzj
 
