@@ -5,9 +5,9 @@ Saved channels: 2 YouTube, 2 SoundCloud
 Item: platform=youtube, id=UCHZk9MrT3DGWmVqdsj5y0EA, keywords=['اخبار ساعت شش']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
 Found 15 videos in feed
-1. آیا ترامپ موافق کنار رفتن نتانیاهو بود؟ ۶۰ دقیقه یکشنبه ۲۱ آذر
+1. آیا ترامپ موافق کنار رفتن نتانیاهو بود؟ ۶۰ دقیقه یکشنبه ۲۲ آذر
    https://www.youtube.com/watch?v=Zi1_4XGMZ4k
-   2026-12-13T18:00:00+00:00
+   2026-12-13T19:31:52+00:00
 2. بحران گاز ایران و هشدار «انقلاب» در آمریکا؛ جام جهان‌نما
    https://www.youtube.com/watch?v=n1vjYNLITRY
    2026-12-13T18:09:36+00:00
@@ -51,7 +51,7 @@ Found 15 videos in feed
    https://www.youtube.com/watch?v=ERp5ZN6kLCg
    2026-12-12T15:00:08+00:00
 Keyword matches:
-  [    ] آیا ترامپ موافق کنار رفتن نتانیاهو بود؟ ۶۰ دقیقه یکشنبه ۲۱ آذر
+  [    ] آیا ترامپ موافق کنار رفتن نتانیاهو بود؟ ۶۰ دقیقه یکشنبه ۲۲ آذر
   [    ] بحران گاز ایران و هشدار «انقلاب» در آمریکا؛ جام جهان‌نما
   [    ] به‌روز؛ سفری در دنیای طعم‌ها
   [    ] افزایش شمار جان‌باختگان انفجار مهیب در کارخانه مهمات‌سازی صربستان
@@ -70,9 +70,9 @@ Keyword matches:
 Item: platform=youtube, id=UCHZk9MrT3DGWmVqdsj5y0EA, keywords=['۶۰ دقیقه']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
 Found 15 videos in feed
-1. آیا ترامپ موافق کنار رفتن نتانیاهو بود؟ ۶۰ دقیقه یکشنبه ۲۱ آذر
+1. آیا ترامپ موافق کنار رفتن نتانیاهو بود؟ ۶۰ دقیقه یکشنبه ۲۲ آذر
    https://www.youtube.com/watch?v=Zi1_4XGMZ4k
-   2026-12-13T18:00:00+00:00
+   2026-12-13T19:31:52+00:00
 2. بحران گاز ایران و هشدار «انقلاب» در آمریکا؛ جام جهان‌نما
    https://www.youtube.com/watch?v=n1vjYNLITRY
    2026-12-13T18:09:36+00:00
@@ -116,7 +116,7 @@ Found 15 videos in feed
    https://www.youtube.com/watch?v=ERp5ZN6kLCg
    2026-12-12T15:00:08+00:00
 Keyword matches:
-  [MATCH] آیا ترامپ موافق کنار رفتن نتانیاهو بود؟ ۶۰ دقیقه یکشنبه ۲۱ آذر
+  [MATCH] آیا ترامپ موافق کنار رفتن نتانیاهو بود؟ ۶۰ دقیقه یکشنبه ۲۲ آذر
   [    ] بحران گاز ایران و هشدار «انقلاب» در آمریکا؛ جام جهان‌نما
   [    ] به‌روز؛ سفری در دنیای طعم‌ها
   [    ] افزایش شمار جان‌باختگان انفجار مهیب در کارخانه مهمات‌سازی صربستان
@@ -134,258 +134,141 @@ Keyword matches:
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار بامدادی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. نماینده پیشین جمهوری اسلامی در لبنان: باید کنست را هدف قرار می‌دادیم
-   https://www.youtube.com/shorts/fVpEALvJf7I
-   2026-12-13T18:47:36+00:00
-2. جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
-   https://www.youtube.com/shorts/Wo2Y1jqUres
-   2026-12-13T18:45:22+00:00
-3. تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی یا جنگ تمام‌عیار؟
-   https://www.youtube.com/watch?v=uoTafWDh1kM
-   2026-12-13T17:30:53+00:00
-4. گزارش روز با مجتبا پورمحسن: کودتای نرم در بیت مجتبی؛ آیا رژیم زیر محاصره فرو‌می‌پاشد؟
-   https://www.youtube.com/watch?v=KU-b0sX2_0E
-   2026-12-13T16:41:41+00:00
-5. روسیه با ۱۰۵ پهپاد به اوکراین حمله کرد
-   https://www.youtube.com/watch?v=fpzowtI7J6s
-   2026-12-13T16:11:39+00:00
-6. سقوط بالگرد در فیلیپین
-   https://www.youtube.com/shorts/pi3jJCGZCew
-   2026-12-13T15:33:28+00:00
-7. تدابیر امنیتی در آستانه نشست گروه ۲۰ در فلوریدا افزایش یافت
-   https://www.youtube.com/watch?v=4MD4NYFT0vo
-   2026-12-13T15:21:37+00:00
-8. احتمال تغییر راهبرد اسرائیل در قبال جمهوری اسلامی
-   https://www.youtube.com/watch?v=iy0cD065qhA
-   2026-12-13T15:11:42+00:00
-9. اخبار عصرگاهی | یکشنبه ۲۲ آذر
-   https://www.youtube.com/watch?v=48qb4qhvahs
-   2026-12-13T14:51:26+00:00
-10. ایمان آقایاری: سابقه سرکوب دانشجویان موجب بی‌اعتمادی آنها به حکومت شده است
-   https://www.youtube.com/watch?v=CSZehgZOqaY
-   2026-12-13T14:41:02+00:00
-11. درگیری معترضان با پلیس در رم در اعتراض به گرانی و دولت ملونی
-   https://www.youtube.com/shorts/MQhHawfs4Ss
-   2026-12-13T14:22:08+00:00
-12. لاپید و هرتزوگ بر ادامه مقابله اسرائیل با جمهوری اسلامی تاکید کردند
-   https://www.youtube.com/watch?v=BF-cGIrFKL4
-   2026-12-13T13:52:14+00:00
-13. ترامپ زلنسکی را مانع صلح خواند
-   https://www.youtube.com/watch?v=5qendz61U3g
-   2026-12-13T13:25:15+00:00
-14. یائیر لاپید: با حماس، حزب‌الله و جمهوری اسلامی خواهیم جنگید
-   https://www.youtube.com/shorts/z8voIdggqhY
-   2026-12-13T13:21:29+00:00
-15. دیدار عراقچی با مقام‌های لیبی در طرابلس
-   https://www.youtube.com/shorts/oa7MAy_gqCg
-   2026-12-13T12:21:29+00:00
-Keyword matches:
-  [    ] نماینده پیشین جمهوری اسلامی در لبنان: باید کنست را هدف قرار می‌دادیم
-  [    ] جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
-  [    ] تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی یا جنگ تمام‌عیار؟
-  [    ] گزارش روز با مجتبا پورمحسن: کودتای نرم در بیت مجتبی؛ آیا رژیم زیر محاصره فرو‌می‌پاشد؟
-  [    ] روسیه با ۱۰۵ پهپاد به اوکراین حمله کرد
-  [    ] سقوط بالگرد در فیلیپین
-  [    ] تدابیر امنیتی در آستانه نشست گروه ۲۰ در فلوریدا افزایش یافت
-  [    ] احتمال تغییر راهبرد اسرائیل در قبال جمهوری اسلامی
-  [    ] اخبار عصرگاهی | یکشنبه ۲۲ آذر
-  [    ] ایمان آقایاری: سابقه سرکوب دانشجویان موجب بی‌اعتمادی آنها به حکومت شده است
-  [    ] درگیری معترضان با پلیس در رم در اعتراض به گرانی و دولت ملونی
-  [    ] لاپید و هرتزوگ بر ادامه مقابله اسرائیل با جمهوری اسلامی تاکید کردند
-  [    ] ترامپ زلنسکی را مانع صلح خواند
-  [    ] یائیر لاپید: با حماس، حزب‌الله و جمهوری اسلامی خواهیم جنگید
-  [    ] دیدار عراقچی با مقام‌های لیبی در طرابلس
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار شبانگاهی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. نماینده پیشین جمهوری اسلامی در لبنان: باید کنست را هدف قرار می‌دادیم
-   https://www.youtube.com/shorts/fVpEALvJf7I
-   2026-12-13T18:47:36+00:00
-2. جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
-   https://www.youtube.com/shorts/Wo2Y1jqUres
-   2026-12-13T18:45:22+00:00
-3. تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی یا جنگ تمام‌عیار؟
-   https://www.youtube.com/watch?v=uoTafWDh1kM
-   2026-12-13T17:30:53+00:00
-4. گزارش روز با مجتبا پورمحسن: کودتای نرم در بیت مجتبی؛ آیا رژیم زیر محاصره فرو‌می‌پاشد؟
-   https://www.youtube.com/watch?v=KU-b0sX2_0E
-   2026-12-13T16:41:41+00:00
-5. روسیه با ۱۰۵ پهپاد به اوکراین حمله کرد
-   https://www.youtube.com/watch?v=fpzowtI7J6s
-   2026-12-13T16:11:39+00:00
-6. سقوط بالگرد در فیلیپین
-   https://www.youtube.com/shorts/pi3jJCGZCew
-   2026-12-13T15:33:28+00:00
-7. تدابیر امنیتی در آستانه نشست گروه ۲۰ در فلوریدا افزایش یافت
-   https://www.youtube.com/watch?v=4MD4NYFT0vo
-   2026-12-13T15:21:37+00:00
-8. احتمال تغییر راهبرد اسرائیل در قبال جمهوری اسلامی
-   https://www.youtube.com/watch?v=iy0cD065qhA
-   2026-12-13T15:11:42+00:00
-9. اخبار عصرگاهی | یکشنبه ۲۲ آذر
-   https://www.youtube.com/watch?v=48qb4qhvahs
-   2026-12-13T14:51:26+00:00
-10. ایمان آقایاری: سابقه سرکوب دانشجویان موجب بی‌اعتمادی آنها به حکومت شده است
-   https://www.youtube.com/watch?v=CSZehgZOqaY
-   2026-12-13T14:41:02+00:00
-11. درگیری معترضان با پلیس در رم در اعتراض به گرانی و دولت ملونی
-   https://www.youtube.com/shorts/MQhHawfs4Ss
-   2026-12-13T14:22:08+00:00
-12. لاپید و هرتزوگ بر ادامه مقابله اسرائیل با جمهوری اسلامی تاکید کردند
-   https://www.youtube.com/watch?v=BF-cGIrFKL4
-   2026-12-13T13:52:14+00:00
-13. ترامپ زلنسکی را مانع صلح خواند
-   https://www.youtube.com/watch?v=5qendz61U3g
-   2026-12-13T13:25:15+00:00
-14. یائیر لاپید: با حماس، حزب‌الله و جمهوری اسلامی خواهیم جنگید
-   https://www.youtube.com/shorts/z8voIdggqhY
-   2026-12-13T13:21:29+00:00
-15. دیدار عراقچی با مقام‌های لیبی در طرابلس
-   https://www.youtube.com/shorts/oa7MAy_gqCg
-   2026-12-13T12:21:29+00:00
-Keyword matches:
-  [    ] نماینده پیشین جمهوری اسلامی در لبنان: باید کنست را هدف قرار می‌دادیم
-  [    ] جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
-  [    ] تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی یا جنگ تمام‌عیار؟
-  [    ] گزارش روز با مجتبا پورمحسن: کودتای نرم در بیت مجتبی؛ آیا رژیم زیر محاصره فرو‌می‌پاشد؟
-  [    ] روسیه با ۱۰۵ پهپاد به اوکراین حمله کرد
-  [    ] سقوط بالگرد در فیلیپین
-  [    ] تدابیر امنیتی در آستانه نشست گروه ۲۰ در فلوریدا افزایش یافت
-  [    ] احتمال تغییر راهبرد اسرائیل در قبال جمهوری اسلامی
-  [    ] اخبار عصرگاهی | یکشنبه ۲۲ آذر
-  [    ] ایمان آقایاری: سابقه سرکوب دانشجویان موجب بی‌اعتمادی آنها به حکومت شده است
-  [    ] درگیری معترضان با پلیس در رم در اعتراض به گرانی و دولت ملونی
-  [    ] لاپید و هرتزوگ بر ادامه مقابله اسرائیل با جمهوری اسلامی تاکید کردند
-  [    ] ترامپ زلنسکی را مانع صلح خواند
-  [    ] یائیر لاپید: با حماس، حزب‌الله و جمهوری اسلامی خواهیم جنگید
-  [    ] دیدار عراقچی با مقام‌های لیبی در طرابلس
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار بامدادی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
+1. اخبار بامدادی | دوشنبه ۲۳ آذر
+   https://soundcloud.com/iranintl/ugnp9hxbr7ry
+   Unknown
+2. اخبار شبانگاهی | دوشنبه ۲۳ آذر
+   https://soundcloud.com/iranintl/09syyklxlrpx
+   Unknown
+3. چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
+   https://soundcloud.com/iranintl/jajkzdpugck6
+   Unknown
+4. تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
    https://soundcloud.com/iranintl/h3pwqsrvbbfi
    Unknown
-2. اخبار عصرگاهی | یکشنبه ۲۲ آذر
+5. اخبار عصرگاهی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/cphfin1gfeif
    Unknown
-3. اخبار نیم‌روزی | یکشنبه ۲۲ آذر
+6. اخبار نیم‌روزی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/sv3igzc6bqpu
    Unknown
-4. اخبار بامدادی | یکشنبه ۲۲ آذر
+7. اخبار بامدادی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/jdtdbcngia0p
    Unknown
-5. اخبار شبانگاهی | یکشنبه ۲۲ آذر
+8. اخبار شبانگاهی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/wbz7umvc3jfi
    Unknown
-6. چشم‌انداز: چرا جمهوری اسلامی از نتانیاهو می‌ترسید؟!!
+9. چشم‌انداز: چرا جمهوری اسلامی از نتانیاهو می‌ترسید؟!!
    https://soundcloud.com/iranintl/shmptz5i92zk
    Unknown
-7. تیتراول با نیوشا صارمی: پرونده ایران روی میز آیزنکوت و موساد؛ گسترش حملات سپاه به دریای عمان
+10. تیتراول با نیوشا صارمی: پرونده ایران روی میز آیزنکوت و موساد؛ گسترش حملات سپاه به دریای عمان
    https://soundcloud.com/iranintl/dyiqqtnxhftd
    Unknown
-8. اخبار نیم‌روزی | شنبه ۲۱ آذر
+11. اخبار نیم‌روزی | شنبه ۲۱ آذر
    https://soundcloud.com/iranintl/dgcabhk2g9tq
    Unknown
-9. اخبار بامدادی | شنبه ۲۱ آذر
+12. اخبار بامدادی | شنبه ۲۱ آذر
    https://soundcloud.com/iranintl/kfvrqebciea6
    Unknown
-10. اخبار شبانگاهی | شنبه ۲۱ آذر
+13. اخبار شبانگاهی | شنبه ۲۱ آذر
    https://soundcloud.com/iranintl/qgx1mimksgsy
    Unknown
-11. ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
+14. ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
    https://soundcloud.com/iranintl/xj8dvdpryj5f
    Unknown
-12. اخبار عصرگاهی | جمعه ۲۰ آذر
+15. اخبار عصرگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/xy7arkv27pry
    Unknown
-13. اخبار نیم‌روزی | جمعه ۲۰ آذر
+16. اخبار نیم‌روزی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/vn1weisafqfm
    Unknown
-14. اخبار بامدادی | جمعه ۲۰ آذر
+17. اخبار بامدادی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/9uypkgnnjvaq
    Unknown
-15. اخبار شبانگاهی | جمعه ۲۰ آذر
+18. اخبار شبانگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/tl1ntmufjqen
    Unknown
-16. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
+19. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
    https://soundcloud.com/iranintl/azd518dv0ja8
    Unknown
-17. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
+20. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
    https://soundcloud.com/iranintl/fhdhdqlyomlt
    Unknown
-18. دومینو: تشدید محاصره تا تسلیم کامل
+21. دومینو: تشدید محاصره تا تسلیم کامل
    https://soundcloud.com/iranintl/iu2tjiqzg5sb
    Unknown
-19. اخبار عصرگاهی | پنجشنبه ۱۹ آذر
+22. اخبار عصرگاهی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/pcb9aoyyensv
    Unknown
-20. اخبار نیمروزی | پنجشنبه ۱۹ آذر
+23. اخبار نیمروزی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/wjqnwjrem0pv
    Unknown
-21. اخبار بامدادی | پنجشنبه ۱۹ آذر
+24. اخبار بامدادی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/cichcn6wbiob
    Unknown
-22. اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
+25. اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
    https://soundcloud.com/iranintl/pb4bticct2pi
    Unknown
-23. سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
+26. سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
    https://soundcloud.com/iranintl/knictseulouf
    Unknown
-24. برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
+27. برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
    https://soundcloud.com/iranintl/e7olj7puazvw
    Unknown
-25. ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
+28. ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
    https://soundcloud.com/iranintl/yzjt15x4xpo8
    Unknown
-26. چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
+29. چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
    https://soundcloud.com/iranintl/slik50we3y1o
    Unknown
-27. تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
+30. تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
    https://soundcloud.com/iranintl/addr69y82psk
    Unknown
-28. اخبار عصرگاهی | چهارشنبه ۱۸ آذر
+31. اخبار عصرگاهی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/kfuoqcczxpbj
    Unknown
-29. اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
+32. اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/wa3dhmsymn9v
    Unknown
-30. اخبار بامدادی | چهارشنبه ۱۸ آذر
+33. اخبار بامدادی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/scyhccw9v8ag
    Unknown
-31. اخبار شبانگاهی | چهارشنبه ۱۸ آذر
+34. اخبار شبانگاهی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/5xjvayr7mbmd
    Unknown
-32. سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
+35. سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
    https://soundcloud.com/iranintl/fyccvpx00fju
    Unknown
-33. برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
+36. برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
    https://soundcloud.com/iranintl/fgrhsgnybldr
    Unknown
-34. ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی
+37. ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی
    https://soundcloud.com/iranintl/5ueyrdmovba9
    Unknown
-35. چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
+38. چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
    https://soundcloud.com/iranintl/ssocq4qbpdio
    Unknown
-36. تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
+39. تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
    https://soundcloud.com/iranintl/fc15gwwzwxjz
    Unknown
-37. اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
+40. اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
    https://soundcloud.com/iranintl/uglyydaexdgr
    Unknown
-38. اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
-   https://soundcloud.com/iranintl/rn2utxvxghfd
-   Unknown
-39. اخبار بامدادی | سه‌شنبه ۱۷ آذر
-   https://soundcloud.com/iranintl/bpcuvej74bpl
-   Unknown
-40. اخبار شبانگاهی سه‌شنبه ۱۷ آذر
-   https://soundcloud.com/iranintl/7gckizbsyxrb
-   Unknown
 Titles:
+  [MATCH] اخبار بامدادی | دوشنبه ۲۳ آذر
+  [    ] اخبار شبانگاهی | دوشنبه ۲۳ آذر
+  [    ] چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
   [    ] تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
   [    ] اخبار عصرگاهی | یکشنبه ۲۲ آذر
   [    ] اخبار نیم‌روزی | یکشنبه ۲۲ آذر
@@ -423,134 +306,134 @@ Titles:
   [    ] چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
   [    ] تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
   [    ] اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
-  [    ] اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
-  [MATCH] اخبار بامدادی | سه‌شنبه ۱۷ آذر
-  [    ] اخبار شبانگاهی سه‌شنبه ۱۷ آذر
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار نیمروزی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
+1. اخبار بامدادی | دوشنبه ۲۳ آذر
+   https://soundcloud.com/iranintl/ugnp9hxbr7ry
+   Unknown
+2. اخبار شبانگاهی | دوشنبه ۲۳ آذر
+   https://soundcloud.com/iranintl/09syyklxlrpx
+   Unknown
+3. چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
+   https://soundcloud.com/iranintl/jajkzdpugck6
+   Unknown
+4. تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
    https://soundcloud.com/iranintl/h3pwqsrvbbfi
    Unknown
-2. اخبار عصرگاهی | یکشنبه ۲۲ آذر
+5. اخبار عصرگاهی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/cphfin1gfeif
    Unknown
-3. اخبار نیم‌روزی | یکشنبه ۲۲ آذر
+6. اخبار نیم‌روزی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/sv3igzc6bqpu
    Unknown
-4. اخبار بامدادی | یکشنبه ۲۲ آذر
+7. اخبار بامدادی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/jdtdbcngia0p
    Unknown
-5. اخبار شبانگاهی | یکشنبه ۲۲ آذر
+8. اخبار شبانگاهی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/wbz7umvc3jfi
    Unknown
-6. چشم‌انداز: چرا جمهوری اسلامی از نتانیاهو می‌ترسید؟!!
+9. چشم‌انداز: چرا جمهوری اسلامی از نتانیاهو می‌ترسید؟!!
    https://soundcloud.com/iranintl/shmptz5i92zk
    Unknown
-7. تیتراول با نیوشا صارمی: پرونده ایران روی میز آیزنکوت و موساد؛ گسترش حملات سپاه به دریای عمان
+10. تیتراول با نیوشا صارمی: پرونده ایران روی میز آیزنکوت و موساد؛ گسترش حملات سپاه به دریای عمان
    https://soundcloud.com/iranintl/dyiqqtnxhftd
    Unknown
-8. اخبار نیم‌روزی | شنبه ۲۱ آذر
+11. اخبار نیم‌روزی | شنبه ۲۱ آذر
    https://soundcloud.com/iranintl/dgcabhk2g9tq
    Unknown
-9. اخبار بامدادی | شنبه ۲۱ آذر
+12. اخبار بامدادی | شنبه ۲۱ آذر
    https://soundcloud.com/iranintl/kfvrqebciea6
    Unknown
-10. اخبار شبانگاهی | شنبه ۲۱ آذر
+13. اخبار شبانگاهی | شنبه ۲۱ آذر
    https://soundcloud.com/iranintl/qgx1mimksgsy
    Unknown
-11. ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
+14. ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
    https://soundcloud.com/iranintl/xj8dvdpryj5f
    Unknown
-12. اخبار عصرگاهی | جمعه ۲۰ آذر
+15. اخبار عصرگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/xy7arkv27pry
    Unknown
-13. اخبار نیم‌روزی | جمعه ۲۰ آذر
+16. اخبار نیم‌روزی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/vn1weisafqfm
    Unknown
-14. اخبار بامدادی | جمعه ۲۰ آذر
+17. اخبار بامدادی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/9uypkgnnjvaq
    Unknown
-15. اخبار شبانگاهی | جمعه ۲۰ آذر
+18. اخبار شبانگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/tl1ntmufjqen
    Unknown
-16. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
+19. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
    https://soundcloud.com/iranintl/azd518dv0ja8
    Unknown
-17. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
+20. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
    https://soundcloud.com/iranintl/fhdhdqlyomlt
    Unknown
-18. دومینو: تشدید محاصره تا تسلیم کامل
+21. دومینو: تشدید محاصره تا تسلیم کامل
    https://soundcloud.com/iranintl/iu2tjiqzg5sb
    Unknown
-19. اخبار عصرگاهی | پنجشنبه ۱۹ آذر
+22. اخبار عصرگاهی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/pcb9aoyyensv
    Unknown
-20. اخبار نیمروزی | پنجشنبه ۱۹ آذر
+23. اخبار نیمروزی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/wjqnwjrem0pv
    Unknown
-21. اخبار بامدادی | پنجشنبه ۱۹ آذر
+24. اخبار بامدادی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/cichcn6wbiob
    Unknown
-22. اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
+25. اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
    https://soundcloud.com/iranintl/pb4bticct2pi
    Unknown
-23. سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
+26. سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
    https://soundcloud.com/iranintl/knictseulouf
    Unknown
-24. برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
+27. برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
    https://soundcloud.com/iranintl/e7olj7puazvw
    Unknown
-25. ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
+28. ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
    https://soundcloud.com/iranintl/yzjt15x4xpo8
    Unknown
-26. چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
+29. چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
    https://soundcloud.com/iranintl/slik50we3y1o
    Unknown
-27. تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
+30. تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
    https://soundcloud.com/iranintl/addr69y82psk
    Unknown
-28. اخبار عصرگاهی | چهارشنبه ۱۸ آذر
+31. اخبار عصرگاهی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/kfuoqcczxpbj
    Unknown
-29. اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
+32. اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/wa3dhmsymn9v
    Unknown
-30. اخبار بامدادی | چهارشنبه ۱۸ آذر
+33. اخبار بامدادی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/scyhccw9v8ag
    Unknown
-31. اخبار شبانگاهی | چهارشنبه ۱۸ آذر
+34. اخبار شبانگاهی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/5xjvayr7mbmd
    Unknown
-32. سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
+35. سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
    https://soundcloud.com/iranintl/fyccvpx00fju
    Unknown
-33. برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
+36. برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
    https://soundcloud.com/iranintl/fgrhsgnybldr
    Unknown
-34. ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی
+37. ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی
    https://soundcloud.com/iranintl/5ueyrdmovba9
    Unknown
-35. چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
+38. چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
    https://soundcloud.com/iranintl/ssocq4qbpdio
    Unknown
-36. تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
+39. تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
    https://soundcloud.com/iranintl/fc15gwwzwxjz
    Unknown
-37. اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
+40. اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
    https://soundcloud.com/iranintl/uglyydaexdgr
    Unknown
-38. اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
-   https://soundcloud.com/iranintl/rn2utxvxghfd
-   Unknown
-39. اخبار بامدادی | سه‌شنبه ۱۷ آذر
-   https://soundcloud.com/iranintl/bpcuvej74bpl
-   Unknown
-40. اخبار شبانگاهی سه‌شنبه ۱۷ آذر
-   https://soundcloud.com/iranintl/7gckizbsyxrb
-   Unknown
 Titles:
+  [    ] اخبار بامدادی | دوشنبه ۲۳ آذر
+  [    ] اخبار شبانگاهی | دوشنبه ۲۳ آذر
+  [    ] چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
   [    ] تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
   [    ] اخبار عصرگاهی | یکشنبه ۲۲ آذر
   [    ] اخبار نیم‌روزی | یکشنبه ۲۲ آذر
@@ -588,134 +471,134 @@ Titles:
   [    ] چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
   [    ] تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
   [    ] اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
-  [    ] اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
-  [    ] اخبار بامدادی | سه‌شنبه ۱۷ آذر
-  [    ] اخبار شبانگاهی سه‌شنبه ۱۷ آذر
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار شبانگاهی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
+1. اخبار بامدادی | دوشنبه ۲۳ آذر
+   https://soundcloud.com/iranintl/ugnp9hxbr7ry
+   Unknown
+2. اخبار شبانگاهی | دوشنبه ۲۳ آذر
+   https://soundcloud.com/iranintl/09syyklxlrpx
+   Unknown
+3. چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
+   https://soundcloud.com/iranintl/jajkzdpugck6
+   Unknown
+4. تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
    https://soundcloud.com/iranintl/h3pwqsrvbbfi
    Unknown
-2. اخبار عصرگاهی | یکشنبه ۲۲ آذر
+5. اخبار عصرگاهی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/cphfin1gfeif
    Unknown
-3. اخبار نیم‌روزی | یکشنبه ۲۲ آذر
+6. اخبار نیم‌روزی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/sv3igzc6bqpu
    Unknown
-4. اخبار بامدادی | یکشنبه ۲۲ آذر
+7. اخبار بامدادی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/jdtdbcngia0p
    Unknown
-5. اخبار شبانگاهی | یکشنبه ۲۲ آذر
+8. اخبار شبانگاهی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/wbz7umvc3jfi
    Unknown
-6. چشم‌انداز: چرا جمهوری اسلامی از نتانیاهو می‌ترسید؟!!
+9. چشم‌انداز: چرا جمهوری اسلامی از نتانیاهو می‌ترسید؟!!
    https://soundcloud.com/iranintl/shmptz5i92zk
    Unknown
-7. تیتراول با نیوشا صارمی: پرونده ایران روی میز آیزنکوت و موساد؛ گسترش حملات سپاه به دریای عمان
+10. تیتراول با نیوشا صارمی: پرونده ایران روی میز آیزنکوت و موساد؛ گسترش حملات سپاه به دریای عمان
    https://soundcloud.com/iranintl/dyiqqtnxhftd
    Unknown
-8. اخبار نیم‌روزی | شنبه ۲۱ آذر
+11. اخبار نیم‌روزی | شنبه ۲۱ آذر
    https://soundcloud.com/iranintl/dgcabhk2g9tq
    Unknown
-9. اخبار بامدادی | شنبه ۲۱ آذر
+12. اخبار بامدادی | شنبه ۲۱ آذر
    https://soundcloud.com/iranintl/kfvrqebciea6
    Unknown
-10. اخبار شبانگاهی | شنبه ۲۱ آذر
+13. اخبار شبانگاهی | شنبه ۲۱ آذر
    https://soundcloud.com/iranintl/qgx1mimksgsy
    Unknown
-11. ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
+14. ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
    https://soundcloud.com/iranintl/xj8dvdpryj5f
    Unknown
-12. اخبار عصرگاهی | جمعه ۲۰ آذر
+15. اخبار عصرگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/xy7arkv27pry
    Unknown
-13. اخبار نیم‌روزی | جمعه ۲۰ آذر
+16. اخبار نیم‌روزی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/vn1weisafqfm
    Unknown
-14. اخبار بامدادی | جمعه ۲۰ آذر
+17. اخبار بامدادی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/9uypkgnnjvaq
    Unknown
-15. اخبار شبانگاهی | جمعه ۲۰ آذر
+18. اخبار شبانگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/tl1ntmufjqen
    Unknown
-16. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
+19. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
    https://soundcloud.com/iranintl/azd518dv0ja8
    Unknown
-17. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
+20. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
    https://soundcloud.com/iranintl/fhdhdqlyomlt
    Unknown
-18. دومینو: تشدید محاصره تا تسلیم کامل
+21. دومینو: تشدید محاصره تا تسلیم کامل
    https://soundcloud.com/iranintl/iu2tjiqzg5sb
    Unknown
-19. اخبار عصرگاهی | پنجشنبه ۱۹ آذر
+22. اخبار عصرگاهی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/pcb9aoyyensv
    Unknown
-20. اخبار نیمروزی | پنجشنبه ۱۹ آذر
+23. اخبار نیمروزی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/wjqnwjrem0pv
    Unknown
-21. اخبار بامدادی | پنجشنبه ۱۹ آذر
+24. اخبار بامدادی | پنجشنبه ۱۹ آذر
    https://soundcloud.com/iranintl/cichcn6wbiob
    Unknown
-22. اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
+25. اخبار شبانگاهی | پنچ‌شنبه ۱۹ آذر
    https://soundcloud.com/iranintl/pb4bticct2pi
    Unknown
-23. سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
+26. سیاست با مراد ویسی: مجتبی رهبر قایمِ‌غایبِ تونل‌نشین
    https://soundcloud.com/iranintl/knictseulouf
    Unknown
-24. برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
+27. برنامه با کامبیز حسینی | نام ۱ جاویدنام را بگویید و ۲ دقیقه درباره‌اش حرف بزنید
    https://soundcloud.com/iranintl/e7olj7puazvw
    Unknown
-25. ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
+28. ۲۴ با فرداد فرحزاد: تاکید وزیر خارجه آمریکا بر فشار همه‌جانبه به جمهوری‌اسلامی
    https://soundcloud.com/iranintl/yzjt15x4xpo8
    Unknown
-26. چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
+29. چشم‌انداز: سپاه و حزب‌الله لبنان؛ تسلیم یا جنگ داخلی؟!
    https://soundcloud.com/iranintl/slik50we3y1o
    Unknown
-27. تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
+30. تیتراول با نیوشا صارمی: نشانه‌های تازه از احتمال آغاز مرحله جدید جنگ آمریکا با جمهوری اسلامی
    https://soundcloud.com/iranintl/addr69y82psk
    Unknown
-28. اخبار عصرگاهی | چهارشنبه ۱۸ آذر
+31. اخبار عصرگاهی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/kfuoqcczxpbj
    Unknown
-29. اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
+32. اخبار نیم‌روزی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/wa3dhmsymn9v
    Unknown
-30. اخبار بامدادی | چهارشنبه ۱۸ آذر
+33. اخبار بامدادی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/scyhccw9v8ag
    Unknown
-31. اخبار شبانگاهی | چهارشنبه ۱۸ آذر
+34. اخبار شبانگاهی | چهارشنبه ۱۸ آذر
    https://soundcloud.com/iranintl/5xjvayr7mbmd
    Unknown
-32. سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
+35. سیاست با مراد ویسی: سخنگوی دولت: تورم هشت هزار درصدی نشد
    https://soundcloud.com/iranintl/fyccvpx00fju
    Unknown
-33. برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
+36. برنامه با کامبیز حسینی | جمهوری اسلامی تا کی می‌تواند دوام بیاورد؟
    https://soundcloud.com/iranintl/fgrhsgnybldr
    Unknown
-34. ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی
+37. ۲۴ با فرداد فرحزاد: تاکید وزیر خزانه‌داری آمریکا بر فروپاشی جمهوری اسلامی
    https://soundcloud.com/iranintl/5ueyrdmovba9
    Unknown
-35. چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
+38. چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
    https://soundcloud.com/iranintl/ssocq4qbpdio
    Unknown
-36. تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
+39. تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
    https://soundcloud.com/iranintl/fc15gwwzwxjz
    Unknown
-37. اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
+40. اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
    https://soundcloud.com/iranintl/uglyydaexdgr
    Unknown
-38. اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
-   https://soundcloud.com/iranintl/rn2utxvxghfd
-   Unknown
-39. اخبار بامدادی | سه‌شنبه ۱۷ آذر
-   https://soundcloud.com/iranintl/bpcuvej74bpl
-   Unknown
-40. اخبار شبانگاهی سه‌شنبه ۱۷ آذر
-   https://soundcloud.com/iranintl/7gckizbsyxrb
-   Unknown
 Titles:
+  [    ] اخبار بامدادی | دوشنبه ۲۳ آذر
+  [MATCH] اخبار شبانگاهی | دوشنبه ۲۳ آذر
+  [    ] چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
   [    ] تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
   [    ] اخبار عصرگاهی | یکشنبه ۲۲ آذر
   [    ] اخبار نیم‌روزی | یکشنبه ۲۲ آذر
@@ -753,9 +636,6 @@ Titles:
   [    ] چشم‌انداز: خط و نشان آمریکا علیه اقتصاد ایران در ماه‌های آینده
   [    ] تیتراول با نیوشا صارمی: بسنت از فروپاشی قریب‌الوقوع جمهوری اسلامی و وحشت سپاه خبر داد
   [    ] اخبار عصرگاهی | سه‌شنبه ۱۷ آذر
-  [    ] اخبار نیم‌روزی | سه‌شنبه ۱۷ آذر
-  [    ] اخبار بامدادی | سه‌شنبه ۱۷ آذر
-  [MATCH] اخبار شبانگاهی سه‌شنبه ۱۷ آذر
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/bbcpersian, keywords=['جام جهان\u200cنما']
 SoundCloud: https://soundcloud.com/bbcpersian
@@ -924,224 +804,74 @@ Titles:
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['نیم']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. نماینده پیشین جمهوری اسلامی در لبنان: باید کنست را هدف قرار می‌دادیم
-   https://www.youtube.com/shorts/fVpEALvJf7I
-   2026-12-13T18:47:36+00:00
-2. جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
-   https://www.youtube.com/shorts/Wo2Y1jqUres
-   2026-12-13T18:45:22+00:00
-3. تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی یا جنگ تمام‌عیار؟
-   https://www.youtube.com/watch?v=uoTafWDh1kM
-   2026-12-13T17:30:53+00:00
-4. گزارش روز با مجتبا پورمحسن: کودتای نرم در بیت مجتبی؛ آیا رژیم زیر محاصره فرو‌می‌پاشد؟
-   https://www.youtube.com/watch?v=KU-b0sX2_0E
-   2026-12-13T16:41:41+00:00
-5. روسیه با ۱۰۵ پهپاد به اوکراین حمله کرد
-   https://www.youtube.com/watch?v=fpzowtI7J6s
-   2026-12-13T16:11:39+00:00
-6. سقوط بالگرد در فیلیپین
-   https://www.youtube.com/shorts/pi3jJCGZCew
-   2026-12-13T15:33:28+00:00
-7. تدابیر امنیتی در آستانه نشست گروه ۲۰ در فلوریدا افزایش یافت
-   https://www.youtube.com/watch?v=4MD4NYFT0vo
-   2026-12-13T15:21:37+00:00
-8. احتمال تغییر راهبرد اسرائیل در قبال جمهوری اسلامی
-   https://www.youtube.com/watch?v=iy0cD065qhA
-   2026-12-13T15:11:42+00:00
-9. اخبار عصرگاهی | یکشنبه ۲۲ آذر
-   https://www.youtube.com/watch?v=48qb4qhvahs
-   2026-12-13T14:51:26+00:00
-10. ایمان آقایاری: سابقه سرکوب دانشجویان موجب بی‌اعتمادی آنها به حکومت شده است
-   https://www.youtube.com/watch?v=CSZehgZOqaY
-   2026-12-13T14:41:02+00:00
-11. درگیری معترضان با پلیس در رم در اعتراض به گرانی و دولت ملونی
-   https://www.youtube.com/shorts/MQhHawfs4Ss
-   2026-12-13T14:22:08+00:00
-12. لاپید و هرتزوگ بر ادامه مقابله اسرائیل با جمهوری اسلامی تاکید کردند
-   https://www.youtube.com/watch?v=BF-cGIrFKL4
-   2026-12-13T13:52:14+00:00
-13. ترامپ زلنسکی را مانع صلح خواند
-   https://www.youtube.com/watch?v=5qendz61U3g
-   2026-12-13T13:25:15+00:00
-14. یائیر لاپید: با حماس، حزب‌الله و جمهوری اسلامی خواهیم جنگید
-   https://www.youtube.com/shorts/z8voIdggqhY
-   2026-12-13T13:21:29+00:00
-15. دیدار عراقچی با مقام‌های لیبی در طرابلس
-   https://www.youtube.com/shorts/oa7MAy_gqCg
-   2026-12-13T12:21:29+00:00
-Keyword matches:
-  [    ] نماینده پیشین جمهوری اسلامی در لبنان: باید کنست را هدف قرار می‌دادیم
-  [    ] جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
-  [    ] تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی یا جنگ تمام‌عیار؟
-  [    ] گزارش روز با مجتبا پورمحسن: کودتای نرم در بیت مجتبی؛ آیا رژیم زیر محاصره فرو‌می‌پاشد؟
-  [    ] روسیه با ۱۰۵ پهپاد به اوکراین حمله کرد
-  [    ] سقوط بالگرد در فیلیپین
-  [    ] تدابیر امنیتی در آستانه نشست گروه ۲۰ در فلوریدا افزایش یافت
-  [    ] احتمال تغییر راهبرد اسرائیل در قبال جمهوری اسلامی
-  [    ] اخبار عصرگاهی | یکشنبه ۲۲ آذر
-  [    ] ایمان آقایاری: سابقه سرکوب دانشجویان موجب بی‌اعتمادی آنها به حکومت شده است
-  [    ] درگیری معترضان با پلیس در رم در اعتراض به گرانی و دولت ملونی
-  [    ] لاپید و هرتزوگ بر ادامه مقابله اسرائیل با جمهوری اسلامی تاکید کردند
-  [    ] ترامپ زلنسکی را مانع صلح خواند
-  [    ] یائیر لاپید: با حماس، حزب‌الله و جمهوری اسلامی خواهیم جنگید
-  [    ] دیدار عراقچی با مقام‌های لیبی در طرابلس
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 Building channel_catalog.md
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. آیا ترامپ موافق کنار رفتن نتانیاهو بود؟ ۶۰ دقیقه یکشنبه ۲۱ آذر
-   https://www.youtube.com/watch?v=Zi1_4XGMZ4k
-   2026-12-13T18:00:00+00:00
-2. بحران گاز ایران و هشدار «انقلاب» در آمریکا؛ جام جهان‌نما
-   https://www.youtube.com/watch?v=n1vjYNLITRY
-   2026-12-13T18:09:36+00:00
-3. به‌روز؛ سفری در دنیای طعم‌ها
-   https://www.youtube.com/watch?v=q9kEArAcD_s
-   2026-12-13T17:00:34+00:00
-4. افزایش شمار جان‌باختگان انفجار مهیب در کارخانه مهمات‌سازی صربستان
-   https://www.youtube.com/shorts/ja9zh8cMVLk
-   2026-12-13T16:25:57+00:00
-5. اعتراض‌های خیابانی در اسرائیل در پی انتخاب نخست‌وزیر جدید
-   https://www.youtube.com/shorts/FMmJqaJ8Y2U
-   2026-12-13T16:19:07+00:00
-6. سرخط خبرهای ۲۲ آذر ۱۴۰۵
-   https://www.youtube.com/shorts/op5QDY27GfQ
-   2026-12-13T15:41:25+00:00
-7. اخبار ساعت شش عصر
-   https://www.youtube.com/watch?v=kDGdZYPBegM
-   2026-12-13T15:00:48+00:00
-8. بحث هزینه و فایدۀ ساخت سلاح هسته‌ای در ایران - ۶۰ دقیقه شنبه ۲۱ آذر
-   https://www.youtube.com/watch?v=dPYBoF3f_e8
-   2026-12-12T19:33:05+00:00
-9. پشت پرده تعطیلی دانشگاه‌ها و خوابگاه‌ها در ایران؛ جام جهان‌نما، شنبه ۲۱ آذر
-   https://www.youtube.com/watch?v=BAU6s1RkguI
-   2026-12-12T18:25:50+00:00
-10. تجمع اعتراضی کارگران فولاد روهینا
-   https://www.youtube.com/shorts/iFaHISPB5l8
-   2026-12-12T18:04:00+00:00
-11. سناتور آمریکایی برای اعتراض به جنگ ایران٬‌ با پاهای مصنوعی از پله‌های سنا رفت
-   https://www.youtube.com/shorts/PasG90z-Jh4
-   2026-12-12T16:45:46+00:00
-12. ادامه اعتراضات دانشجویان به تعطیلی خوابگاه در شیراز
-   https://www.youtube.com/shorts/v75GJsXlNKk
-   2026-12-12T16:02:33+00:00
-13. سالمندانی که از جی‌تی‌ای ۶ لذت می‌برند
-   https://www.youtube.com/shorts/SLf6dfUQIL4
-   2026-12-12T15:11:35+00:00
-14. اخبار ساعت شش عصر- ۲۱ آذر ۱۴۰۵- دارو و تحریم‌های آمریکا علیه ایران
-   https://www.youtube.com/watch?v=d-drylyd5LM
-   2026-12-12T15:00:33+00:00
-15. پرگار: مردان ایرانی مهاجر، بحران مردانگی؟
-   https://www.youtube.com/watch?v=ERp5ZN6kLCg
-   2026-12-12T15:00:08+00:00
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. نماینده پیشین جمهوری اسلامی در لبنان: باید کنست را هدف قرار می‌دادیم
-   https://www.youtube.com/shorts/fVpEALvJf7I
-   2026-12-13T18:47:36+00:00
-2. جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
-   https://www.youtube.com/shorts/Wo2Y1jqUres
-   2026-12-13T18:45:22+00:00
-3. تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی یا جنگ تمام‌عیار؟
-   https://www.youtube.com/watch?v=uoTafWDh1kM
-   2026-12-13T17:30:53+00:00
-4. گزارش روز با مجتبا پورمحسن: کودتای نرم در بیت مجتبی؛ آیا رژیم زیر محاصره فرو‌می‌پاشد؟
-   https://www.youtube.com/watch?v=KU-b0sX2_0E
-   2026-12-13T16:41:41+00:00
-5. روسیه با ۱۰۵ پهپاد به اوکراین حمله کرد
-   https://www.youtube.com/watch?v=fpzowtI7J6s
-   2026-12-13T16:11:39+00:00
-6. سقوط بالگرد در فیلیپین
-   https://www.youtube.com/shorts/pi3jJCGZCew
-   2026-12-13T15:33:28+00:00
-7. تدابیر امنیتی در آستانه نشست گروه ۲۰ در فلوریدا افزایش یافت
-   https://www.youtube.com/watch?v=4MD4NYFT0vo
-   2026-12-13T15:21:37+00:00
-8. احتمال تغییر راهبرد اسرائیل در قبال جمهوری اسلامی
-   https://www.youtube.com/watch?v=iy0cD065qhA
-   2026-12-13T15:11:42+00:00
-9. اخبار عصرگاهی | یکشنبه ۲۲ آذر
-   https://www.youtube.com/watch?v=48qb4qhvahs
-   2026-12-13T14:51:26+00:00
-10. ایمان آقایاری: سابقه سرکوب دانشجویان موجب بی‌اعتمادی آنها به حکومت شده است
-   https://www.youtube.com/watch?v=CSZehgZOqaY
-   2026-12-13T14:41:02+00:00
-11. درگیری معترضان با پلیس در رم در اعتراض به گرانی و دولت ملونی
-   https://www.youtube.com/shorts/MQhHawfs4Ss
-   2026-12-13T14:22:08+00:00
-12. لاپید و هرتزوگ بر ادامه مقابله اسرائیل با جمهوری اسلامی تاکید کردند
-   https://www.youtube.com/watch?v=BF-cGIrFKL4
-   2026-12-13T13:52:14+00:00
-13. ترامپ زلنسکی را مانع صلح خواند
-   https://www.youtube.com/watch?v=5qendz61U3g
-   2026-12-13T13:25:15+00:00
-14. یائیر لاپید: با حماس، حزب‌الله و جمهوری اسلامی خواهیم جنگید
-   https://www.youtube.com/shorts/z8voIdggqhY
-   2026-12-13T13:21:29+00:00
-15. دیدار عراقچی با مقام‌های لیبی در طرابلس
-   https://www.youtube.com/shorts/oa7MAy_gqCg
-   2026-12-13T12:21:29+00:00
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
+1. اخبار بامدادی | دوشنبه ۲۳ آذر
+   https://soundcloud.com/iranintl/ugnp9hxbr7ry
+   Unknown
+2. اخبار شبانگاهی | دوشنبه ۲۳ آذر
+   https://soundcloud.com/iranintl/09syyklxlrpx
+   Unknown
+3. چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
+   https://soundcloud.com/iranintl/jajkzdpugck6
+   Unknown
+4. تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
    https://soundcloud.com/iranintl/h3pwqsrvbbfi
    Unknown
-2. اخبار عصرگاهی | یکشنبه ۲۲ آذر
+5. اخبار عصرگاهی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/cphfin1gfeif
    Unknown
-3. اخبار نیم‌روزی | یکشنبه ۲۲ آذر
+6. اخبار نیم‌روزی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/sv3igzc6bqpu
    Unknown
-4. اخبار بامدادی | یکشنبه ۲۲ آذر
+7. اخبار بامدادی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/jdtdbcngia0p
    Unknown
-5. اخبار شبانگاهی | یکشنبه ۲۲ آذر
+8. اخبار شبانگاهی | یکشنبه ۲۲ آذر
    https://soundcloud.com/iranintl/wbz7umvc3jfi
    Unknown
-6. چشم‌انداز: چرا جمهوری اسلامی از نتانیاهو می‌ترسید؟!!
+9. چشم‌انداز: چرا جمهوری اسلامی از نتانیاهو می‌ترسید؟!!
    https://soundcloud.com/iranintl/shmptz5i92zk
    Unknown
-7. تیتراول با نیوشا صارمی: پرونده ایران روی میز آیزنکوت و موساد؛ گسترش حملات سپاه به دریای عمان
+10. تیتراول با نیوشا صارمی: پرونده ایران روی میز آیزنکوت و موساد؛ گسترش حملات سپاه به دریای عمان
    https://soundcloud.com/iranintl/dyiqqtnxhftd
    Unknown
-8. اخبار نیم‌روزی | شنبه ۲۱ آذر
+11. اخبار نیم‌روزی | شنبه ۲۱ آذر
    https://soundcloud.com/iranintl/dgcabhk2g9tq
    Unknown
-9. اخبار بامدادی | شنبه ۲۱ آذر
+12. اخبار بامدادی | شنبه ۲۱ آذر
    https://soundcloud.com/iranintl/kfvrqebciea6
    Unknown
-10. اخبار شبانگاهی | شنبه ۲۱ آذر
+13. اخبار شبانگاهی | شنبه ۲۱ آذر
    https://soundcloud.com/iranintl/qgx1mimksgsy
    Unknown
-11. ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
+14. ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
    https://soundcloud.com/iranintl/xj8dvdpryj5f
    Unknown
-12. اخبار عصرگاهی | جمعه ۲۰ آذر
+15. اخبار عصرگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/xy7arkv27pry
    Unknown
-13. اخبار نیم‌روزی | جمعه ۲۰ آذر
+16. اخبار نیم‌روزی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/vn1weisafqfm
    Unknown
-14. اخبار بامدادی | جمعه ۲۰ آذر
+17. اخبار بامدادی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/9uypkgnnjvaq
    Unknown
-15. اخبار شبانگاهی | جمعه ۲۰ آذر
+18. اخبار شبانگاهی | جمعه ۲۰ آذر
    https://soundcloud.com/iranintl/tl1ntmufjqen
    Unknown
-16. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
+19. برنامه با کامبیز حسینی | از پارسال تا امسال، زندگی‌تان چه تغییری کرده است؟
    https://soundcloud.com/iranintl/azd518dv0ja8
    Unknown
-17. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
+20. ۲۴ با فرداد فرحزاد: نتانیاهو در آستانه ترک قدرت، همچنان به‌دنبال سرنگونی جمهوری‌اسلامی
    https://soundcloud.com/iranintl/fhdhdqlyomlt
-   Unknown
-18. دومینو: تشدید محاصره تا تسلیم کامل
-   https://soundcloud.com/iranintl/iu2tjiqzg5sb
-   Unknown
-19. اخبار عصرگاهی | پنجشنبه ۱۹ آذر
-   https://soundcloud.com/iranintl/pcb9aoyyensv
-   Unknown
-20. اخبار نیمروزی | پنجشنبه ۱۹ آذر
-   https://soundcloud.com/iranintl/wjqnwjrem0pv
    Unknown
 SoundCloud: https://soundcloud.com/bbcpersian
 Found 80 tracks
@@ -1206,5 +936,5 @@ Found 80 tracks
    https://soundcloud.com/bbcpersian/ws2yiiy7st69
    Unknown
 Saved: data/channel_catalog.md
-Saved: data/catalog_index.json (70 items)
+Saved: data/catalog_index.json (40 items)
 ✅ Catalog Issue updated: #4 → https://github.com/alipoorkaramali/youtube-news-watcher/issues/4
