@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-15T15:01:09.435531+00:00
-Generated (Iran): 2026-12-15T18:31:09.435548+00:00
+Generated (UTC):  2026-12-15T19:01:05.508561+00:00
+Generated (Iran): 2026-12-15T22:31:05.508583+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-15 15:00:23]
+    1. [2026-12-15 18:00:00]
+       مسیر ترامپ نزدیک مرز ایران؛ طرح ترانزیتی مورد حمایت آمریکا در قفقاز جنوبی - ۶۰ دقیقه سه‌شنبه ۲۴ آذر
+       https://www.youtube.com/watch?v=VQ4jinnSc4k
+
+    2. [2026-12-15 16:30:00]
+       هدف نهایی آمریکا از طرد اقتصاد چییست؟  صفحه ۲
+       https://www.youtube.com/watch?v=VycpfoYwup0
+
+    3. [2026-12-15 17:40:47]
+       استعفای تمام ماموران پلیس شهر در پی استفاده از تیزر برای راننده زن
+       https://www.youtube.com/shorts/6s14eNPHdzc
+
+    4. [2026-12-15 17:39:21]
+       ترامپ در مورد رهبران گروه ۲۰: از برخی از آن‌ها خوشم نمی‌آید
+       https://www.youtube.com/shorts/2KtwF6T8qno
+
+    5. [2026-12-15 16:00:00]
+       جام جهان‌نما
+       https://www.youtube.com/watch?v=8_KgSQUvNL0
+
+    6. [2026-12-15 15:24:54]
+       عباس میلانی: تصور من از ارکان تفکر رضاشاه نادرست بود – به عبارت دیگر ( نسخه کامل)
+       https://www.youtube.com/watch?v=xREN3Gub8CU
+
+    7. [2026-12-15 15:00:23]
        اخبار ساعت شش عصر
        https://www.youtube.com/watch?v=rJhSdRL4UKQ
 
-    2. [2026-12-15 09:06:39]
+    8. [2026-12-15 09:06:39]
        روایت زنی از ۱۳ سال آزار جنسی به دست مردان غریبه با همکاری همسرش
        https://www.youtube.com/shorts/bgzmwRmfg9Q
 
-    3. [2026-12-14 19:32:37]
+    9. [2026-12-14 19:32:37]
        نشست گروه ۲۰؛ تمایل ترامپ به توافق با تهران و پایان جنگ روسیه و اوکراین - ۶۰ دقیقه دوشنبه ۲۳ آذر
        https://www.youtube.com/watch?v=-obp2d_tog0
 
-    4. [2026-12-14 18:54:10]
+    10. [2026-12-14 18:54:10]
        چهار برج یک نیروگاه برق بریتانیا در چند ثانیه تخریب شد
        https://www.youtube.com/shorts/-JJGa5A87nI
 
-    5. [2026-12-14 18:31:44]
+    11. [2026-12-14 18:31:44]
        شرکت گاز ایران: توزیع سوخت مایع برای تامین جایگزین هنگام مشکلات احتمالی است
        https://www.youtube.com/shorts/e_1_H0B94dE
 
-    6. [2026-12-14 17:03:06]
+    12. [2026-12-14 17:03:06]
        نشست گروه ۲۰: ترامپ از اروپایی‌ها خواست به پوتین احترام بگذارند - جام جهان‌نما دوشنبه ۲۳ آذر
        https://www.youtube.com/watch?v=8ux0CWkbiTQ
 
-    7. [2026-12-14 15:11:12]
+    13. [2026-12-14 15:11:12]
        لاواروف برای شرکت در اجلاس جی ۲۰ با لباس غیررسمی وارد میامی در آمریکا شد
        https://www.youtube.com/shorts/TrYOisU22Qg
 
-    8. [2026-12-14 15:09:06]
+    14. [2026-12-14 15:09:06]
        ابراز نگرانی مادر فاطمه سپهری از وضعیت سلامت دخترش در زندان
        https://www.youtube.com/shorts/YY8SBLs3f8s
 
-    9. [2026-12-14 15:01:36]
+    15. [2026-12-14 15:01:36]
        به هوا فرستادن یک خانه با ۶۰۹ بادکنک
        https://www.youtube.com/shorts/2gCz1xNKR7s
-
-    10. [2026-12-14 15:00:57]
-       سپاه می‌گوید یک مرکز هدایت پهپادهای آمریکا را در کویت هدف قرار داده؛ اخبار ساعت شش عصردوشنبه ۲۳ آذر
-       https://www.youtube.com/watch?v=03f1Dp1_vNs
-
-    11. [2026-12-14 14:58:17]
-       تصاویری از لحظه زلزله در شمال غربی چین
-       https://www.youtube.com/shorts/Ev9T92x2FpI
-
-    12. [2026-12-13 19:31:52]
-       آیا ترامپ موافق کنار رفتن نتانیاهو بود؟ ۶۰ دقیقه یکشنبه ۲۲ آذر
-       https://www.youtube.com/watch?v=Zi1_4XGMZ4k
-
-    13. [2026-12-13 18:09:36]
-       بحران گاز ایران و هشدار «انقلاب» در آمریکا؛ جام جهان‌نما
-       https://www.youtube.com/watch?v=n1vjYNLITRY
-
-    14. [2026-12-13 17:00:34]
-       به‌روز؛ سفری در دنیای طعم‌ها
-       https://www.youtube.com/watch?v=q9kEArAcD_s
-
-    15. [2026-12-13 16:25:57]
-       افزایش شمار جان‌باختگان انفجار مهیب در کارخانه مهمات‌سازی صربستان
-       https://www.youtube.com/shorts/ja9zh8cMVLk
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-15 14:32:10]
+    16. [2026-12-15 18:55:42]
+       چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
+       https://www.youtube.com/watch?v=7XyP85wKZwU
+
+    17. [2026-12-15 18:29:34]
+       ترامپ هرگونه تلاش بین‌المللی برای اعمال مقررات گسترده بر هوش مصنوعی را رد کرد
+       https://www.youtube.com/shorts/nm9NFU7jhC0
+
+    18. [2026-12-15 18:04:29]
+       چه اقدامی از سوی تهران به تصمیم ترامپ برای ازسرگیری حملات منجر می‌شود؟
+       https://www.youtube.com/shorts/MmueKEFsvyY
+
+    19. [2026-12-15 17:58:09]
+       ممنوعیت تولید و فروش زیورآلات طلا با نشان شیر و خورشید در تهران
+       https://www.youtube.com/shorts/NqrrvrvnjSI
+
+    20. [2026-12-15 17:55:43]
+       تصویر انتقال یک مرد با پهپاد از اولشکی تحت اشغال روسیه به خرسون
+       https://www.youtube.com/shorts/FX5ZgeK0tKk
+
+    21. [2026-12-15 17:46:14]
+       طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
+       https://www.youtube.com/shorts/XIQUEQaKAHo
+
+    22. [2026-12-15 17:37:51]
+       تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
+       https://www.youtube.com/watch?v=ZHGiAyRLh3o
+
+    23. [2026-12-15 16:42:48]
+       نخست‌وزیر بریتانیا: شاید تنها چند هفته با یک حادثه خطرناک هوش مصنوعی فاصله داریم
+       https://www.youtube.com/shorts/7rdx27M0Hq0
+
+    24. [2026-12-15 16:33:13]
+       گزارش روز با مجتبا پورمحسن: سیاست جدید ترامپ: پایان جنگ با حمله دوباره به ایران
+       https://www.youtube.com/watch?v=ky6rTl1HKSQ
+
+    25. [2026-12-15 15:49:47]
+       دومین روز نشست گروه ۲۰؛ تمرکز بر انرژی، هوش مصنوعی و تجارت
+       https://www.youtube.com/watch?v=tis7I0bHMP4
+
+    26. [2026-12-15 15:06:22]
+       اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
+       https://www.youtube.com/watch?v=ShcI5hWIt_4
+
+    27. [2026-12-15 15:00:25]
+       جنگ ایران و پیامدهای اقتصادی آن در نشست سران گروه ۲۰
+       https://www.youtube.com/watch?v=gZ372d29IP8
+
+    28. [2026-12-15 14:32:10]
        افزایش احتمال ازسرگیری مذاکرات امنیتی سوریه و اسرائیل
        https://www.youtube.com/watch?v=kQjpKXkK8kU
 
-    17. [2026-12-15 14:26:49]
+    29. [2026-12-15 14:26:49]
        دبیرکل حزب کارگزاران سازندگی: با جیب خالی نمی‌توان جنگید
        https://www.youtube.com/shorts/o4ny8oKfMwY
 
-    18. [2026-12-15 14:24:17]
+    30. [2026-12-15 14:24:17]
        دور تازه تهدیدهای جمهوری اسلامی علیه آمریکا و اسرائیل
        https://www.youtube.com/watch?v=unSzd7hNW0E
-
-    19. [2026-12-15 14:15:39]
-       گفت‌وگوی ویژه با حسین عبدالحسین، پژوهشگر بنیاد دفاع از دموکراسی‌ها
-       https://www.youtube.com/watch?v=ftow8A1PbUI
-
-    20. [2026-12-15 13:55:26]
-       کالاس: همکاری جمهوری اسلامی و روسیه امنیت اروپا و اسرائیل را تهدید می‌کند
-       https://www.youtube.com/watch?v=UUq_8WZxkXw
-
-    21. [2026-12-15 13:52:24]
-       رییس‌جمهوری فنلاند نسبت به احتمال وقوع «فاجعه» هوش مصنوعی هشدار داد
-       https://www.youtube.com/shorts/17ljnXQfXmc
-
-    22. [2026-12-15 12:46:22]
-       اهدای جایزه ساخاروف در استراسبورگ؛ دو خواهر ایرانی در میان نامزدهای نهایی
-       https://www.youtube.com/watch?v=yOPJSFd4MJI
-
-    23. [2026-12-15 12:36:47]
-       واکنش شهروندان به اظهارات پزشکیان درباره مصرف گاز در ایران
-       https://www.youtube.com/watch?v=t3m40lU181o
-
-    24. [2026-12-15 11:50:44]
-       اردوغان در نشست گروه ۲۰ خواستار تضمین آزادی کشتیرانی شد
-       https://www.youtube.com/shorts/Yq2z4w_2oOk
-
-    25. [2026-12-15 11:47:39]
-       محاکمه یک شهروند عراقی در سوئد به اتهام همکاری با شبکه تروریستی مرتبط با جمهوری اسلامی
-       https://www.youtube.com/watch?v=4zHTggmBUWY
-
-    26. [2026-12-15 11:27:17]
-       مروری بر روزنامه‌های ایران سه‌شنبه ۲۴ آذر، با مجتبی هاشمی
-       https://www.youtube.com/watch?v=HWFwZ1GUKu8
-
-    27. [2026-12-15 11:21:23]
-       اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
-       https://www.youtube.com/watch?v=2pYLusdDd5E
-
-    28. [2026-12-15 11:10:27]
-       سفر مسئول سیاست خارجی اتحادیه اروپا به اسرائیل
-       https://www.youtube.com/watch?v=lFXZocFABCM
-
-    29. [2026-12-15 10:59:36]
-       کایا کالاس: همکاری نظامی تهران و مسکو نشان می‌دهد امنیت اروپا و اسرائیل به هم گره خورده است
-       https://www.youtube.com/shorts/XDb2m3Nh9uQ
-
-    30. [2026-12-15 10:56:31]
-       اردوغان در عکس یادگاری گروه ۲۰، دست ملانیا ترامپ را به سمت خود می‌کشد
-       https://www.youtube.com/shorts/ZOyeU7-7K4o
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
+       https://soundcloud.com/iranintl/logyemzxmfna
+
+    32. [Unknown]
+       اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
+       https://soundcloud.com/iranintl/iyxhasppim1e
+
+    33. [Unknown]
        اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
        https://soundcloud.com/iranintl/no2mptwv2aau
 
-    32. [Unknown]
+    34. [Unknown]
        اخبار بامدادی | سه‌شنبه ۲۴ آذر
        https://soundcloud.com/iranintl/uclursvs6ybz
 
-    33. [Unknown]
+    35. [Unknown]
        برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
        https://soundcloud.com/iranintl/ph4zcw459vm1
 
-    34. [Unknown]
+    36. [Unknown]
        اخبار شبانگاهی | سه‌شنبه ۲۴ آذر
        https://soundcloud.com/iranintl/nyvxtvahqg8d
 
-    35. [Unknown]
+    37. [Unknown]
        چشم‌انداز: آمریکا و کشورهای عربی تا کجا حملات سپاه را تحمل می‌کنند؟
        https://soundcloud.com/iranintl/j3iika7dkkvr
 
-    36. [Unknown]
+    38. [Unknown]
        ۲۴ با فرداد فرحزاد: سایه جنگ با ایران بر سر نشست گروه ۲۰
        https://soundcloud.com/iranintl/dyg8u6lozqaw
 
-    37. [Unknown]
+    39. [Unknown]
        تیتراول با نیوشا صارمی: تسریع رایزنی‌های جنگی آمریکا و اسرائیل؛ تاکید ترامپ بر احتمال حمله به ایران
        https://soundcloud.com/iranintl/u812o6e3lp30
 
-    38. [Unknown]
+    40. [Unknown]
        اخبار عصرگاهی | دوشنبه ۲۳ آذر
        https://soundcloud.com/iranintl/fsr8p0lncjwm
 
-    39. [Unknown]
+    41. [Unknown]
        اخبار نیم‌روزی | دوشنبه ۲۳ آذر
        https://soundcloud.com/iranintl/z6gi76cssngo
 
-    40. [Unknown]
+    42. [Unknown]
        اخبار بامدادی | دوشنبه ۲۳ آذر
        https://soundcloud.com/iranintl/ugnp9hxbr7ry
 
-    41. [Unknown]
+    43. [Unknown]
        اخبار شبانگاهی | دوشنبه ۲۳ آذر
        https://soundcloud.com/iranintl/09syyklxlrpx
 
-    42. [Unknown]
+    44. [Unknown]
        چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
        https://soundcloud.com/iranintl/jajkzdpugck6
 
-    43. [Unknown]
+    45. [Unknown]
        تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
        https://soundcloud.com/iranintl/h3pwqsrvbbfi
 
-    44. [Unknown]
+    46. [Unknown]
        اخبار عصرگاهی | یکشنبه ۲۲ آذر
        https://soundcloud.com/iranintl/cphfin1gfeif
 
-    45. [Unknown]
+    47. [Unknown]
        اخبار نیم‌روزی | یکشنبه ۲۲ آذر
        https://soundcloud.com/iranintl/sv3igzc6bqpu
 
-    46. [Unknown]
+    48. [Unknown]
        اخبار بامدادی | یکشنبه ۲۲ آذر
        https://soundcloud.com/iranintl/jdtdbcngia0p
 
-    47. [Unknown]
+    49. [Unknown]
        اخبار شبانگاهی | یکشنبه ۲۲ آذر
        https://soundcloud.com/iranintl/wbz7umvc3jfi
 
-    48. [Unknown]
+    50. [Unknown]
        چشم‌انداز: چرا جمهوری اسلامی از نتانیاهو می‌ترسید؟!!
        https://soundcloud.com/iranintl/shmptz5i92zk
-
-    49. [Unknown]
-       تیتراول با نیوشا صارمی: پرونده ایران روی میز آیزنکوت و موساد؛ گسترش حملات سپاه به دریای عمان
-       https://soundcloud.com/iranintl/dyiqqtnxhftd
-
-    50. [Unknown]
-       اخبار نیم‌روزی | شنبه ۲۱ آذر
-       https://soundcloud.com/iranintl/dgcabhk2g9tq
 
 ----------------------------------------
 
