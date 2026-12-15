@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-14T19:00:59.106233+00:00
-Generated (Iran): 2026-12-14T22:30:59.106258+00:00
+Generated (UTC):  2026-12-15T07:01:04.185065+00:00
+Generated (Iran): 2026-12-15T10:31:04.185085+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,7 +34,7 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-14 18:00:00]
+    1. [2026-12-14 19:32:37]
        نشست گروه ۲۰؛ تمایل ترامپ به توافق با تهران و پایان جنگ روسیه و اوکراین - ۶۰ دقیقه دوشنبه ۲۳ آذر
        https://www.youtube.com/watch?v=-obp2d_tog0
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-14 18:23:51]
-       رهبران گروه ۲۰ در باشگاه گلف ترامپ عکس دسته‌جمعی گرفتند
-       https://www.youtube.com/shorts/Jlb2OkhEqyE
+    16. [2026-12-15 06:54:41]
+       اختلاف بر سر صلح اوکراین و تاکید بر امنیت تنگه هرمز در نشست گروه ۲۰
+       https://www.youtube.com/watch?v=GM4Wlya-8pY
 
-    17. [2026-12-14 17:36:00]
-       تیتراول با نیوشا صارمی: تاکید ترامپ بر احتمال حمله به ایران؛ تسریع رایزنی‌های جنگی آمریکا و اسرائیل
-       https://www.youtube.com/watch?v=elwhd_DFMLg
+    17. [2026-12-15 06:21:56]
+       اخبار بامدادی | سه‌شنبه ۲۴ آذر
+       https://www.youtube.com/watch?v=-dnLXo1s1fw
 
-    18. [2026-12-14 16:56:01]
-       رهبران گروه ۲۰ در فلوریدا گرد آمدند؛ لاوروف به نمایندگی از پوتین حاضر شد
-       https://www.youtube.com/shorts/NjryH9pkNZQ
+    18. [2026-12-15 06:17:54]
+       میعاد ملکی: محاصره دریایی آمریکا به نتیجه‌ای رسیده که سال‌ها تحریم نفتی به آن نرسیده بود
+       https://www.youtube.com/watch?v=CbE-cHU1U3A
 
-    19. [2026-12-14 16:28:40]
-       گزارش روز با مجتبا پورمحسن: آمریکا و اسرائیل در پی جنگ بدون سرنگونی رژیم
-       https://www.youtube.com/watch?v=luDy6G5sXK4
+    19. [2026-12-15 05:49:52]
+       همبستگی ایرانیان با یهودیان استرالیا در نخستین سالگرد کشتار بوندای
+       https://www.youtube.com/watch?v=Fxit1GB1YAY
 
-    20. [2026-12-14 16:12:13]
-       مفقود شدن دو خدمه در آتش‌سوزی شناور اماراتی در نزدیکی عمان
-       https://www.youtube.com/shorts/RPnKSQ_hxVw
+    20. [2026-12-15 05:37:49]
+       امیر گیتی: جمهوری اسلامی اهرم فشار خود در تنگه هرمز را از دست داده است
+       https://www.youtube.com/watch?v=OmNcQDeGuOQ
 
-    21. [2026-12-14 15:49:51]
-       موج فراگیر گرانی مواد غذایی و جهش ساعتی قیمت گوشت قرمز
-       https://www.youtube.com/watch?v=jQr3KU5L39E
+    21. [2026-12-15 05:12:55]
+       آلبرت بوته‌ساز: گسترش روابط اسرائیل با کشورهای عربی زنگ خطری برای جمهوری اسلامی است
+       https://www.youtube.com/watch?v=ZJ6sJGzA1lI
 
-    22. [2026-12-14 15:38:48]
-       آغاز تحقیق درباره شکست امنیتی هفتم اکتبر در اسرائیل
-       https://www.youtube.com/watch?v=0a4jcRU2na4
+    22. [2026-12-15 04:43:05]
+       کامیار بهرنگ: مردم ایران در دی‌ماه نظر خود را بیان کردند و جمهوری اسلامی هزاران نفر را کشت
+       https://www.youtube.com/watch?v=lbM83tY5u-8
 
-    23. [2026-12-14 15:07:36]
-       روایت مخاطبان ایران‌اینترنشنال از ناکافی بودن کمک‌معیشت سه میلیون تومانی دولت
-       https://www.youtube.com/watch?v=bySSFtVnRng
+    23. [2026-12-15 04:22:30]
+       ترامپ: جمهوری‌ اسلامی هرگز نباید سلاح هسته‌ای داشته باشد
+       https://www.youtube.com/shorts/X2udB7xVJPk
 
-    24. [2026-12-14 15:07:07]
-       اخبار عصرگاهی | دوشنبه ۲۳ آذر
-       https://www.youtube.com/watch?v=lTs8CN51NOc
+    24. [2026-12-15 00:00:50]
+       ولیعهد عربستان در نشست گروه ۲۰: کشتیرانی در تنگه هرمز باید به پیش از ۹ اسفند بازگردد
+       https://www.youtube.com/shorts/ChHVip3rc40
 
-    25. [2026-12-14 14:58:56]
-       عراقچی در دومین مقصد تور آفریقایی خود وارد نیجر شد
-       https://www.youtube.com/shorts/w1vOtCUSWX4
+    25. [2026-12-14 23:11:29]
+       اخبار شبانگاهی | سه‌شنبه ۲۴ آذر
+       https://www.youtube.com/watch?v=tER2Xfe62Qw
 
-    26. [2026-12-14 14:17:34]
-       چهاردهمین روز اعتراضات نیروهای حزب‌الله علیه دولت لبنان
-       https://www.youtube.com/watch?v=kPCztFna5dA
+    26. [2026-12-14 23:07:41]
+       از مجسمه طلایی هفت‌متری ترامپ تا موضوع ایران در جی۲۰
+       https://www.youtube.com/shorts/a7s_4dLFYUE
 
-    27. [2026-12-14 14:17:00]
-       اختلافات تجاری و جنگ اوکراین در دستور کار نشست گروه ۲۰ قرار گرفت
-       https://www.youtube.com/watch?v=xjG9BcFktNs
+    27. [2026-12-14 23:06:37]
+       توافق آمریکا و عربستان برای خرید ۴۸ جنگنده اف-۳۵
+       https://www.youtube.com/watch?v=dKLCWRFoCt0
 
-    28. [2026-12-14 13:41:29]
-       تحریم‌های جدید اتحادیه اروپا علیه سه فرمانده و یک گروه سایبری سپاه پاسداران
-       https://www.youtube.com/watch?v=toSxgHg1PwQ
+    28. [2026-12-14 22:55:48]
+       کابینه امنیتی اسرائیل در آستانه دیدار آیزنکوت و ترامپ تشکیل جلسه می‌دهد
+       https://www.youtube.com/watch?v=gCyIRHE2yTA
 
-    29. [2026-12-14 13:17:16]
-       جنگ‌های اوکراین و ایران در کانون رایزنی‌های نشست گروه ۲۰
-       https://www.youtube.com/watch?v=aOkD0dbIFZs
+    29. [2026-12-14 22:34:32]
+       جمهوری اسلامی و امنیت تنگه هرمز در کانون نشست گروه ۲۰
+       https://www.youtube.com/watch?v=dj-O3nHK6Lg
 
-    30. [2026-12-14 13:11:48]
-       چین از پهپادهای انتحاری با موتور جت رونمایی کرد
-       https://www.youtube.com/shorts/IXC7POh4NqA
+    30. [2026-12-14 21:54:55]
+       برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
+       https://www.youtube.com/watch?v=zh7IBmbiN-k
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار بامدادی | سه‌شنبه ۲۴ آذر
+       https://soundcloud.com/iranintl/uclursvs6ybz
+
+    32. [Unknown]
+       برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
+       https://soundcloud.com/iranintl/ph4zcw459vm1
+
+    33. [Unknown]
+       اخبار شبانگاهی | سه‌شنبه ۲۴ آذر
+       https://soundcloud.com/iranintl/nyvxtvahqg8d
+
+    34. [Unknown]
+       چشم‌انداز: آمریکا و کشورهای عربی تا کجا حملات سپاه را تحمل می‌کنند؟
+       https://soundcloud.com/iranintl/j3iika7dkkvr
+
+    35. [Unknown]
+       ۲۴ با فرداد فرحزاد: سایه جنگ با ایران بر سر نشست گروه ۲۰
+       https://soundcloud.com/iranintl/dyg8u6lozqaw
+
+    36. [Unknown]
        تیتراول با نیوشا صارمی: تسریع رایزنی‌های جنگی آمریکا و اسرائیل؛ تاکید ترامپ بر احتمال حمله به ایران
        https://soundcloud.com/iranintl/u812o6e3lp30
 
-    32. [Unknown]
+    37. [Unknown]
        اخبار عصرگاهی | دوشنبه ۲۳ آذر
        https://soundcloud.com/iranintl/fsr8p0lncjwm
 
-    33. [Unknown]
+    38. [Unknown]
        اخبار نیم‌روزی | دوشنبه ۲۳ آذر
        https://soundcloud.com/iranintl/z6gi76cssngo
 
-    34. [Unknown]
+    39. [Unknown]
        اخبار بامدادی | دوشنبه ۲۳ آذر
        https://soundcloud.com/iranintl/ugnp9hxbr7ry
 
-    35. [Unknown]
+    40. [Unknown]
        اخبار شبانگاهی | دوشنبه ۲۳ آذر
        https://soundcloud.com/iranintl/09syyklxlrpx
 
-    36. [Unknown]
+    41. [Unknown]
        چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
        https://soundcloud.com/iranintl/jajkzdpugck6
 
-    37. [Unknown]
+    42. [Unknown]
        تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
        https://soundcloud.com/iranintl/h3pwqsrvbbfi
 
-    38. [Unknown]
+    43. [Unknown]
        اخبار عصرگاهی | یکشنبه ۲۲ آذر
        https://soundcloud.com/iranintl/cphfin1gfeif
 
-    39. [Unknown]
+    44. [Unknown]
        اخبار نیم‌روزی | یکشنبه ۲۲ آذر
        https://soundcloud.com/iranintl/sv3igzc6bqpu
 
-    40. [Unknown]
+    45. [Unknown]
        اخبار بامدادی | یکشنبه ۲۲ آذر
        https://soundcloud.com/iranintl/jdtdbcngia0p
 
-    41. [Unknown]
+    46. [Unknown]
        اخبار شبانگاهی | یکشنبه ۲۲ آذر
        https://soundcloud.com/iranintl/wbz7umvc3jfi
 
-    42. [Unknown]
+    47. [Unknown]
        چشم‌انداز: چرا جمهوری اسلامی از نتانیاهو می‌ترسید؟!!
        https://soundcloud.com/iranintl/shmptz5i92zk
 
-    43. [Unknown]
+    48. [Unknown]
        تیتراول با نیوشا صارمی: پرونده ایران روی میز آیزنکوت و موساد؛ گسترش حملات سپاه به دریای عمان
        https://soundcloud.com/iranintl/dyiqqtnxhftd
 
-    44. [Unknown]
+    49. [Unknown]
        اخبار نیم‌روزی | شنبه ۲۱ آذر
        https://soundcloud.com/iranintl/dgcabhk2g9tq
 
-    45. [Unknown]
+    50. [Unknown]
        اخبار بامدادی | شنبه ۲۱ آذر
        https://soundcloud.com/iranintl/kfvrqebciea6
-
-    46. [Unknown]
-       اخبار شبانگاهی | شنبه ۲۱ آذر
-       https://soundcloud.com/iranintl/qgx1mimksgsy
-
-    47. [Unknown]
-       ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
-       https://soundcloud.com/iranintl/xj8dvdpryj5f
-
-    48. [Unknown]
-       اخبار عصرگاهی | جمعه ۲۰ آذر
-       https://soundcloud.com/iranintl/xy7arkv27pry
-
-    49. [Unknown]
-       اخبار نیم‌روزی | جمعه ۲۰ آذر
-       https://soundcloud.com/iranintl/vn1weisafqfm
-
-    50. [Unknown]
-       اخبار بامدادی | جمعه ۲۰ آذر
-       https://soundcloud.com/iranintl/9uypkgnnjvaq
 
 ----------------------------------------
 
