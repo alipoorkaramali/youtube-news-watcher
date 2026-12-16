@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-15T19:01:05.508561+00:00
-Generated (Iran): 2026-12-15T22:31:05.508583+00:00
+Generated (UTC):  2026-12-16T07:01:06.590299+00:00
+Generated (Iran): 2026-12-16T10:31:06.590316+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -20,79 +20,22 @@ How to add to watchlist.json
 YouTube channels (2)
 ========================================
 
-  1) BBC Persian  —  15 videos
+  1) UCHZk9MrT3DGWmVqdsj5y0EA [ERROR]  —  0 videos
   2) Iran International ايران اينترنشنال  —  15 videos
 
 ----------------------------------------
 
-### 1. BBC Persian
+### 1. UCHZk9MrT3DGWmVqdsj5y0EA
 
   channel_id : UCHZk9MrT3DGWmVqdsj5y0EA
   channel_url: https://www.youtube.com/channel/UCHZk9MrT3DGWmVqdsj5y0EA
   rss_feed   : https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
   keywords   : اخبار ساعت شش, ۶۰ دقیقه
+  error      : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
 
-  Videos in RSS (15):
+  Videos in RSS (0):
 
-    1. [2026-12-15 18:00:00]
-       مسیر ترامپ نزدیک مرز ایران؛ طرح ترانزیتی مورد حمایت آمریکا در قفقاز جنوبی - ۶۰ دقیقه سه‌شنبه ۲۴ آذر
-       https://www.youtube.com/watch?v=VQ4jinnSc4k
-
-    2. [2026-12-15 16:30:00]
-       هدف نهایی آمریکا از طرد اقتصاد چییست؟  صفحه ۲
-       https://www.youtube.com/watch?v=VycpfoYwup0
-
-    3. [2026-12-15 17:40:47]
-       استعفای تمام ماموران پلیس شهر در پی استفاده از تیزر برای راننده زن
-       https://www.youtube.com/shorts/6s14eNPHdzc
-
-    4. [2026-12-15 17:39:21]
-       ترامپ در مورد رهبران گروه ۲۰: از برخی از آن‌ها خوشم نمی‌آید
-       https://www.youtube.com/shorts/2KtwF6T8qno
-
-    5. [2026-12-15 16:00:00]
-       جام جهان‌نما
-       https://www.youtube.com/watch?v=8_KgSQUvNL0
-
-    6. [2026-12-15 15:24:54]
-       عباس میلانی: تصور من از ارکان تفکر رضاشاه نادرست بود – به عبارت دیگر ( نسخه کامل)
-       https://www.youtube.com/watch?v=xREN3Gub8CU
-
-    7. [2026-12-15 15:00:23]
-       اخبار ساعت شش عصر
-       https://www.youtube.com/watch?v=rJhSdRL4UKQ
-
-    8. [2026-12-15 09:06:39]
-       روایت زنی از ۱۳ سال آزار جنسی به دست مردان غریبه با همکاری همسرش
-       https://www.youtube.com/shorts/bgzmwRmfg9Q
-
-    9. [2026-12-14 19:32:37]
-       نشست گروه ۲۰؛ تمایل ترامپ به توافق با تهران و پایان جنگ روسیه و اوکراین - ۶۰ دقیقه دوشنبه ۲۳ آذر
-       https://www.youtube.com/watch?v=-obp2d_tog0
-
-    10. [2026-12-14 18:54:10]
-       چهار برج یک نیروگاه برق بریتانیا در چند ثانیه تخریب شد
-       https://www.youtube.com/shorts/-JJGa5A87nI
-
-    11. [2026-12-14 18:31:44]
-       شرکت گاز ایران: توزیع سوخت مایع برای تامین جایگزین هنگام مشکلات احتمالی است
-       https://www.youtube.com/shorts/e_1_H0B94dE
-
-    12. [2026-12-14 17:03:06]
-       نشست گروه ۲۰: ترامپ از اروپایی‌ها خواست به پوتین احترام بگذارند - جام جهان‌نما دوشنبه ۲۳ آذر
-       https://www.youtube.com/watch?v=8ux0CWkbiTQ
-
-    13. [2026-12-14 15:11:12]
-       لاواروف برای شرکت در اجلاس جی ۲۰ با لباس غیررسمی وارد میامی در آمریکا شد
-       https://www.youtube.com/shorts/TrYOisU22Qg
-
-    14. [2026-12-14 15:09:06]
-       ابراز نگرانی مادر فاطمه سپهری از وضعیت سلامت دخترش در زندان
-       https://www.youtube.com/shorts/YY8SBLs3f8s
-
-    15. [2026-12-14 15:01:36]
-       به هوا فرستادن یک خانه با ۶۰۹ بادکنک
-       https://www.youtube.com/shorts/2gCz1xNKR7s
+    (no items)
 
 ----------------------------------------
 
@@ -105,65 +48,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-15 18:55:42]
-       چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
-       https://www.youtube.com/watch?v=7XyP85wKZwU
+    1. [2026-12-16 04:54:24]
+       سرپیچی کتائب حزب‌الله از دستور دولت عراق برای تخلیه جرف‌الصخر
+       https://www.youtube.com/watch?v=szX9r8kJKtc
 
-    17. [2026-12-15 18:29:34]
-       ترامپ هرگونه تلاش بین‌المللی برای اعمال مقررات گسترده بر هوش مصنوعی را رد کرد
-       https://www.youtube.com/shorts/nm9NFU7jhC0
+    2. [2026-12-16 04:53:52]
+       اخبار بامدادی | چهارشنبه ۲۵ آذر
+       https://www.youtube.com/watch?v=zW0kdRWPq0U
 
-    18. [2026-12-15 18:04:29]
-       چه اقدامی از سوی تهران به تصمیم ترامپ برای ازسرگیری حملات منجر می‌شود؟
-       https://www.youtube.com/shorts/MmueKEFsvyY
+    3. [2026-12-16 04:45:52]
+       ترامپ: آیزنکوت مانند نتانیاهو مانع دستیابی جمهوری اسلامی به سلاح هسته‌ای می‌شود
+       https://www.youtube.com/watch?v=4D4TcEVjzcc
 
-    19. [2026-12-15 17:58:09]
-       ممنوعیت تولید و فروش زیورآلات طلا با نشان شیر و خورشید در تهران
-       https://www.youtube.com/shorts/NqrrvrvnjSI
+    4. [2026-12-16 04:43:52]
+       تاکید بر مهار هسته‌ای جمهوری اسلامی و نگرانی از بحران تنگه هرمز
+       https://www.youtube.com/watch?v=zAI1NoKpjzo
 
-    20. [2026-12-15 17:55:43]
-       تصویر انتقال یک مرد با پهپاد از اولشکی تحت اشغال روسیه به خرسون
-       https://www.youtube.com/shorts/FX5ZgeK0tKk
+    5. [2026-12-16 04:40:39]
+       اعتصاب غذای زندانیان در ۶۷ زندان ایران در صد و پنجاه و یکمین هفته کارزار نه به اعدام
+       https://www.youtube.com/watch?v=-EFXoCGnUSA
 
-    21. [2026-12-15 17:46:14]
-       طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
-       https://www.youtube.com/shorts/XIQUEQaKAHo
+    6. [2026-12-16 04:33:53]
+       شهرام خلدی: صبر ترامپ مدت‌هاست در برابر جمهوری اسلامی لبریز شده
+       https://www.youtube.com/watch?v=sKItpFXBAgM
 
-    22. [2026-12-15 17:37:51]
-       تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
-       https://www.youtube.com/watch?v=ZHGiAyRLh3o
+    7. [2026-12-16 04:23:50]
+       جایزه ساخاروف ۲۰۲۶ پارلمان اروپا به دیوان کیفری بین‌المللی اهدا شد
+       https://www.youtube.com/watch?v=-pUlg-0eT2o
 
-    23. [2026-12-15 16:42:48]
-       نخست‌وزیر بریتانیا: شاید تنها چند هفته با یک حادثه خطرناک هوش مصنوعی فاصله داریم
-       https://www.youtube.com/shorts/7rdx27M0Hq0
+    8. [2026-12-16 04:17:29]
+       تصویب افزایش ۶۰ درصدی حقوق کارکنان دولت در ایران
+       https://www.youtube.com/watch?v=BzIBrXdX8qk
 
-    24. [2026-12-15 16:33:13]
-       گزارش روز با مجتبا پورمحسن: سیاست جدید ترامپ: پایان جنگ با حمله دوباره به ایران
-       https://www.youtube.com/watch?v=ky6rTl1HKSQ
+    9. [2026-12-16 04:14:14]
+       ترامپ از پیوستن ترکیه، قزاقستان و ازبکستان به طرح «مسیر ترامپ» خبر داد
+       https://www.youtube.com/watch?v=09OmcE1lvUY
 
-    25. [2026-12-15 15:49:47]
-       دومین روز نشست گروه ۲۰؛ تمرکز بر انرژی، هوش مصنوعی و تجارت
-       https://www.youtube.com/watch?v=tis7I0bHMP4
+    10. [2026-12-16 04:12:52]
+       تاکید گروه ۲۰ بر امنیت کشتیرانی در تنگه هرمز و دیگر آبراه‌های بین‌المللی
+       https://www.youtube.com/watch?v=hUjkgvKWnZ8
 
-    26. [2026-12-15 15:06:22]
-       اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
-       https://www.youtube.com/watch?v=ShcI5hWIt_4
+    11. [2026-12-15 23:47:30]
+       اخبار شبانگاهی | چهارشنبه ۲۵ آذر
+       https://www.youtube.com/watch?v=8Yv_qg32dZQ
 
-    27. [2026-12-15 15:00:25]
-       جنگ ایران و پیامدهای اقتصادی آن در نشست سران گروه ۲۰
-       https://www.youtube.com/watch?v=gZ372d29IP8
+    12. [2026-12-15 23:39:36]
+       گفت‌وگوی ویژه با امیلی شریدر، روزنامه‌نگار اسرائیلی-آمریکایی
+       https://www.youtube.com/shorts/ooLfNjd4dps
 
-    28. [2026-12-15 14:32:10]
-       افزایش احتمال ازسرگیری مذاکرات امنیتی سوریه و اسرائیل
-       https://www.youtube.com/watch?v=kQjpKXkK8kU
+    13. [2026-12-15 23:07:56]
+       اجلاس سران گروه ۲۰
+       https://www.youtube.com/shorts/ByUo8qNMDCk
 
-    29. [2026-12-15 14:26:49]
-       دبیرکل حزب کارگزاران سازندگی: با جیب خالی نمی‌توان جنگید
-       https://www.youtube.com/shorts/o4ny8oKfMwY
+    14. [2026-12-15 23:01:51]
+       اجلاس سران گروه ۲۰
+       https://www.youtube.com/shorts/6I9P6d3qijM
 
-    30. [2026-12-15 14:24:17]
-       دور تازه تهدیدهای جمهوری اسلامی علیه آمریکا و اسرائیل
-       https://www.youtube.com/watch?v=unSzd7hNW0E
+    15. [2026-12-15 22:44:42]
+       تبادل هزار اسیر جنگی میان روسیه و اوکراین هم‌زمان با توافق آتش‌بس کریسمس
+       https://www.youtube.com/watch?v=4xSNffQIrdc
 
 ----------------------------------------
 
@@ -185,85 +128,85 @@ SoundCloud sources (2)
 
   Last posts (20):
 
-    31. [Unknown]
+    16. [Unknown]
+       برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت دوم
+       https://soundcloud.com/iranintl/kkkjzvfjqknk
+
+    17. [Unknown]
+       ۲۴ با فرداد فرحزاد: ترامپ: تکلیف جمهوری‌اسلامی را بعد از دیدار با آیزنکوت مشخص می‌کنم
+       https://soundcloud.com/iranintl/yfyqhqtw3ios
+
+    18. [Unknown]
+       چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
+       https://soundcloud.com/iranintl/zv65ss993cii
+
+    19. [Unknown]
        تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
        https://soundcloud.com/iranintl/logyemzxmfna
 
-    32. [Unknown]
+    20. [Unknown]
        اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
        https://soundcloud.com/iranintl/iyxhasppim1e
 
-    33. [Unknown]
+    21. [Unknown]
        اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
        https://soundcloud.com/iranintl/no2mptwv2aau
 
-    34. [Unknown]
+    22. [Unknown]
        اخبار بامدادی | سه‌شنبه ۲۴ آذر
        https://soundcloud.com/iranintl/uclursvs6ybz
 
-    35. [Unknown]
+    23. [Unknown]
        برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
        https://soundcloud.com/iranintl/ph4zcw459vm1
 
-    36. [Unknown]
+    24. [Unknown]
        اخبار شبانگاهی | سه‌شنبه ۲۴ آذر
        https://soundcloud.com/iranintl/nyvxtvahqg8d
 
-    37. [Unknown]
+    25. [Unknown]
        چشم‌انداز: آمریکا و کشورهای عربی تا کجا حملات سپاه را تحمل می‌کنند؟
        https://soundcloud.com/iranintl/j3iika7dkkvr
 
-    38. [Unknown]
+    26. [Unknown]
        ۲۴ با فرداد فرحزاد: سایه جنگ با ایران بر سر نشست گروه ۲۰
        https://soundcloud.com/iranintl/dyg8u6lozqaw
 
-    39. [Unknown]
+    27. [Unknown]
        تیتراول با نیوشا صارمی: تسریع رایزنی‌های جنگی آمریکا و اسرائیل؛ تاکید ترامپ بر احتمال حمله به ایران
        https://soundcloud.com/iranintl/u812o6e3lp30
 
-    40. [Unknown]
+    28. [Unknown]
        اخبار عصرگاهی | دوشنبه ۲۳ آذر
        https://soundcloud.com/iranintl/fsr8p0lncjwm
 
-    41. [Unknown]
+    29. [Unknown]
        اخبار نیم‌روزی | دوشنبه ۲۳ آذر
        https://soundcloud.com/iranintl/z6gi76cssngo
 
-    42. [Unknown]
+    30. [Unknown]
        اخبار بامدادی | دوشنبه ۲۳ آذر
        https://soundcloud.com/iranintl/ugnp9hxbr7ry
 
-    43. [Unknown]
+    31. [Unknown]
        اخبار شبانگاهی | دوشنبه ۲۳ آذر
        https://soundcloud.com/iranintl/09syyklxlrpx
 
-    44. [Unknown]
+    32. [Unknown]
        چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
        https://soundcloud.com/iranintl/jajkzdpugck6
 
-    45. [Unknown]
+    33. [Unknown]
        تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
        https://soundcloud.com/iranintl/h3pwqsrvbbfi
 
-    46. [Unknown]
+    34. [Unknown]
        اخبار عصرگاهی | یکشنبه ۲۲ آذر
        https://soundcloud.com/iranintl/cphfin1gfeif
 
-    47. [Unknown]
+    35. [Unknown]
        اخبار نیم‌روزی | یکشنبه ۲۲ آذر
        https://soundcloud.com/iranintl/sv3igzc6bqpu
-
-    48. [Unknown]
-       اخبار بامدادی | یکشنبه ۲۲ آذر
-       https://soundcloud.com/iranintl/jdtdbcngia0p
-
-    49. [Unknown]
-       اخبار شبانگاهی | یکشنبه ۲۲ آذر
-       https://soundcloud.com/iranintl/wbz7umvc3jfi
-
-    50. [Unknown]
-       چشم‌انداز: چرا جمهوری اسلامی از نتانیاهو می‌ترسید؟!!
-       https://soundcloud.com/iranintl/shmptz5i92zk
 
 ----------------------------------------
 
@@ -275,85 +218,85 @@ SoundCloud sources (2)
 
   Last posts (20):
 
-    51. [Unknown]
+    36. [Unknown]
+       جام جهان‌نما ۱۵ دسامبر۲۰۲۶ / ۲۴ آذر ۱۴۰۵
+       https://soundcloud.com/bbcpersian/xoohztaebhby
+
+    37. [Unknown]
        جام جهان‌نما ۱۴ دسامبر۲۰۲۶ / ۲۳ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ei2vtevo1afb
 
-    52. [Unknown]
+    38. [Unknown]
        جام جهان‌نما ۱۳ دسامبر۲۰۲۶ / ۲۲ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/iczxonttrkyh
 
-    53. [Unknown]
+    39. [Unknown]
        جام جهان‌نما ۱۲ دسامبر۲۰۲۶ / ۲۱ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ulme5onnmmhg
 
-    54. [Unknown]
+    40. [Unknown]
        جام جهان‌نما ۱۱ دسامبر۲۰۲۶ / ۲۰ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ffxbqhfprs9j
 
-    55. [Unknown]
+    41. [Unknown]
        جام جهان‌نما ۱۰ دسامبر۲۰۲۶ / ۱۹ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/pyzfuzmf4qr9
 
-    56. [Unknown]
+    42. [Unknown]
        جام جهان‌نما ۹ دسامبر۲۰۲۶ / ۱۸ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/m5mszq7tpdtk
 
-    57. [Unknown]
+    43. [Unknown]
        جام جهان‌نما ۸ دسامبر۲۰۲۶ / ۱۷ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/0ig1hxrtgo0g
 
-    58. [Unknown]
+    44. [Unknown]
        جام جهان‌نما ۷ دسامبر۲۰۲۶ / ۱۶ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/wriuw2wohvfx
 
-    59. [Unknown]
+    45. [Unknown]
        جام جهان‌نما ۶ دسامبر۲۰۲۶ / ۱۵ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/883tml3t3kgj
 
-    60. [Unknown]
+    46. [Unknown]
        جام جهان‌نما ۵  دسامبر۲۰۲۶ /  ۱۴ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/tfqvznlgzns0
 
-    61. [Unknown]
+    47. [Unknown]
        جام جهان‌نما ۴ دسامبر۲۰۲۶ / ۱۳ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/tetphjy318pp
 
-    62. [Unknown]
+    48. [Unknown]
        جام جهان‌نما ۳ دسامبر۲۰۲۶ / ۱۲ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/sl2yflpuuilk
 
-    63. [Unknown]
+    49. [Unknown]
        جام جهان‌نما ۲ دسامبر۲۰۲۶ / ۱۱ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/lzpkwns83spg
 
-    64. [Unknown]
+    50. [Unknown]
        جام جهان‌نما ۱ دسامبر۲۰۲۶ / ۱۰ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/cw4ltg3032wm
 
-    65. [Unknown]
+    51. [Unknown]
        جام جهان‌نما ۳۰ نوامبر ۲۰۲۶ / ۹ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/mekioafxvzeu
 
-    66. [Unknown]
+    52. [Unknown]
        جام جهان‌نما ۲۹ نوامبر ۲۰۲۶ / ۸ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/qt8xw4d7kud3
 
-    67. [Unknown]
+    53. [Unknown]
        جام جهان‌نما ۲۸ نوامبر ۲۰۲۶ / ۷ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ncd5lawos3dg
 
-    68. [Unknown]
+    54. [Unknown]
        جام جهان‌نما ۲۷ نوامبر ۲۰۲۶ / ۶ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/lbfbartiy4m9
 
-    69. [Unknown]
+    55. [Unknown]
        جام جهان‌نما ۲۶ نوامبر ۲۰۲۶ / ۵ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ntvksjre3hwr
-
-    70. [Unknown]
-       جام جهان‌نما ۲۵ نوامبر ۲۰۲۶ / ۴ آذر ۱۴۰۵
-       https://soundcloud.com/bbcpersian/wo6uyq1did0b
 
 ----------------------------------------
 
