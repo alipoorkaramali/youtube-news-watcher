@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-18T11:01:00.082851+00:00
-Generated (Iran): 2026-12-18T14:31:00.082870+00:00
+Generated (UTC):  2026-12-18T15:01:10.888648+00:00
+Generated (Iran): 2026-12-18T18:31:10.888664+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-17 20:33:48]
+    1. [2026-12-18 15:00:56]
+       اخبار ساعت شش عصر
+       https://www.youtube.com/watch?v=eCY0u2ox39w
+
+    2. [2026-12-18 14:15:34]
+       بازی یک کودک با یک مار پیتون شش متری صد کیلویی
+       https://www.youtube.com/shorts/XFYma5C4gPo
+
+    3. [2026-12-18 14:08:37]
+       گونه جدیدی از میمون که تازه کشف شده
+       https://www.youtube.com/shorts/XSurKLoCaRk
+
+    4. [2026-12-18 13:46:05]
+       برف سنگین در ایران و بسته شدن ۱۷ جاده
+       https://www.youtube.com/shorts/em1JA1YUcwk
+
+    5. [2026-12-17 20:33:48]
        مرکز آمار ایران می‌گوید اقتصاد در شش ماه اول سال سقوط چشمگیر داشته؛ جام جهان‌نما پنجشنبه ۲۶ آذر ۱۴۰۵
        https://www.youtube.com/watch?v=hwqsQmyu_oE
 
-    2. [2026-12-17 19:30:31]
+    6. [2026-12-17 19:30:31]
        به‌روز؛ برف، درختان و من
        https://www.youtube.com/watch?v=OnYIKIMQ0CQ
 
-    3. [2026-12-17 19:30:22]
+    7. [2026-12-17 19:30:22]
        گزینه‌های ایران در جنگ با آمریکا، ۱۰ سال ریاضت برای حل بحران آب و بیشتر: خبرنگاران
        https://www.youtube.com/watch?v=s64e3hVe1z8
 
-    4. [2026-12-17 18:03:13]
+    8. [2026-12-17 18:03:13]
        سرنوشت اصلاح طلبی؛ پس از جنگ،  کشتار دی ماه و علی خامنه‌ای؟ صفحه ۲
        https://www.youtube.com/watch?v=QwqiKSSkOz0
 
-    5. [2026-12-17 16:00:05]
+    9. [2026-12-17 16:00:05]
        رنگآهنگ: گفت‌وگو با آرین کشیشی و نگاهی به کنسرت‌های «بگذار آواز بخواند» با نازی کاویانی
        https://www.youtube.com/watch?v=hXHLgQkmoG4
 
-    6. [2026-12-17 15:00:21]
+    10. [2026-12-17 15:00:21]
        اخبار ساعت شش عصر- ۵شنبه ۲۶‌آذر- اسکان نظامیان آمریکایی در هتل‌های خلیج فارس
        https://www.youtube.com/watch?v=l476_ObP4lg
 
-    7. [2026-12-17 14:18:45]
+    11. [2026-12-17 14:18:45]
        «در میان امواج»؛ میناب؛ بازار دست‌فروش‌ها
        https://www.youtube.com/shorts/F2MoBFJmXOg
 
-    8. [2026-12-17 13:03:00]
+    12. [2026-12-17 13:03:00]
        نخست‌وزیر ارمنستان، اتاقش در هتل ترامپ را به نمایش گذاشت
        https://www.youtube.com/shorts/TtitWikz6gk
 
-    9. [2026-12-17 12:56:08]
+    13. [2026-12-17 12:56:08]
        مرد ۹۸ ساله رکورد جدیدی در حرکت شنا ثبت کرد
        https://www.youtube.com/shorts/h-Ny6V0RGao
 
-    10. [2026-12-16 20:13:39]
+    14. [2026-12-16 20:13:39]
        کاهش قیمت نفت؛ آیا ایران اهرم فشارش بر آمریکا را از دست داده؟ جام جهان‌نما - چهارشنبه ۲۵ آذر
        https://www.youtube.com/watch?v=Deg1sGhl7bc
 
-    11. [2026-12-16 19:31:03]
+    15. [2026-12-16 19:31:03]
        محاصره دریایی و سقوط قیمت نفت؛ آیا دست ایران خالی شده؟ ۶۰ دقیقه چهارشنبه ۲۵ آذر
        https://www.youtube.com/watch?v=q6lfSLn-W-c
-
-    12. [2026-12-16 17:00:09]
-       پرگار پلاس: مرد مهاجر ایرانی، تنها؟
-       https://www.youtube.com/watch?v=4TWwOg5p6F4
-
-    13. [2026-12-16 15:00:36]
-       اخبار ساعت شش عصر
-       https://www.youtube.com/watch?v=E34Sno1oBXg
-
-    14. [2026-12-15 20:52:51]
-       هدف نهایی آمریکا از طرد اقتصادی چیست؟  صفحه ۲
-       https://www.youtube.com/watch?v=VycpfoYwup0
-
-    15. [2026-12-15 19:46:54]
-       نگرانی‌های ایراناز «مسیر ترامپ»؛ جام جهان‌نما - سه‌شنبه ۲۴ آذر
-       https://www.youtube.com/watch?v=8_KgSQUvNL0
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-18 10:30:34]
+    16. [2026-12-18 14:34:39]
+       جزئیات تیراندازی مرگبار در مصلای نماز جمعه حاجی‌آباد
+       https://www.youtube.com/watch?v=JPAXh121_SE
+
+    17. [2026-12-18 13:34:16]
+       گفت‌وگوی ویژه با فروزان جمشید‌نژاد، بازیگر ایرانی ساکن نروژ
+       https://www.youtube.com/watch?v=OZMegienD5Y
+
+    18. [2026-12-18 12:34:37]
+       نیروهای امنیتی عراق پرچم‌های کتائب حزب‌الله را پایین کشیدند
+       https://www.youtube.com/shorts/Y28aN5GtSx8
+
+    19. [2026-12-18 11:57:51]
+       نشست وزیران خارجه هشت کشور در برلین درباره بحران تنگه هرمز
+       https://www.youtube.com/watch?v=tBBZRgh3upg
+
+    20. [2026-12-18 11:51:28]
+       البرز دریفت در جاده‌های یخ‌زده دوروان در استان البرز
+       https://www.youtube.com/shorts/UWI6hUwYYfY
+
+    21. [2026-12-18 11:25:30]
+       روایت کشتار معترضان در کهگیلویه و بویراحمد و رها کردن پیکر جاویدنامان در سد کوثر
+       https://www.youtube.com/watch?v=6QDY8dDZ2XQ
+
+    22. [2026-12-18 11:08:06]
+       اخبار نیم‌روزی | جمعه ۲۷ آذر
+       https://www.youtube.com/watch?v=7uM0AblH_3s
+
+    23. [2026-12-18 11:07:33]
+       شهران طبری: تغییر نگاه افکار عمومی بریتانیا به جمهوری اسلامی، امیدبخش مردم ایران است
+       https://www.youtube.com/watch?v=lvv8dB9GHE0
+
+    24. [2026-12-18 11:00:54]
+       صدور حکم زندان برای دو مرد به اتهام جاسوسی از خبرنگاران ایران‌اینترنشنال در بریتانیا
+       https://www.youtube.com/shorts/sMGn_8giPjU
+
+    25. [2026-12-18 10:30:34]
        وزیر داخله طالبان از فرماندهان شبکه حقانی تعهد گرفت جنگجویان خود را به پاکستان اعزام نکنند
        https://www.youtube.com/watch?v=jQ4d0t0B2Dk
 
-    17. [2026-12-18 10:13:05]
+    26. [2026-12-18 10:13:05]
        اسرائیل از کشف شبکه تسلیحاتی وابسته به حماس در کرانه باختری خبر داد
        https://www.youtube.com/watch?v=r70LcYTTnnE
 
-    18. [2026-12-18 10:11:04]
+    27. [2026-12-18 10:11:04]
        عطا حسینیان: کاهش گازرسانی به نیروگاه‌ها بحران قطعی برق را تشدید خواهد کرد
        https://www.youtube.com/watch?v=xU7nUQw5hdw
 
-    19. [2026-12-18 10:04:47]
+    28. [2026-12-18 10:04:47]
        بارش برف در ماسوله
        https://www.youtube.com/shorts/XMIz_up5N8M
 
-    20. [2026-12-18 09:47:41]
+    29. [2026-12-18 09:47:41]
        مرتضی کاظمیان: مقایسه کشتار معترضان با مرگ بیماران، تلاشی برای فرار از پاسخگویی است
        https://www.youtube.com/watch?v=y4AtTltPOMQ
 
-    21. [2026-12-18 09:46:37]
+    30. [2026-12-18 09:46:37]
        گفت‌وگوی ویژه با یوسف حداد، روزنامه‌نگار و فعال عرب اسرائیلی
        https://www.youtube.com/watch?v=KP1FIiloofg
-
-    22. [2026-12-18 09:40:39]
-       پول نفت در بودجه سرکوب
-       https://www.youtube.com/shorts/BQR9xgD4qd8
-
-    23. [2026-12-18 09:18:13]
-       روایت مخاطبان ایران‌اینترنشنال: بحران اقتصادی، کسب‌وکارهای کوچک را زمین‌گیر کرده است
-       https://www.youtube.com/watch?v=VmCbcO2hYPM
-
-    24. [2026-12-18 09:13:01]
-       پلیس ضد تروریسم بریتانیا به ایران‌اینترنشنال: تهدیدها علیه خبرنگاران ایران‌اینترنشنال
-       https://www.youtube.com/watch?v=K-sb6ip-8fU
-
-    25. [2026-12-18 08:59:20]
-       استقرار نیروهای امنیتی عراق در نزدیکی جرف‌الصخر در آستانه سفر نخست‌وزیر
-       https://www.youtube.com/shorts/bl0BXZoM6Iw
-
-    26. [2026-12-18 08:52:23]
-       پشت پرده دادگاه محکومان به جاسوسی از ایران‌اینترنشنال
-       https://www.youtube.com/watch?v=oia543SruuU
-
-    27. [2026-12-18 08:22:30]
-       کولاک شدید و تصادف زنجیره‌ای در آزادراه قزوین-زنجان
-       https://www.youtube.com/shorts/ChtODbkVsLU
-
-    28. [2026-12-18 07:28:36]
-       حسین علیزاده: نشانه‌های فشار اقتصادی بر جمهوری اسلامی در ماه‌های آینده آشکارتر می‌شود
-       https://www.youtube.com/watch?v=7ICk7h9l1Lo
-
-    29. [2026-12-18 05:12:09]
-       سنای آمریکا وتوی ترامپ درباره انتشار اسناد اپستین را لغو کرد
-       https://www.youtube.com/watch?v=1frnGbcQiXk
-
-    30. [2026-12-18 05:11:12]
-       فرزین ندیمی: اقدام نظامی آمریکا در کوبا می‌تواند با هدف برکناری رهبران این کشور انجام شود
-       https://www.youtube.com/watch?v=yaj7d07RQK8
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار نیم‌روزی | جمعه ۲۷ آذر
+       https://soundcloud.com/iranintl/kdmb0zwobiph
+
+    32. [Unknown]
        اخبار بامدادی | جمعه ۲۷ آذر
        https://soundcloud.com/iranintl/eggmx0ql7dgs
 
-    32. [Unknown]
+    33. [Unknown]
        اخبار شبانگاهی | جمعه ۲۷ آذر
        https://soundcloud.com/iranintl/7vc2ggwgr9ih
 
-    33. [Unknown]
+    34. [Unknown]
        برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه» | قسمت آخر
        https://soundcloud.com/iranintl/ngy9qvvpdd8t
 
-    34. [Unknown]
+    35. [Unknown]
        ۲۴ با فرداد فرحزاد: یک هفته تا تصمیم آمریکا و اسرائیل درباره جمهوری‌اسلامی
        https://soundcloud.com/iranintl/uownm6a33wcy
 
-    35. [Unknown]
+    36. [Unknown]
        اخبار عصرگاهی | پنج‌شنبه ۲۶ آذر
        https://soundcloud.com/iranintl/zfrqnpczlwce
 
-    36. [Unknown]
+    37. [Unknown]
        اخبار نیم‌روزی | پنج‌شنبه ۲۶ آذر
        https://soundcloud.com/iranintl/recsyjrz1ajm
 
-    37. [Unknown]
+    38. [Unknown]
        اخبار بامدادی | پنجشنبه ۲۶ آذر
        https://soundcloud.com/iranintl/kft0qz7bk0tu
 
-    38. [Unknown]
+    39. [Unknown]
        اخبار شبانگاهی | پنج‌شنبه ۲۶ آذر
        https://soundcloud.com/iranintl/jtixgscffiy6
 
-    39. [Unknown]
+    40. [Unknown]
        برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت سوم
        https://soundcloud.com/iranintl/hd8bjm0hpjj8
 
-    40. [Unknown]
+    41. [Unknown]
        ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از عملیات مشترک آمریکا و اسرائیل علیه جمهوری اسلامی
        https://soundcloud.com/iranintl/aublhdu4jlwg
 
-    41. [Unknown]
+    42. [Unknown]
        چشم‌انداز: رژیم مجتبی خامنه‌ای چگونه حکومتی خواهد بود؟!
        https://soundcloud.com/iranintl/em8ej5awuboj
 
-    42. [Unknown]
+    43. [Unknown]
        تیتراول با نیوشا صارمی: حمایت آیزنکوت ازحمله مشترک به ایران؛تهدید تهران به رویارویی مستقیم به آمریکا
        https://soundcloud.com/iranintl/ei8ggpvtyhvw
 
-    43. [Unknown]
+    44. [Unknown]
        اخبار عصرگاهی | چهارشنبه ۲۵ آذر
        https://soundcloud.com/iranintl/4qwdiactpcl0
 
-    44. [Unknown]
+    45. [Unknown]
        برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت دوم
        https://soundcloud.com/iranintl/kkkjzvfjqknk
 
-    45. [Unknown]
+    46. [Unknown]
        ۲۴ با فرداد فرحزاد: ترامپ: تکلیف جمهوری‌اسلامی را بعد از دیدار با آیزنکوت مشخص می‌کنم
        https://soundcloud.com/iranintl/yfyqhqtw3ios
 
-    46. [Unknown]
+    47. [Unknown]
        چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
        https://soundcloud.com/iranintl/zv65ss993cii
 
-    47. [Unknown]
+    48. [Unknown]
        تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
        https://soundcloud.com/iranintl/logyemzxmfna
 
-    48. [Unknown]
+    49. [Unknown]
        اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
        https://soundcloud.com/iranintl/iyxhasppim1e
 
-    49. [Unknown]
+    50. [Unknown]
        اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
        https://soundcloud.com/iranintl/no2mptwv2aau
-
-    50. [Unknown]
-       اخبار بامدادی | سه‌شنبه ۲۴ آذر
-       https://soundcloud.com/iranintl/uclursvs6ybz
 
 ----------------------------------------
 
