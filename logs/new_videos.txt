@@ -1,7 +1,0 @@
-2026-12-18T05:30:43.767041+00:00 | youtube | اخبار بامدادی | جمعه ۲۷ آذر | 38 minutes ago | https://www.youtube.com/watch?v=qLJ2of2LFRw
-2026-12-18T05:30:46.058094+00:00 | soundcloud | اخبار بامدادی | جمعه ۲۷ آذر | 0 minutes ago | SKIP_DEDUP(youtube) | https://soundcloud.com/iranintl/eggmx0ql7dgs
-2026-12-18T11:30:45.436183+00:00 | youtube | اخبار نیم‌روزی | جمعه ۲۷ آذر | 22 minutes ago | https://www.youtube.com/watch?v=7uM0AblH_3s
-2026-12-18T15:15:43.083595+00:00 | youtube | اخبار ساعت شش عصر | 14 minutes ago | https://www.youtube.com/watch?v=eCY0u2ox39w
-2026-12-18T15:30:56.031992+00:00 | soundcloud | اخبار شبانگاهی | جمعه ۲۷ آذر | 0 minutes ago | https://soundcloud.com/iranintl/7vc2ggwgr9ih
-2026-12-18T16:30:50.806904+00:00 | youtube | اخبار عصرگاهی | جمعه ۲۷ آذر | 21 minutes ago | https://www.youtube.com/watch?v=bY9vsye3aY0
-2026-12-18T17:30:52.043294+00:00 | soundcloud | جام جهان‌نما ۱۸ دسامبر۲۰۲۶ / ۲۷ آذر ۱۴۰۵ | 0 minutes ago | https://soundcloud.com/bbcpersian/y2dj0u1mcbj3
