@@ -4,388 +4,152 @@ Saved channels: 2 YouTube, 2 SoundCloud
 
 Item: platform=youtube, id=UCHZk9MrT3DGWmVqdsj5y0EA, keywords=['اخبار ساعت شش']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. آیزنکوت و یارانش با ایران چه خواهند کرد؟ ۶۰ دقیقه شنبه ۲۸ آذر
-   https://www.youtube.com/watch?v=a4dE2-EVGiw
-   2026-12-19T18:00:00+00:00
-2. جیمی‌جامپ دختر ۱۳ ساله استقلالی
-   https://www.youtube.com/shorts/GEOcqI8yz-s
-   2026-12-19T17:50:49+00:00
-3. برف و کولاک در ایران
-   https://www.youtube.com/shorts/-LrwNLBTinQ
-   2026-12-19T17:05:49+00:00
-4. ترامپ می‌گوید برای کار ناتمام با ایران باید بودجه دفاعی تصویب شود شنبه ۲۸ آذر ۱۴۰۵
-   https://www.youtube.com/watch?v=9hzJGaSSV9I
-   2026-12-19T17:02:50+00:00
-5. مستند ایران، مخالفان و اسرائیل؛ جنگ روایت‌ها
-   https://www.youtube.com/watch?v=3abzCHH1vuk
-   2026-12-19T17:00:08+00:00
-6. اخبار ساعت شش عصر-۲۸ آذر ۱۴۰۵- کمبود گاز در ایران
-   https://www.youtube.com/watch?v=PifQo_f2dC0
-   2026-12-19T15:01:11+00:00
-7. پرگار: دی‌ماه بعد از یک سال، حاصل آن
-   https://www.youtube.com/watch?v=eAKvbzH1SJE
-   2026-12-19T15:00:14+00:00
-8. شمال تهران در آخرین روزهای پاییز سفید‌پوش شد
-   https://www.youtube.com/shorts/_HCwesuUH7w
-   2026-12-19T11:06:45+00:00
-9. جهانبخش پازوکی درگذشت
-   https://www.youtube.com/shorts/oEquHvWKt2Q
-   2026-12-19T10:56:33+00:00
-10. اظهارات مقام‌های ایران در آستانه اولین سالگرد کشتار دی: از اعتراف به «اشتباه» تا هشدار به « معترضان»
-   https://www.youtube.com/shorts/KvUMtK73vQ4
-   2026-12-18T23:35:33+00:00
-11. به‌روز؛ مبلمان کاغذی
-   https://www.youtube.com/watch?v=qTGEpp9xchI
-   2026-12-18T19:30:26+00:00
-12. رایزتی وزرای خارجه هشت کشور در برلین برای پایان جنگ آمریکا و ایران - جام جهان‌نما، جمعه ۲۷ آذر
-   https://www.youtube.com/watch?v=OI4WZv1xGso
-   2026-12-18T19:19:08+00:00
-13. در میان امواج - میناب؛ بازار دست فروش‌ها
-   https://www.youtube.com/watch?v=tePuH5HzYdE
-   2026-12-18T18:30:23+00:00
-14. کلیک؛ فضا در تخیل کودکان ایرانی
-   https://www.youtube.com/watch?v=oHzqgjOI9zI
-   2026-12-18T17:00:08+00:00
-15. وزیر خارجه بریتانیا: ایران باید پذیرد که راه حل دیپلماتیک به نفع همه است
-   https://www.youtube.com/shorts/VhI9qq1fPNE
-   2026-12-18T15:57:35+00:00
-Keyword matches:
-  [    ] آیزنکوت و یارانش با ایران چه خواهند کرد؟ ۶۰ دقیقه شنبه ۲۸ آذر
-  [    ] جیمی‌جامپ دختر ۱۳ ساله استقلالی
-  [    ] برف و کولاک در ایران
-  [    ] ترامپ می‌گوید برای کار ناتمام با ایران باید بودجه دفاعی تصویب شود شنبه ۲۸ آذر ۱۴۰۵
-  [    ] مستند ایران، مخالفان و اسرائیل؛ جنگ روایت‌ها
-  [MATCH] اخبار ساعت شش عصر-۲۸ آذر ۱۴۰۵- کمبود گاز در ایران
-  [    ] پرگار: دی‌ماه بعد از یک سال، حاصل آن
-  [    ] شمال تهران در آخرین روزهای پاییز سفید‌پوش شد
-  [    ] جهانبخش پازوکی درگذشت
-  [    ] اظهارات مقام‌های ایران در آستانه اولین سالگرد کشتار دی: از اعتراف به «اشتباه» تا هشدار به « معترضان»
-  [    ] به‌روز؛ مبلمان کاغذی
-  [    ] رایزتی وزرای خارجه هشت کشور در برلین برای پایان جنگ آمریکا و ایران - جام جهان‌نما، جمعه ۲۷ آذر
-  [    ] در میان امواج - میناب؛ بازار دست فروش‌ها
-  [    ] کلیک؛ فضا در تخیل کودکان ایرانی
-  [    ] وزیر خارجه بریتانیا: ایران باید پذیرد که راه حل دیپلماتیک به نفع همه است
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
+No titles
 
 Item: platform=youtube, id=UCHZk9MrT3DGWmVqdsj5y0EA, keywords=['۶۰ دقیقه']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. آیزنکوت و یارانش با ایران چه خواهند کرد؟ ۶۰ دقیقه شنبه ۲۸ آذر
-   https://www.youtube.com/watch?v=a4dE2-EVGiw
-   2026-12-19T18:00:00+00:00
-2. جیمی‌جامپ دختر ۱۳ ساله استقلالی
-   https://www.youtube.com/shorts/GEOcqI8yz-s
-   2026-12-19T17:50:49+00:00
-3. برف و کولاک در ایران
-   https://www.youtube.com/shorts/-LrwNLBTinQ
-   2026-12-19T17:05:49+00:00
-4. ترامپ می‌گوید برای کار ناتمام با ایران باید بودجه دفاعی تصویب شود شنبه ۲۸ آذر ۱۴۰۵
-   https://www.youtube.com/watch?v=9hzJGaSSV9I
-   2026-12-19T17:02:50+00:00
-5. مستند ایران، مخالفان و اسرائیل؛ جنگ روایت‌ها
-   https://www.youtube.com/watch?v=3abzCHH1vuk
-   2026-12-19T17:00:08+00:00
-6. اخبار ساعت شش عصر-۲۸ آذر ۱۴۰۵- کمبود گاز در ایران
-   https://www.youtube.com/watch?v=PifQo_f2dC0
-   2026-12-19T15:01:11+00:00
-7. پرگار: دی‌ماه بعد از یک سال، حاصل آن
-   https://www.youtube.com/watch?v=eAKvbzH1SJE
-   2026-12-19T15:00:14+00:00
-8. شمال تهران در آخرین روزهای پاییز سفید‌پوش شد
-   https://www.youtube.com/shorts/_HCwesuUH7w
-   2026-12-19T11:06:45+00:00
-9. جهانبخش پازوکی درگذشت
-   https://www.youtube.com/shorts/oEquHvWKt2Q
-   2026-12-19T10:56:33+00:00
-10. اظهارات مقام‌های ایران در آستانه اولین سالگرد کشتار دی: از اعتراف به «اشتباه» تا هشدار به « معترضان»
-   https://www.youtube.com/shorts/KvUMtK73vQ4
-   2026-12-18T23:35:33+00:00
-11. به‌روز؛ مبلمان کاغذی
-   https://www.youtube.com/watch?v=qTGEpp9xchI
-   2026-12-18T19:30:26+00:00
-12. رایزتی وزرای خارجه هشت کشور در برلین برای پایان جنگ آمریکا و ایران - جام جهان‌نما، جمعه ۲۷ آذر
-   https://www.youtube.com/watch?v=OI4WZv1xGso
-   2026-12-18T19:19:08+00:00
-13. در میان امواج - میناب؛ بازار دست فروش‌ها
-   https://www.youtube.com/watch?v=tePuH5HzYdE
-   2026-12-18T18:30:23+00:00
-14. کلیک؛ فضا در تخیل کودکان ایرانی
-   https://www.youtube.com/watch?v=oHzqgjOI9zI
-   2026-12-18T17:00:08+00:00
-15. وزیر خارجه بریتانیا: ایران باید پذیرد که راه حل دیپلماتیک به نفع همه است
-   https://www.youtube.com/shorts/VhI9qq1fPNE
-   2026-12-18T15:57:35+00:00
-Keyword matches:
-  [MATCH] آیزنکوت و یارانش با ایران چه خواهند کرد؟ ۶۰ دقیقه شنبه ۲۸ آذر
-  [    ] جیمی‌جامپ دختر ۱۳ ساله استقلالی
-  [    ] برف و کولاک در ایران
-  [    ] ترامپ می‌گوید برای کار ناتمام با ایران باید بودجه دفاعی تصویب شود شنبه ۲۸ آذر ۱۴۰۵
-  [    ] مستند ایران، مخالفان و اسرائیل؛ جنگ روایت‌ها
-  [    ] اخبار ساعت شش عصر-۲۸ آذر ۱۴۰۵- کمبود گاز در ایران
-  [    ] پرگار: دی‌ماه بعد از یک سال، حاصل آن
-  [    ] شمال تهران در آخرین روزهای پاییز سفید‌پوش شد
-  [    ] جهانبخش پازوکی درگذشت
-  [    ] اظهارات مقام‌های ایران در آستانه اولین سالگرد کشتار دی: از اعتراف به «اشتباه» تا هشدار به « معترضان»
-  [    ] به‌روز؛ مبلمان کاغذی
-  [    ] رایزتی وزرای خارجه هشت کشور در برلین برای پایان جنگ آمریکا و ایران - جام جهان‌نما، جمعه ۲۷ آذر
-  [    ] در میان امواج - میناب؛ بازار دست فروش‌ها
-  [    ] کلیک؛ فضا در تخیل کودکان ایرانی
-  [    ] وزیر خارجه بریتانیا: ایران باید پذیرد که راه حل دیپلماتیک به نفع همه است
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار بامدادی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. «به من دست نزن»؛ لحظات ناب جیمی‌جامپ زن استقلالی در قلعه‌حسن‌خان
-   https://www.youtube.com/shorts/pzf3IgppKj0
-   2026-12-19T18:21:47+00:00
-2. سردی سالن نشستی در وزارت کشور در پی کمبود انرژی
-   https://www.youtube.com/shorts/f1q-ePi5VGw
-   2026-12-19T17:07:43+00:00
-3. گزارش روز با مجتبا پورمحسن: جزئیات تازه از عملیات جاسوسی و ترور سپاه در لندن
-   https://www.youtube.com/watch?v=VRfcfQRtrBI
-   2026-12-19T16:41:27+00:00
-4. خودداری مرضیه خندان، ملی‌پوش کشتی آلیش زنان از بازگشت به ایران
-   https://www.youtube.com/watch?v=liGGxVo_vKk
-   2026-12-19T16:12:30+00:00
-5. اقتصاد و بازار: تعطیلی‌های گسترده در پی بحران انرژی؛ افزایش ۱۶۰ درصدی هزینه واردات کالا
-   https://www.youtube.com/watch?v=qoHejz1Qf0c
-   2026-12-19T15:58:18+00:00
-6. اعتراضات علیه افزایش هزینه‌های زندگی در فرانسه
-   https://www.youtube.com/shorts/Vk_c7DUS6Fk
-   2026-12-19T15:57:49+00:00
-7. آقایاری: محاصره دریایی آمریکا، جمهوری اسلامی را در آستانه فروپاشی اقتصادی قرار داده است
-   https://www.youtube.com/watch?v=_mmp9ZbWXYw
-   2026-12-19T15:45:09+00:00
-8. جمهوری اسلامی در آفریقا چه می‌خواهد؟
-   https://www.youtube.com/watch?v=r2w92RJNXEo
-   2026-12-19T15:21:14+00:00
-9. اخبار عصرگاهی | شنبه ۲۸ آذر
-   https://www.youtube.com/watch?v=uzrwm71ghDA
-   2026-12-19T15:10:19+00:00
-10. آکسیوس: جنگ با ایران اولویت نخست دیدار ترامپ و آیزنکوت خواهد بود
-   https://www.youtube.com/watch?v=KAZnO7XKEnc
-   2026-12-19T15:01:30+00:00
-11. انفجار گاز و آتش‌سوزی گسترده در لاگوس نیجریه
-   https://www.youtube.com/shorts/IaUr7YzbpnM
-   2026-12-19T14:46:12+00:00
-12. طرح احتمالی بازگشت ترکیه به برنامه جنگنده‌های اف‌۳۵
-   https://www.youtube.com/watch?v=cU65IHOTSUc
-   2026-12-19T14:44:32+00:00
-13. راهپیمایی ایرانیان استکهلم با شعار «نور پیروز خواهد شد»
-   https://www.youtube.com/watch?v=AJwhVgAyEk8
-   2026-12-19T13:56:32+00:00
-14. وقتی مسابقه والیبال به رینگ بوکس تبدیل می‌شود
-   https://www.youtube.com/shorts/L67RblcW76A
-   2026-12-19T13:25:07+00:00
-15. مروری بر روزنامه‌های ایران شنبه ۲۸ آذر، با مجتبی هاشمی
-   https://www.youtube.com/watch?v=351GI_wuib8
-   2026-12-19T11:20:20+00:00
-Keyword matches:
-  [    ] «به من دست نزن»؛ لحظات ناب جیمی‌جامپ زن استقلالی در قلعه‌حسن‌خان
-  [    ] سردی سالن نشستی در وزارت کشور در پی کمبود انرژی
-  [    ] گزارش روز با مجتبا پورمحسن: جزئیات تازه از عملیات جاسوسی و ترور سپاه در لندن
-  [    ] خودداری مرضیه خندان، ملی‌پوش کشتی آلیش زنان از بازگشت به ایران
-  [    ] اقتصاد و بازار: تعطیلی‌های گسترده در پی بحران انرژی؛ افزایش ۱۶۰ درصدی هزینه واردات کالا
-  [    ] اعتراضات علیه افزایش هزینه‌های زندگی در فرانسه
-  [    ] آقایاری: محاصره دریایی آمریکا، جمهوری اسلامی را در آستانه فروپاشی اقتصادی قرار داده است
-  [    ] جمهوری اسلامی در آفریقا چه می‌خواهد؟
-  [    ] اخبار عصرگاهی | شنبه ۲۸ آذر
-  [    ] آکسیوس: جنگ با ایران اولویت نخست دیدار ترامپ و آیزنکوت خواهد بود
-  [    ] انفجار گاز و آتش‌سوزی گسترده در لاگوس نیجریه
-  [    ] طرح احتمالی بازگشت ترکیه به برنامه جنگنده‌های اف‌۳۵
-  [    ] راهپیمایی ایرانیان استکهلم با شعار «نور پیروز خواهد شد»
-  [    ] وقتی مسابقه والیبال به رینگ بوکس تبدیل می‌شود
-  [    ] مروری بر روزنامه‌های ایران شنبه ۲۸ آذر، با مجتبی هاشمی
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار شبانگاهی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. «به من دست نزن»؛ لحظات ناب جیمی‌جامپ زن استقلالی در قلعه‌حسن‌خان
-   https://www.youtube.com/shorts/pzf3IgppKj0
-   2026-12-19T18:21:47+00:00
-2. سردی سالن نشستی در وزارت کشور در پی کمبود انرژی
-   https://www.youtube.com/shorts/f1q-ePi5VGw
-   2026-12-19T17:07:43+00:00
-3. گزارش روز با مجتبا پورمحسن: جزئیات تازه از عملیات جاسوسی و ترور سپاه در لندن
-   https://www.youtube.com/watch?v=VRfcfQRtrBI
-   2026-12-19T16:41:27+00:00
-4. خودداری مرضیه خندان، ملی‌پوش کشتی آلیش زنان از بازگشت به ایران
-   https://www.youtube.com/watch?v=liGGxVo_vKk
-   2026-12-19T16:12:30+00:00
-5. اقتصاد و بازار: تعطیلی‌های گسترده در پی بحران انرژی؛ افزایش ۱۶۰ درصدی هزینه واردات کالا
-   https://www.youtube.com/watch?v=qoHejz1Qf0c
-   2026-12-19T15:58:18+00:00
-6. اعتراضات علیه افزایش هزینه‌های زندگی در فرانسه
-   https://www.youtube.com/shorts/Vk_c7DUS6Fk
-   2026-12-19T15:57:49+00:00
-7. آقایاری: محاصره دریایی آمریکا، جمهوری اسلامی را در آستانه فروپاشی اقتصادی قرار داده است
-   https://www.youtube.com/watch?v=_mmp9ZbWXYw
-   2026-12-19T15:45:09+00:00
-8. جمهوری اسلامی در آفریقا چه می‌خواهد؟
-   https://www.youtube.com/watch?v=r2w92RJNXEo
-   2026-12-19T15:21:14+00:00
-9. اخبار عصرگاهی | شنبه ۲۸ آذر
-   https://www.youtube.com/watch?v=uzrwm71ghDA
-   2026-12-19T15:10:19+00:00
-10. آکسیوس: جنگ با ایران اولویت نخست دیدار ترامپ و آیزنکوت خواهد بود
-   https://www.youtube.com/watch?v=KAZnO7XKEnc
-   2026-12-19T15:01:30+00:00
-11. انفجار گاز و آتش‌سوزی گسترده در لاگوس نیجریه
-   https://www.youtube.com/shorts/IaUr7YzbpnM
-   2026-12-19T14:46:12+00:00
-12. طرح احتمالی بازگشت ترکیه به برنامه جنگنده‌های اف‌۳۵
-   https://www.youtube.com/watch?v=cU65IHOTSUc
-   2026-12-19T14:44:32+00:00
-13. راهپیمایی ایرانیان استکهلم با شعار «نور پیروز خواهد شد»
-   https://www.youtube.com/watch?v=AJwhVgAyEk8
-   2026-12-19T13:56:32+00:00
-14. وقتی مسابقه والیبال به رینگ بوکس تبدیل می‌شود
-   https://www.youtube.com/shorts/L67RblcW76A
-   2026-12-19T13:25:07+00:00
-15. مروری بر روزنامه‌های ایران شنبه ۲۸ آذر، با مجتبی هاشمی
-   https://www.youtube.com/watch?v=351GI_wuib8
-   2026-12-19T11:20:20+00:00
-Keyword matches:
-  [    ] «به من دست نزن»؛ لحظات ناب جیمی‌جامپ زن استقلالی در قلعه‌حسن‌خان
-  [    ] سردی سالن نشستی در وزارت کشور در پی کمبود انرژی
-  [    ] گزارش روز با مجتبا پورمحسن: جزئیات تازه از عملیات جاسوسی و ترور سپاه در لندن
-  [    ] خودداری مرضیه خندان، ملی‌پوش کشتی آلیش زنان از بازگشت به ایران
-  [    ] اقتصاد و بازار: تعطیلی‌های گسترده در پی بحران انرژی؛ افزایش ۱۶۰ درصدی هزینه واردات کالا
-  [    ] اعتراضات علیه افزایش هزینه‌های زندگی در فرانسه
-  [    ] آقایاری: محاصره دریایی آمریکا، جمهوری اسلامی را در آستانه فروپاشی اقتصادی قرار داده است
-  [    ] جمهوری اسلامی در آفریقا چه می‌خواهد؟
-  [    ] اخبار عصرگاهی | شنبه ۲۸ آذر
-  [    ] آکسیوس: جنگ با ایران اولویت نخست دیدار ترامپ و آیزنکوت خواهد بود
-  [    ] انفجار گاز و آتش‌سوزی گسترده در لاگوس نیجریه
-  [    ] طرح احتمالی بازگشت ترکیه به برنامه جنگنده‌های اف‌۳۵
-  [    ] راهپیمایی ایرانیان استکهلم با شعار «نور پیروز خواهد شد»
-  [    ] وقتی مسابقه والیبال به رینگ بوکس تبدیل می‌شود
-  [    ] مروری بر روزنامه‌های ایران شنبه ۲۸ آذر، با مجتبی هاشمی
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار بامدادی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | شنبه ۲۸ آذر
+1. اخبار بامدادی | یکشنبه ۲۹ آذر
+   https://soundcloud.com/iranintl/dzlzgua4yzvt
+   Unknown
+2. اخبار شبانگاهی | یکشنبه ۲۹ آذر
+   https://soundcloud.com/iranintl/cv09kcgjwx6b
+   Unknown
+3. چشم‌انداز: نفس‌های آخر گروه‌های وابسته به سپاه در عراق
+   https://soundcloud.com/iranintl/oxjpnxyovfdv
+   Unknown
+4. تیتراول با نیوشا صارمی: هشدار درباره احتمال حمله شیمیایی جمهوری اسلامی به واشینگتن
+   https://soundcloud.com/iranintl/yxidqu2khyas
+   Unknown
+5. اخبار عصرگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/y4vgmcjyfyxp
    Unknown
-2. اخبار نیم‌روزی | شنبه ۲۸ آذر
+6. اخبار نیم‌روزی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/7illgvfkmzpo
    Unknown
-3. اخبار بامدادی | شنبه ۲۸ آذر
+7. اخبار بامدادی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/nzrphxtu9xl0
    Unknown
-4. اخبار شبانگاهی | شنبه ۲۸ آذر
+8. اخبار شبانگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/xepi7j3dncps
    Unknown
-5. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
+9. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
    https://soundcloud.com/iranintl/6ca3hlt1idmw
    Unknown
-6. اخبار عصرگاهی | جمعه ۲۷ آذر
+10. اخبار عصرگاهی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/sntinztknjkh
    Unknown
-7. اخبار نیم‌روزی | جمعه ۲۷ آذر
+11. اخبار نیم‌روزی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/kdmb0zwobiph
    Unknown
-8. اخبار بامدادی | جمعه ۲۷ آذر
+12. اخبار بامدادی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/eggmx0ql7dgs
    Unknown
-9. اخبار شبانگاهی | جمعه ۲۷ آذر
+13. اخبار شبانگاهی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/7vc2ggwgr9ih
    Unknown
-10. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه» | قسمت آخر
+14. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه» | قسمت آخر
    https://soundcloud.com/iranintl/ngy9qvvpdd8t
    Unknown
-11. ۲۴ با فرداد فرحزاد: یک هفته تا تصمیم آمریکا و اسرائیل درباره جمهوری‌اسلامی
+15. ۲۴ با فرداد فرحزاد: یک هفته تا تصمیم آمریکا و اسرائیل درباره جمهوری‌اسلامی
    https://soundcloud.com/iranintl/uownm6a33wcy
    Unknown
-12. اخبار عصرگاهی | پنج‌شنبه ۲۶ آذر
+16. اخبار عصرگاهی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/zfrqnpczlwce
    Unknown
-13. اخبار نیم‌روزی | پنج‌شنبه ۲۶ آذر
+17. اخبار نیم‌روزی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/recsyjrz1ajm
    Unknown
-14. اخبار بامدادی | پنجشنبه ۲۶ آذر
+18. اخبار بامدادی | پنجشنبه ۲۶ آذر
    https://soundcloud.com/iranintl/kft0qz7bk0tu
    Unknown
-15. اخبار شبانگاهی | پنج‌شنبه ۲۶ آذر
+19. اخبار شبانگاهی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/jtixgscffiy6
    Unknown
-16. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت سوم
+20. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت سوم
    https://soundcloud.com/iranintl/hd8bjm0hpjj8
    Unknown
-17. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از عملیات مشترک آمریکا و اسرائیل علیه جمهوری اسلامی
+21. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از عملیات مشترک آمریکا و اسرائیل علیه جمهوری اسلامی
    https://soundcloud.com/iranintl/aublhdu4jlwg
    Unknown
-18. چشم‌انداز: رژیم مجتبی خامنه‌ای چگونه حکومتی خواهد بود؟!
+22. چشم‌انداز: رژیم مجتبی خامنه‌ای چگونه حکومتی خواهد بود؟!
    https://soundcloud.com/iranintl/em8ej5awuboj
    Unknown
-19. تیتراول با نیوشا صارمی: حمایت آیزنکوت ازحمله مشترک به ایران؛تهدید تهران به رویارویی مستقیم به آمریکا
+23. تیتراول با نیوشا صارمی: حمایت آیزنکوت ازحمله مشترک به ایران؛تهدید تهران به رویارویی مستقیم به آمریکا
    https://soundcloud.com/iranintl/ei8ggpvtyhvw
    Unknown
-20. اخبار عصرگاهی | چهارشنبه ۲۵ آذر
+24. اخبار عصرگاهی | چهارشنبه ۲۵ آذر
    https://soundcloud.com/iranintl/4qwdiactpcl0
    Unknown
-21. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت دوم
+25. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت دوم
    https://soundcloud.com/iranintl/kkkjzvfjqknk
    Unknown
-22. ۲۴ با فرداد فرحزاد: ترامپ: تکلیف جمهوری‌اسلامی را بعد از دیدار با آیزنکوت مشخص می‌کنم
+26. ۲۴ با فرداد فرحزاد: ترامپ: تکلیف جمهوری‌اسلامی را بعد از دیدار با آیزنکوت مشخص می‌کنم
    https://soundcloud.com/iranintl/yfyqhqtw3ios
    Unknown
-23. چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
+27. چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
    https://soundcloud.com/iranintl/zv65ss993cii
    Unknown
-24. تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
+28. تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
    https://soundcloud.com/iranintl/logyemzxmfna
    Unknown
-25. اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
+29. اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
    https://soundcloud.com/iranintl/iyxhasppim1e
    Unknown
-26. اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
+30. اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
    https://soundcloud.com/iranintl/no2mptwv2aau
    Unknown
-27. اخبار بامدادی | سه‌شنبه ۲۴ آذر
+31. اخبار بامدادی | سه‌شنبه ۲۴ آذر
    https://soundcloud.com/iranintl/uclursvs6ybz
    Unknown
-28. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
+32. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
    https://soundcloud.com/iranintl/ph4zcw459vm1
    Unknown
-29. اخبار شبانگاهی | سه‌شنبه ۲۴ آذر
+33. اخبار شبانگاهی | سه‌شنبه ۲۴ آذر
    https://soundcloud.com/iranintl/nyvxtvahqg8d
    Unknown
-30. چشم‌انداز: آمریکا و کشورهای عربی تا کجا حملات سپاه را تحمل می‌کنند؟
+34. چشم‌انداز: آمریکا و کشورهای عربی تا کجا حملات سپاه را تحمل می‌کنند؟
    https://soundcloud.com/iranintl/j3iika7dkkvr
    Unknown
-31. ۲۴ با فرداد فرحزاد: سایه جنگ با ایران بر سر نشست گروه ۲۰
+35. ۲۴ با فرداد فرحزاد: سایه جنگ با ایران بر سر نشست گروه ۲۰
    https://soundcloud.com/iranintl/dyg8u6lozqaw
    Unknown
-32. تیتراول با نیوشا صارمی: تسریع رایزنی‌های جنگی آمریکا و اسرائیل؛ تاکید ترامپ بر احتمال حمله به ایران
+36. تیتراول با نیوشا صارمی: تسریع رایزنی‌های جنگی آمریکا و اسرائیل؛ تاکید ترامپ بر احتمال حمله به ایران
    https://soundcloud.com/iranintl/u812o6e3lp30
    Unknown
-33. اخبار عصرگاهی | دوشنبه ۲۳ آذر
+37. اخبار عصرگاهی | دوشنبه ۲۳ آذر
    https://soundcloud.com/iranintl/fsr8p0lncjwm
    Unknown
-34. اخبار نیم‌روزی | دوشنبه ۲۳ آذر
+38. اخبار نیم‌روزی | دوشنبه ۲۳ آذر
    https://soundcloud.com/iranintl/z6gi76cssngo
    Unknown
-35. اخبار بامدادی | دوشنبه ۲۳ آذر
+39. اخبار بامدادی | دوشنبه ۲۳ آذر
    https://soundcloud.com/iranintl/ugnp9hxbr7ry
    Unknown
-36. اخبار شبانگاهی | دوشنبه ۲۳ آذر
+40. اخبار شبانگاهی | دوشنبه ۲۳ آذر
    https://soundcloud.com/iranintl/09syyklxlrpx
    Unknown
-37. چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
-   https://soundcloud.com/iranintl/jajkzdpugck6
-   Unknown
-38. تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
-   https://soundcloud.com/iranintl/h3pwqsrvbbfi
-   Unknown
-39. اخبار عصرگاهی | یکشنبه ۲۲ آذر
-   https://soundcloud.com/iranintl/cphfin1gfeif
-   Unknown
-40. اخبار نیم‌روزی | یکشنبه ۲۲ آذر
-   https://soundcloud.com/iranintl/sv3igzc6bqpu
-   Unknown
 Titles:
+  [MATCH] اخبار بامدادی | یکشنبه ۲۹ آذر
+  [    ] اخبار شبانگاهی | یکشنبه ۲۹ آذر
+  [    ] چشم‌انداز: نفس‌های آخر گروه‌های وابسته به سپاه در عراق
+  [    ] تیتراول با نیوشا صارمی: هشدار درباره احتمال حمله شیمیایی جمهوری اسلامی به واشینگتن
   [    ] اخبار عصرگاهی | شنبه ۲۸ آذر
   [    ] اخبار نیم‌روزی | شنبه ۲۸ آذر
   [MATCH] اخبار بامدادی | شنبه ۲۸ آذر
@@ -422,135 +186,135 @@ Titles:
   [    ] اخبار نیم‌روزی | دوشنبه ۲۳ آذر
   [MATCH] اخبار بامدادی | دوشنبه ۲۳ آذر
   [    ] اخبار شبانگاهی | دوشنبه ۲۳ آذر
-  [    ] چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
-  [    ] تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
-  [    ] اخبار عصرگاهی | یکشنبه ۲۲ آذر
-  [    ] اخبار نیم‌روزی | یکشنبه ۲۲ آذر
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار نیمروزی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | شنبه ۲۸ آذر
+1. اخبار بامدادی | یکشنبه ۲۹ آذر
+   https://soundcloud.com/iranintl/dzlzgua4yzvt
+   Unknown
+2. اخبار شبانگاهی | یکشنبه ۲۹ آذر
+   https://soundcloud.com/iranintl/cv09kcgjwx6b
+   Unknown
+3. چشم‌انداز: نفس‌های آخر گروه‌های وابسته به سپاه در عراق
+   https://soundcloud.com/iranintl/oxjpnxyovfdv
+   Unknown
+4. تیتراول با نیوشا صارمی: هشدار درباره احتمال حمله شیمیایی جمهوری اسلامی به واشینگتن
+   https://soundcloud.com/iranintl/yxidqu2khyas
+   Unknown
+5. اخبار عصرگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/y4vgmcjyfyxp
    Unknown
-2. اخبار نیم‌روزی | شنبه ۲۸ آذر
+6. اخبار نیم‌روزی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/7illgvfkmzpo
    Unknown
-3. اخبار بامدادی | شنبه ۲۸ آذر
+7. اخبار بامدادی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/nzrphxtu9xl0
    Unknown
-4. اخبار شبانگاهی | شنبه ۲۸ آذر
+8. اخبار شبانگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/xepi7j3dncps
    Unknown
-5. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
+9. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
    https://soundcloud.com/iranintl/6ca3hlt1idmw
    Unknown
-6. اخبار عصرگاهی | جمعه ۲۷ آذر
+10. اخبار عصرگاهی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/sntinztknjkh
    Unknown
-7. اخبار نیم‌روزی | جمعه ۲۷ آذر
+11. اخبار نیم‌روزی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/kdmb0zwobiph
    Unknown
-8. اخبار بامدادی | جمعه ۲۷ آذر
+12. اخبار بامدادی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/eggmx0ql7dgs
    Unknown
-9. اخبار شبانگاهی | جمعه ۲۷ آذر
+13. اخبار شبانگاهی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/7vc2ggwgr9ih
    Unknown
-10. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه» | قسمت آخر
+14. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه» | قسمت آخر
    https://soundcloud.com/iranintl/ngy9qvvpdd8t
    Unknown
-11. ۲۴ با فرداد فرحزاد: یک هفته تا تصمیم آمریکا و اسرائیل درباره جمهوری‌اسلامی
+15. ۲۴ با فرداد فرحزاد: یک هفته تا تصمیم آمریکا و اسرائیل درباره جمهوری‌اسلامی
    https://soundcloud.com/iranintl/uownm6a33wcy
    Unknown
-12. اخبار عصرگاهی | پنج‌شنبه ۲۶ آذر
+16. اخبار عصرگاهی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/zfrqnpczlwce
    Unknown
-13. اخبار نیم‌روزی | پنج‌شنبه ۲۶ آذر
+17. اخبار نیم‌روزی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/recsyjrz1ajm
    Unknown
-14. اخبار بامدادی | پنجشنبه ۲۶ آذر
+18. اخبار بامدادی | پنجشنبه ۲۶ آذر
    https://soundcloud.com/iranintl/kft0qz7bk0tu
    Unknown
-15. اخبار شبانگاهی | پنج‌شنبه ۲۶ آذر
+19. اخبار شبانگاهی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/jtixgscffiy6
    Unknown
-16. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت سوم
+20. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت سوم
    https://soundcloud.com/iranintl/hd8bjm0hpjj8
    Unknown
-17. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از عملیات مشترک آمریکا و اسرائیل علیه جمهوری اسلامی
+21. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از عملیات مشترک آمریکا و اسرائیل علیه جمهوری اسلامی
    https://soundcloud.com/iranintl/aublhdu4jlwg
    Unknown
-18. چشم‌انداز: رژیم مجتبی خامنه‌ای چگونه حکومتی خواهد بود؟!
+22. چشم‌انداز: رژیم مجتبی خامنه‌ای چگونه حکومتی خواهد بود؟!
    https://soundcloud.com/iranintl/em8ej5awuboj
    Unknown
-19. تیتراول با نیوشا صارمی: حمایت آیزنکوت ازحمله مشترک به ایران؛تهدید تهران به رویارویی مستقیم به آمریکا
+23. تیتراول با نیوشا صارمی: حمایت آیزنکوت ازحمله مشترک به ایران؛تهدید تهران به رویارویی مستقیم به آمریکا
    https://soundcloud.com/iranintl/ei8ggpvtyhvw
    Unknown
-20. اخبار عصرگاهی | چهارشنبه ۲۵ آذر
+24. اخبار عصرگاهی | چهارشنبه ۲۵ آذر
    https://soundcloud.com/iranintl/4qwdiactpcl0
    Unknown
-21. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت دوم
+25. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت دوم
    https://soundcloud.com/iranintl/kkkjzvfjqknk
    Unknown
-22. ۲۴ با فرداد فرحزاد: ترامپ: تکلیف جمهوری‌اسلامی را بعد از دیدار با آیزنکوت مشخص می‌کنم
+26. ۲۴ با فرداد فرحزاد: ترامپ: تکلیف جمهوری‌اسلامی را بعد از دیدار با آیزنکوت مشخص می‌کنم
    https://soundcloud.com/iranintl/yfyqhqtw3ios
    Unknown
-23. چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
+27. چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
    https://soundcloud.com/iranintl/zv65ss993cii
    Unknown
-24. تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
+28. تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
    https://soundcloud.com/iranintl/logyemzxmfna
    Unknown
-25. اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
+29. اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
    https://soundcloud.com/iranintl/iyxhasppim1e
    Unknown
-26. اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
+30. اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
    https://soundcloud.com/iranintl/no2mptwv2aau
    Unknown
-27. اخبار بامدادی | سه‌شنبه ۲۴ آذر
+31. اخبار بامدادی | سه‌شنبه ۲۴ آذر
    https://soundcloud.com/iranintl/uclursvs6ybz
    Unknown
-28. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
+32. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
    https://soundcloud.com/iranintl/ph4zcw459vm1
    Unknown
-29. اخبار شبانگاهی | سه‌شنبه ۲۴ آذر
+33. اخبار شبانگاهی | سه‌شنبه ۲۴ آذر
    https://soundcloud.com/iranintl/nyvxtvahqg8d
    Unknown
-30. چشم‌انداز: آمریکا و کشورهای عربی تا کجا حملات سپاه را تحمل می‌کنند؟
+34. چشم‌انداز: آمریکا و کشورهای عربی تا کجا حملات سپاه را تحمل می‌کنند؟
    https://soundcloud.com/iranintl/j3iika7dkkvr
    Unknown
-31. ۲۴ با فرداد فرحزاد: سایه جنگ با ایران بر سر نشست گروه ۲۰
+35. ۲۴ با فرداد فرحزاد: سایه جنگ با ایران بر سر نشست گروه ۲۰
    https://soundcloud.com/iranintl/dyg8u6lozqaw
    Unknown
-32. تیتراول با نیوشا صارمی: تسریع رایزنی‌های جنگی آمریکا و اسرائیل؛ تاکید ترامپ بر احتمال حمله به ایران
+36. تیتراول با نیوشا صارمی: تسریع رایزنی‌های جنگی آمریکا و اسرائیل؛ تاکید ترامپ بر احتمال حمله به ایران
    https://soundcloud.com/iranintl/u812o6e3lp30
    Unknown
-33. اخبار عصرگاهی | دوشنبه ۲۳ آذر
+37. اخبار عصرگاهی | دوشنبه ۲۳ آذر
    https://soundcloud.com/iranintl/fsr8p0lncjwm
    Unknown
-34. اخبار نیم‌روزی | دوشنبه ۲۳ آذر
+38. اخبار نیم‌روزی | دوشنبه ۲۳ آذر
    https://soundcloud.com/iranintl/z6gi76cssngo
    Unknown
-35. اخبار بامدادی | دوشنبه ۲۳ آذر
+39. اخبار بامدادی | دوشنبه ۲۳ آذر
    https://soundcloud.com/iranintl/ugnp9hxbr7ry
    Unknown
-36. اخبار شبانگاهی | دوشنبه ۲۳ آذر
+40. اخبار شبانگاهی | دوشنبه ۲۳ آذر
    https://soundcloud.com/iranintl/09syyklxlrpx
    Unknown
-37. چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
-   https://soundcloud.com/iranintl/jajkzdpugck6
-   Unknown
-38. تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
-   https://soundcloud.com/iranintl/h3pwqsrvbbfi
-   Unknown
-39. اخبار عصرگاهی | یکشنبه ۲۲ آذر
-   https://soundcloud.com/iranintl/cphfin1gfeif
-   Unknown
-40. اخبار نیم‌روزی | یکشنبه ۲۲ آذر
-   https://soundcloud.com/iranintl/sv3igzc6bqpu
-   Unknown
 Titles:
+  [    ] اخبار بامدادی | یکشنبه ۲۹ آذر
+  [    ] اخبار شبانگاهی | یکشنبه ۲۹ آذر
+  [    ] چشم‌انداز: نفس‌های آخر گروه‌های وابسته به سپاه در عراق
+  [    ] تیتراول با نیوشا صارمی: هشدار درباره احتمال حمله شیمیایی جمهوری اسلامی به واشینگتن
   [    ] اخبار عصرگاهی | شنبه ۲۸ آذر
   [    ] اخبار نیم‌روزی | شنبه ۲۸ آذر
   [    ] اخبار بامدادی | شنبه ۲۸ آذر
@@ -587,135 +351,135 @@ Titles:
   [    ] اخبار نیم‌روزی | دوشنبه ۲۳ آذر
   [    ] اخبار بامدادی | دوشنبه ۲۳ آذر
   [    ] اخبار شبانگاهی | دوشنبه ۲۳ آذر
-  [    ] چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
-  [    ] تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
-  [    ] اخبار عصرگاهی | یکشنبه ۲۲ آذر
-  [    ] اخبار نیم‌روزی | یکشنبه ۲۲ آذر
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار شبانگاهی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | شنبه ۲۸ آذر
+1. اخبار بامدادی | یکشنبه ۲۹ آذر
+   https://soundcloud.com/iranintl/dzlzgua4yzvt
+   Unknown
+2. اخبار شبانگاهی | یکشنبه ۲۹ آذر
+   https://soundcloud.com/iranintl/cv09kcgjwx6b
+   Unknown
+3. چشم‌انداز: نفس‌های آخر گروه‌های وابسته به سپاه در عراق
+   https://soundcloud.com/iranintl/oxjpnxyovfdv
+   Unknown
+4. تیتراول با نیوشا صارمی: هشدار درباره احتمال حمله شیمیایی جمهوری اسلامی به واشینگتن
+   https://soundcloud.com/iranintl/yxidqu2khyas
+   Unknown
+5. اخبار عصرگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/y4vgmcjyfyxp
    Unknown
-2. اخبار نیم‌روزی | شنبه ۲۸ آذر
+6. اخبار نیم‌روزی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/7illgvfkmzpo
    Unknown
-3. اخبار بامدادی | شنبه ۲۸ آذر
+7. اخبار بامدادی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/nzrphxtu9xl0
    Unknown
-4. اخبار شبانگاهی | شنبه ۲۸ آذر
+8. اخبار شبانگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/xepi7j3dncps
    Unknown
-5. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
+9. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
    https://soundcloud.com/iranintl/6ca3hlt1idmw
    Unknown
-6. اخبار عصرگاهی | جمعه ۲۷ آذر
+10. اخبار عصرگاهی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/sntinztknjkh
    Unknown
-7. اخبار نیم‌روزی | جمعه ۲۷ آذر
+11. اخبار نیم‌روزی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/kdmb0zwobiph
    Unknown
-8. اخبار بامدادی | جمعه ۲۷ آذر
+12. اخبار بامدادی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/eggmx0ql7dgs
    Unknown
-9. اخبار شبانگاهی | جمعه ۲۷ آذر
+13. اخبار شبانگاهی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/7vc2ggwgr9ih
    Unknown
-10. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه» | قسمت آخر
+14. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه» | قسمت آخر
    https://soundcloud.com/iranintl/ngy9qvvpdd8t
    Unknown
-11. ۲۴ با فرداد فرحزاد: یک هفته تا تصمیم آمریکا و اسرائیل درباره جمهوری‌اسلامی
+15. ۲۴ با فرداد فرحزاد: یک هفته تا تصمیم آمریکا و اسرائیل درباره جمهوری‌اسلامی
    https://soundcloud.com/iranintl/uownm6a33wcy
    Unknown
-12. اخبار عصرگاهی | پنج‌شنبه ۲۶ آذر
+16. اخبار عصرگاهی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/zfrqnpczlwce
    Unknown
-13. اخبار نیم‌روزی | پنج‌شنبه ۲۶ آذر
+17. اخبار نیم‌روزی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/recsyjrz1ajm
    Unknown
-14. اخبار بامدادی | پنجشنبه ۲۶ آذر
+18. اخبار بامدادی | پنجشنبه ۲۶ آذر
    https://soundcloud.com/iranintl/kft0qz7bk0tu
    Unknown
-15. اخبار شبانگاهی | پنج‌شنبه ۲۶ آذر
+19. اخبار شبانگاهی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/jtixgscffiy6
    Unknown
-16. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت سوم
+20. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت سوم
    https://soundcloud.com/iranintl/hd8bjm0hpjj8
    Unknown
-17. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از عملیات مشترک آمریکا و اسرائیل علیه جمهوری اسلامی
+21. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از عملیات مشترک آمریکا و اسرائیل علیه جمهوری اسلامی
    https://soundcloud.com/iranintl/aublhdu4jlwg
    Unknown
-18. چشم‌انداز: رژیم مجتبی خامنه‌ای چگونه حکومتی خواهد بود؟!
+22. چشم‌انداز: رژیم مجتبی خامنه‌ای چگونه حکومتی خواهد بود؟!
    https://soundcloud.com/iranintl/em8ej5awuboj
    Unknown
-19. تیتراول با نیوشا صارمی: حمایت آیزنکوت ازحمله مشترک به ایران؛تهدید تهران به رویارویی مستقیم به آمریکا
+23. تیتراول با نیوشا صارمی: حمایت آیزنکوت ازحمله مشترک به ایران؛تهدید تهران به رویارویی مستقیم به آمریکا
    https://soundcloud.com/iranintl/ei8ggpvtyhvw
    Unknown
-20. اخبار عصرگاهی | چهارشنبه ۲۵ آذر
+24. اخبار عصرگاهی | چهارشنبه ۲۵ آذر
    https://soundcloud.com/iranintl/4qwdiactpcl0
    Unknown
-21. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت دوم
+25. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت دوم
    https://soundcloud.com/iranintl/kkkjzvfjqknk
    Unknown
-22. ۲۴ با فرداد فرحزاد: ترامپ: تکلیف جمهوری‌اسلامی را بعد از دیدار با آیزنکوت مشخص می‌کنم
+26. ۲۴ با فرداد فرحزاد: ترامپ: تکلیف جمهوری‌اسلامی را بعد از دیدار با آیزنکوت مشخص می‌کنم
    https://soundcloud.com/iranintl/yfyqhqtw3ios
    Unknown
-23. چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
+27. چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
    https://soundcloud.com/iranintl/zv65ss993cii
    Unknown
-24. تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
+28. تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
    https://soundcloud.com/iranintl/logyemzxmfna
    Unknown
-25. اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
+29. اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
    https://soundcloud.com/iranintl/iyxhasppim1e
    Unknown
-26. اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
+30. اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
    https://soundcloud.com/iranintl/no2mptwv2aau
    Unknown
-27. اخبار بامدادی | سه‌شنبه ۲۴ آذر
+31. اخبار بامدادی | سه‌شنبه ۲۴ آذر
    https://soundcloud.com/iranintl/uclursvs6ybz
    Unknown
-28. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
+32. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
    https://soundcloud.com/iranintl/ph4zcw459vm1
    Unknown
-29. اخبار شبانگاهی | سه‌شنبه ۲۴ آذر
+33. اخبار شبانگاهی | سه‌شنبه ۲۴ آذر
    https://soundcloud.com/iranintl/nyvxtvahqg8d
    Unknown
-30. چشم‌انداز: آمریکا و کشورهای عربی تا کجا حملات سپاه را تحمل می‌کنند؟
+34. چشم‌انداز: آمریکا و کشورهای عربی تا کجا حملات سپاه را تحمل می‌کنند؟
    https://soundcloud.com/iranintl/j3iika7dkkvr
    Unknown
-31. ۲۴ با فرداد فرحزاد: سایه جنگ با ایران بر سر نشست گروه ۲۰
+35. ۲۴ با فرداد فرحزاد: سایه جنگ با ایران بر سر نشست گروه ۲۰
    https://soundcloud.com/iranintl/dyg8u6lozqaw
    Unknown
-32. تیتراول با نیوشا صارمی: تسریع رایزنی‌های جنگی آمریکا و اسرائیل؛ تاکید ترامپ بر احتمال حمله به ایران
+36. تیتراول با نیوشا صارمی: تسریع رایزنی‌های جنگی آمریکا و اسرائیل؛ تاکید ترامپ بر احتمال حمله به ایران
    https://soundcloud.com/iranintl/u812o6e3lp30
    Unknown
-33. اخبار عصرگاهی | دوشنبه ۲۳ آذر
+37. اخبار عصرگاهی | دوشنبه ۲۳ آذر
    https://soundcloud.com/iranintl/fsr8p0lncjwm
    Unknown
-34. اخبار نیم‌روزی | دوشنبه ۲۳ آذر
+38. اخبار نیم‌روزی | دوشنبه ۲۳ آذر
    https://soundcloud.com/iranintl/z6gi76cssngo
    Unknown
-35. اخبار بامدادی | دوشنبه ۲۳ آذر
+39. اخبار بامدادی | دوشنبه ۲۳ آذر
    https://soundcloud.com/iranintl/ugnp9hxbr7ry
    Unknown
-36. اخبار شبانگاهی | دوشنبه ۲۳ آذر
+40. اخبار شبانگاهی | دوشنبه ۲۳ آذر
    https://soundcloud.com/iranintl/09syyklxlrpx
    Unknown
-37. چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
-   https://soundcloud.com/iranintl/jajkzdpugck6
-   Unknown
-38. تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
-   https://soundcloud.com/iranintl/h3pwqsrvbbfi
-   Unknown
-39. اخبار عصرگاهی | یکشنبه ۲۲ آذر
-   https://soundcloud.com/iranintl/cphfin1gfeif
-   Unknown
-40. اخبار نیم‌روزی | یکشنبه ۲۲ آذر
-   https://soundcloud.com/iranintl/sv3igzc6bqpu
-   Unknown
 Titles:
+  [    ] اخبار بامدادی | یکشنبه ۲۹ آذر
+  [MATCH] اخبار شبانگاهی | یکشنبه ۲۹ آذر
+  [    ] چشم‌انداز: نفس‌های آخر گروه‌های وابسته به سپاه در عراق
+  [    ] تیتراول با نیوشا صارمی: هشدار درباره احتمال حمله شیمیایی جمهوری اسلامی به واشینگتن
   [    ] اخبار عصرگاهی | شنبه ۲۸ آذر
   [    ] اخبار نیم‌روزی | شنبه ۲۸ آذر
   [    ] اخبار بامدادی | شنبه ۲۸ آذر
@@ -752,135 +516,132 @@ Titles:
   [    ] اخبار نیم‌روزی | دوشنبه ۲۳ آذر
   [    ] اخبار بامدادی | دوشنبه ۲۳ آذر
   [MATCH] اخبار شبانگاهی | دوشنبه ۲۳ آذر
-  [    ] چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
-  [    ] تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
-  [    ] اخبار عصرگاهی | یکشنبه ۲۲ آذر
-  [    ] اخبار نیم‌روزی | یکشنبه ۲۲ آذر
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/bbcpersian, keywords=['جام جهان\u200cنما']
 SoundCloud: https://soundcloud.com/bbcpersian
 Found 80 tracks
-1. جام جهان‌نما ۱۸ دسامبر۲۰۲۶ / ۲۷ آذر ۱۴۰۵
+1. جام جهان‌نما ۱۹ دسامبر۲۰۲۶ / ۲۸ آذر ۱۴۰۵
+   https://soundcloud.com/bbcpersian/jh36cm6cehhc
+   Unknown
+2. جام جهان‌نما ۱۸ دسامبر۲۰۲۶ / ۲۷ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/y2dj0u1mcbj3
    Unknown
-2. جام جهان‌نما ۱۷ دسامبر۲۰۲۶ / ۲۶ آذر ۱۴۰۵
+3. جام جهان‌نما ۱۷ دسامبر۲۰۲۶ / ۲۶ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/stf0irwrujok
    Unknown
-3. جام جهان‌نما ۱۶ دسامبر۲۰۲۶ / ۲۵ آذر ۱۴۰۵
+4. جام جهان‌نما ۱۶ دسامبر۲۰۲۶ / ۲۵ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/vajwk9bdtqe7
    Unknown
-4. جام جهان‌نما ۱۵ دسامبر۲۰۲۶ / ۲۴ آذر ۱۴۰۵
+5. جام جهان‌نما ۱۵ دسامبر۲۰۲۶ / ۲۴ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/xoohztaebhby
    Unknown
-5. جام جهان‌نما ۱۴ دسامبر۲۰۲۶ / ۲۳ آذر ۱۴۰۵
+6. جام جهان‌نما ۱۴ دسامبر۲۰۲۶ / ۲۳ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ei2vtevo1afb
    Unknown
-6. جام جهان‌نما ۱۳ دسامبر۲۰۲۶ / ۲۲ آذر ۱۴۰۵
+7. جام جهان‌نما ۱۳ دسامبر۲۰۲۶ / ۲۲ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/iczxonttrkyh
    Unknown
-7. جام جهان‌نما ۱۲ دسامبر۲۰۲۶ / ۲۱ آذر ۱۴۰۵
+8. جام جهان‌نما ۱۲ دسامبر۲۰۲۶ / ۲۱ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ulme5onnmmhg
    Unknown
-8. جام جهان‌نما ۱۱ دسامبر۲۰۲۶ / ۲۰ آذر ۱۴۰۵
+9. جام جهان‌نما ۱۱ دسامبر۲۰۲۶ / ۲۰ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ffxbqhfprs9j
    Unknown
-9. جام جهان‌نما ۱۰ دسامبر۲۰۲۶ / ۱۹ آذر ۱۴۰۵
+10. جام جهان‌نما ۱۰ دسامبر۲۰۲۶ / ۱۹ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/pyzfuzmf4qr9
    Unknown
-10. جام جهان‌نما ۹ دسامبر۲۰۲۶ / ۱۸ آذر ۱۴۰۵
+11. جام جهان‌نما ۹ دسامبر۲۰۲۶ / ۱۸ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/m5mszq7tpdtk
    Unknown
-11. جام جهان‌نما ۸ دسامبر۲۰۲۶ / ۱۷ آذر ۱۴۰۵
+12. جام جهان‌نما ۸ دسامبر۲۰۲۶ / ۱۷ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/0ig1hxrtgo0g
    Unknown
-12. جام جهان‌نما ۷ دسامبر۲۰۲۶ / ۱۶ آذر ۱۴۰۵
+13. جام جهان‌نما ۷ دسامبر۲۰۲۶ / ۱۶ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/wriuw2wohvfx
    Unknown
-13. جام جهان‌نما ۶ دسامبر۲۰۲۶ / ۱۵ آذر ۱۴۰۵
+14. جام جهان‌نما ۶ دسامبر۲۰۲۶ / ۱۵ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/883tml3t3kgj
    Unknown
-14. جام جهان‌نما ۵  دسامبر۲۰۲۶ /  ۱۴ آذر ۱۴۰۵
+15. جام جهان‌نما ۵  دسامبر۲۰۲۶ /  ۱۴ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/tfqvznlgzns0
    Unknown
-15. جام جهان‌نما ۴ دسامبر۲۰۲۶ / ۱۳ آذر ۱۴۰۵
+16. جام جهان‌نما ۴ دسامبر۲۰۲۶ / ۱۳ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/tetphjy318pp
    Unknown
-16. جام جهان‌نما ۳ دسامبر۲۰۲۶ / ۱۲ آذر ۱۴۰۵
+17. جام جهان‌نما ۳ دسامبر۲۰۲۶ / ۱۲ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/sl2yflpuuilk
    Unknown
-17. جام جهان‌نما ۲ دسامبر۲۰۲۶ / ۱۱ آذر ۱۴۰۵
+18. جام جهان‌نما ۲ دسامبر۲۰۲۶ / ۱۱ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/lzpkwns83spg
    Unknown
-18. جام جهان‌نما ۱ دسامبر۲۰۲۶ / ۱۰ آذر ۱۴۰۵
+19. جام جهان‌نما ۱ دسامبر۲۰۲۶ / ۱۰ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/cw4ltg3032wm
    Unknown
-19. جام جهان‌نما ۳۰ نوامبر ۲۰۲۶ / ۹ آذر ۱۴۰۵
+20. جام جهان‌نما ۳۰ نوامبر ۲۰۲۶ / ۹ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/mekioafxvzeu
    Unknown
-20. جام جهان‌نما ۲۹ نوامبر ۲۰۲۶ / ۸ آذر ۱۴۰۵
+21. جام جهان‌نما ۲۹ نوامبر ۲۰۲۶ / ۸ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/qt8xw4d7kud3
    Unknown
-21. جام جهان‌نما ۲۸ نوامبر ۲۰۲۶ / ۷ آذر ۱۴۰۵
+22. جام جهان‌نما ۲۸ نوامبر ۲۰۲۶ / ۷ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ncd5lawos3dg
    Unknown
-22. جام جهان‌نما ۲۷ نوامبر ۲۰۲۶ / ۶ آذر ۱۴۰۵
+23. جام جهان‌نما ۲۷ نوامبر ۲۰۲۶ / ۶ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/lbfbartiy4m9
    Unknown
-23. جام جهان‌نما ۲۶ نوامبر ۲۰۲۶ / ۵ آذر ۱۴۰۵
+24. جام جهان‌نما ۲۶ نوامبر ۲۰۲۶ / ۵ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ntvksjre3hwr
    Unknown
-24. جام جهان‌نما ۲۵ نوامبر ۲۰۲۶ / ۴ آذر ۱۴۰۵
+25. جام جهان‌نما ۲۵ نوامبر ۲۰۲۶ / ۴ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/wo6uyq1did0b
    Unknown
-25. جام جهان‌نما ۲۴ نوامبر ۲۰۲۶ / ۳ آذر ۱۴۰۵
+26. جام جهان‌نما ۲۴ نوامبر ۲۰۲۶ / ۳ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ws2yiiy7st69
    Unknown
-26. جام جهان‌نما ۲۳ نوامبر ۲۰۲۶ / ۲ آذر ۱۴۰۵
+27. جام جهان‌نما ۲۳ نوامبر ۲۰۲۶ / ۲ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/l7thf8nlpmzj
    Unknown
-27. جام جهان‌نما ۲۲ نوامبر ۲۰۲۶ / ۱ آذر ۱۴۰۵
+28. جام جهان‌نما ۲۲ نوامبر ۲۰۲۶ / ۱ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/taasuomj7aoc
    Unknown
-28. جام جهان‌نما ۲۱ نوامبر ۲۰۲۶ / ۳۰ آبان ۱۴۰۵
+29. جام جهان‌نما ۲۱ نوامبر ۲۰۲۶ / ۳۰ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/xusfnhsbtd54
    Unknown
-29. جام جهان‌نما ۲۰ نوامبر ۲۰۲۶ / ۲۹ آبان ۱۴۰۵
+30. جام جهان‌نما ۲۰ نوامبر ۲۰۲۶ / ۲۹ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/8m96fiuqnglb
    Unknown
-30. جام جهان‌نما ۱۹ نوامبر ۲۰۲۶ / ۲۸ آبان ۱۴۰۵
+31. جام جهان‌نما ۱۹ نوامبر ۲۰۲۶ / ۲۸ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/hd9og3hr3fom
    Unknown
-31. جام جهان‌نما ۱۸ نوامبر ۲۰۲۶ / ۲۷ آبان ۱۴۰۵
+32. جام جهان‌نما ۱۸ نوامبر ۲۰۲۶ / ۲۷ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/beeog0oylhb0
    Unknown
-32. جام جهان‌نما ۱۷ نوامبر ۲۰۲۶ / ۲۶ آبان ۱۴۰۵
+33. جام جهان‌نما ۱۷ نوامبر ۲۰۲۶ / ۲۶ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/9dl6aqcahllf
    Unknown
-33. جام جهان‌نما ۱۶ نوامبر ۲۰۲۶ / ۲۵ آبان ۱۴۰۵
+34. جام جهان‌نما ۱۶ نوامبر ۲۰۲۶ / ۲۵ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/tatp9ydcl45u
    Unknown
-34. جام جهان‌نما ۱۵ نوامبر ۲۰۲۶ / ۲۴ آبان ۱۴۰۵
+35. جام جهان‌نما ۱۵ نوامبر ۲۰۲۶ / ۲۴ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/p5mqvbvkhif0
    Unknown
-35. جام جهان‌نما ۱۴ نوامبر ۲۰۲۶ / ۲۳ آبان ۱۴۰۵
+36. جام جهان‌نما ۱۴ نوامبر ۲۰۲۶ / ۲۳ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/vujsixj53sok
    Unknown
-36. جام جهان‌نما ۱۳ نوامبر ۲۰۲۶ / ۲۲ آبان ۱۴۰۵
+37. جام جهان‌نما ۱۳ نوامبر ۲۰۲۶ / ۲۲ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/51nd6rwat9ls
    Unknown
-37. جام جهان‌نما ۱۲ نوامبر ۲۰۲۶ / ۲۱ آبان ۱۴۰۵
+38. جام جهان‌نما ۱۲ نوامبر ۲۰۲۶ / ۲۱ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/kr48oiad4ovj
    Unknown
-38. جام جهان‌نما ۱۱ نوامبر ۲۰۲۶ / ۲۰ آبان ۱۴۰۵
+39. جام جهان‌نما ۱۱ نوامبر ۲۰۲۶ / ۲۰ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/39rga0glqgld
    Unknown
-39. جام جهان‌نما ۱۰ نوامبر ۲۰۲۶ / ۱۹ آبان ۱۴۰۵
+40. جام جهان‌نما ۱۰ نوامبر ۲۰۲۶ / ۱۹ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/vg0slahxxaod
    Unknown
-40. جام جهان‌نما ۹ نوامبر ۲۰۲۶ / ۱۸ آبان ۱۴۰۵
-   https://soundcloud.com/bbcpersian/ux2jhrv9jwdx
-   Unknown
 Titles:
+  [MATCH] جام جهان‌نما ۱۹ دسامبر۲۰۲۶ / ۲۸ آذر ۱۴۰۵
   [MATCH] جام جهان‌نما ۱۸ دسامبر۲۰۲۶ / ۲۷ آذر ۱۴۰۵
   [MATCH] جام جهان‌نما ۱۷ دسامبر۲۰۲۶ / ۲۶ آذر ۱۴۰۵
   [MATCH] جام جهان‌نما ۱۶ دسامبر۲۰۲۶ / ۲۵ آذر ۱۴۰۵
@@ -920,356 +681,145 @@ Titles:
   [MATCH] جام جهان‌نما ۱۲ نوامبر ۲۰۲۶ / ۲۱ آبان ۱۴۰۵
   [MATCH] جام جهان‌نما ۱۱ نوامبر ۲۰۲۶ / ۲۰ آبان ۱۴۰۵
   [MATCH] جام جهان‌نما ۱۰ نوامبر ۲۰۲۶ / ۱۹ آبان ۱۴۰۵
-  [MATCH] جام جهان‌نما ۹ نوامبر ۲۰۲۶ / ۱۸ آبان ۱۴۰۵
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['نیم']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. «به من دست نزن»؛ لحظات ناب جیمی‌جامپ زن استقلالی در قلعه‌حسن‌خان
-   https://www.youtube.com/shorts/pzf3IgppKj0
-   2026-12-19T18:21:47+00:00
-2. سردی سالن نشستی در وزارت کشور در پی کمبود انرژی
-   https://www.youtube.com/shorts/f1q-ePi5VGw
-   2026-12-19T17:07:43+00:00
-3. گزارش روز با مجتبا پورمحسن: جزئیات تازه از عملیات جاسوسی و ترور سپاه در لندن
-   https://www.youtube.com/watch?v=VRfcfQRtrBI
-   2026-12-19T16:41:27+00:00
-4. خودداری مرضیه خندان، ملی‌پوش کشتی آلیش زنان از بازگشت به ایران
-   https://www.youtube.com/watch?v=liGGxVo_vKk
-   2026-12-19T16:12:30+00:00
-5. اقتصاد و بازار: تعطیلی‌های گسترده در پی بحران انرژی؛ افزایش ۱۶۰ درصدی هزینه واردات کالا
-   https://www.youtube.com/watch?v=qoHejz1Qf0c
-   2026-12-19T15:58:18+00:00
-6. اعتراضات علیه افزایش هزینه‌های زندگی در فرانسه
-   https://www.youtube.com/shorts/Vk_c7DUS6Fk
-   2026-12-19T15:57:49+00:00
-7. آقایاری: محاصره دریایی آمریکا، جمهوری اسلامی را در آستانه فروپاشی اقتصادی قرار داده است
-   https://www.youtube.com/watch?v=_mmp9ZbWXYw
-   2026-12-19T15:45:09+00:00
-8. جمهوری اسلامی در آفریقا چه می‌خواهد؟
-   https://www.youtube.com/watch?v=r2w92RJNXEo
-   2026-12-19T15:21:14+00:00
-9. اخبار عصرگاهی | شنبه ۲۸ آذر
-   https://www.youtube.com/watch?v=uzrwm71ghDA
-   2026-12-19T15:10:19+00:00
-10. آکسیوس: جنگ با ایران اولویت نخست دیدار ترامپ و آیزنکوت خواهد بود
-   https://www.youtube.com/watch?v=KAZnO7XKEnc
-   2026-12-19T15:01:30+00:00
-11. انفجار گاز و آتش‌سوزی گسترده در لاگوس نیجریه
-   https://www.youtube.com/shorts/IaUr7YzbpnM
-   2026-12-19T14:46:12+00:00
-12. طرح احتمالی بازگشت ترکیه به برنامه جنگنده‌های اف‌۳۵
-   https://www.youtube.com/watch?v=cU65IHOTSUc
-   2026-12-19T14:44:32+00:00
-13. راهپیمایی ایرانیان استکهلم با شعار «نور پیروز خواهد شد»
-   https://www.youtube.com/watch?v=AJwhVgAyEk8
-   2026-12-19T13:56:32+00:00
-14. وقتی مسابقه والیبال به رینگ بوکس تبدیل می‌شود
-   https://www.youtube.com/shorts/L67RblcW76A
-   2026-12-19T13:25:07+00:00
-15. مروری بر روزنامه‌های ایران شنبه ۲۸ آذر، با مجتبی هاشمی
-   https://www.youtube.com/watch?v=351GI_wuib8
-   2026-12-19T11:20:20+00:00
-Keyword matches:
-  [    ] «به من دست نزن»؛ لحظات ناب جیمی‌جامپ زن استقلالی در قلعه‌حسن‌خان
-  [    ] سردی سالن نشستی در وزارت کشور در پی کمبود انرژی
-  [    ] گزارش روز با مجتبا پورمحسن: جزئیات تازه از عملیات جاسوسی و ترور سپاه در لندن
-  [    ] خودداری مرضیه خندان، ملی‌پوش کشتی آلیش زنان از بازگشت به ایران
-  [    ] اقتصاد و بازار: تعطیلی‌های گسترده در پی بحران انرژی؛ افزایش ۱۶۰ درصدی هزینه واردات کالا
-  [    ] اعتراضات علیه افزایش هزینه‌های زندگی در فرانسه
-  [    ] آقایاری: محاصره دریایی آمریکا، جمهوری اسلامی را در آستانه فروپاشی اقتصادی قرار داده است
-  [    ] جمهوری اسلامی در آفریقا چه می‌خواهد؟
-  [    ] اخبار عصرگاهی | شنبه ۲۸ آذر
-  [    ] آکسیوس: جنگ با ایران اولویت نخست دیدار ترامپ و آیزنکوت خواهد بود
-  [    ] انفجار گاز و آتش‌سوزی گسترده در لاگوس نیجریه
-  [    ] طرح احتمالی بازگشت ترکیه به برنامه جنگنده‌های اف‌۳۵
-  [    ] راهپیمایی ایرانیان استکهلم با شعار «نور پیروز خواهد شد»
-  [    ] وقتی مسابقه والیبال به رینگ بوکس تبدیل می‌شود
-  [    ] مروری بر روزنامه‌های ایران شنبه ۲۸ آذر، با مجتبی هاشمی
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['عصر']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. «به من دست نزن»؛ لحظات ناب جیمی‌جامپ زن استقلالی در قلعه‌حسن‌خان
-   https://www.youtube.com/shorts/pzf3IgppKj0
-   2026-12-19T18:21:47+00:00
-2. سردی سالن نشستی در وزارت کشور در پی کمبود انرژی
-   https://www.youtube.com/shorts/f1q-ePi5VGw
-   2026-12-19T17:07:43+00:00
-3. گزارش روز با مجتبا پورمحسن: جزئیات تازه از عملیات جاسوسی و ترور سپاه در لندن
-   https://www.youtube.com/watch?v=VRfcfQRtrBI
-   2026-12-19T16:41:27+00:00
-4. خودداری مرضیه خندان، ملی‌پوش کشتی آلیش زنان از بازگشت به ایران
-   https://www.youtube.com/watch?v=liGGxVo_vKk
-   2026-12-19T16:12:30+00:00
-5. اقتصاد و بازار: تعطیلی‌های گسترده در پی بحران انرژی؛ افزایش ۱۶۰ درصدی هزینه واردات کالا
-   https://www.youtube.com/watch?v=qoHejz1Qf0c
-   2026-12-19T15:58:18+00:00
-6. اعتراضات علیه افزایش هزینه‌های زندگی در فرانسه
-   https://www.youtube.com/shorts/Vk_c7DUS6Fk
-   2026-12-19T15:57:49+00:00
-7. آقایاری: محاصره دریایی آمریکا، جمهوری اسلامی را در آستانه فروپاشی اقتصادی قرار داده است
-   https://www.youtube.com/watch?v=_mmp9ZbWXYw
-   2026-12-19T15:45:09+00:00
-8. جمهوری اسلامی در آفریقا چه می‌خواهد؟
-   https://www.youtube.com/watch?v=r2w92RJNXEo
-   2026-12-19T15:21:14+00:00
-9. اخبار عصرگاهی | شنبه ۲۸ آذر
-   https://www.youtube.com/watch?v=uzrwm71ghDA
-   2026-12-19T15:10:19+00:00
-10. آکسیوس: جنگ با ایران اولویت نخست دیدار ترامپ و آیزنکوت خواهد بود
-   https://www.youtube.com/watch?v=KAZnO7XKEnc
-   2026-12-19T15:01:30+00:00
-11. انفجار گاز و آتش‌سوزی گسترده در لاگوس نیجریه
-   https://www.youtube.com/shorts/IaUr7YzbpnM
-   2026-12-19T14:46:12+00:00
-12. طرح احتمالی بازگشت ترکیه به برنامه جنگنده‌های اف‌۳۵
-   https://www.youtube.com/watch?v=cU65IHOTSUc
-   2026-12-19T14:44:32+00:00
-13. راهپیمایی ایرانیان استکهلم با شعار «نور پیروز خواهد شد»
-   https://www.youtube.com/watch?v=AJwhVgAyEk8
-   2026-12-19T13:56:32+00:00
-14. وقتی مسابقه والیبال به رینگ بوکس تبدیل می‌شود
-   https://www.youtube.com/shorts/L67RblcW76A
-   2026-12-19T13:25:07+00:00
-15. مروری بر روزنامه‌های ایران شنبه ۲۸ آذر، با مجتبی هاشمی
-   https://www.youtube.com/watch?v=351GI_wuib8
-   2026-12-19T11:20:20+00:00
-Keyword matches:
-  [    ] «به من دست نزن»؛ لحظات ناب جیمی‌جامپ زن استقلالی در قلعه‌حسن‌خان
-  [    ] سردی سالن نشستی در وزارت کشور در پی کمبود انرژی
-  [    ] گزارش روز با مجتبا پورمحسن: جزئیات تازه از عملیات جاسوسی و ترور سپاه در لندن
-  [    ] خودداری مرضیه خندان، ملی‌پوش کشتی آلیش زنان از بازگشت به ایران
-  [    ] اقتصاد و بازار: تعطیلی‌های گسترده در پی بحران انرژی؛ افزایش ۱۶۰ درصدی هزینه واردات کالا
-  [    ] اعتراضات علیه افزایش هزینه‌های زندگی در فرانسه
-  [    ] آقایاری: محاصره دریایی آمریکا، جمهوری اسلامی را در آستانه فروپاشی اقتصادی قرار داده است
-  [    ] جمهوری اسلامی در آفریقا چه می‌خواهد؟
-  [MATCH] اخبار عصرگاهی | شنبه ۲۸ آذر
-  [    ] آکسیوس: جنگ با ایران اولویت نخست دیدار ترامپ و آیزنکوت خواهد بود
-  [    ] انفجار گاز و آتش‌سوزی گسترده در لاگوس نیجریه
-  [    ] طرح احتمالی بازگشت ترکیه به برنامه جنگنده‌های اف‌۳۵
-  [    ] راهپیمایی ایرانیان استکهلم با شعار «نور پیروز خواهد شد»
-  [    ] وقتی مسابقه والیبال به رینگ بوکس تبدیل می‌شود
-  [    ] مروری بر روزنامه‌های ایران شنبه ۲۸ آذر، با مجتبی هاشمی
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 Building channel_catalog.md
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. آیزنکوت و یارانش با ایران چه خواهند کرد؟ ۶۰ دقیقه شنبه ۲۸ آذر
-   https://www.youtube.com/watch?v=a4dE2-EVGiw
-   2026-12-19T18:00:00+00:00
-2. جیمی‌جامپ دختر ۱۳ ساله استقلالی
-   https://www.youtube.com/shorts/GEOcqI8yz-s
-   2026-12-19T17:50:49+00:00
-3. برف و کولاک در ایران
-   https://www.youtube.com/shorts/-LrwNLBTinQ
-   2026-12-19T17:05:49+00:00
-4. ترامپ می‌گوید برای کار ناتمام با ایران باید بودجه دفاعی تصویب شود شنبه ۲۸ آذر ۱۴۰۵
-   https://www.youtube.com/watch?v=9hzJGaSSV9I
-   2026-12-19T17:02:50+00:00
-5. مستند ایران، مخالفان و اسرائیل؛ جنگ روایت‌ها
-   https://www.youtube.com/watch?v=3abzCHH1vuk
-   2026-12-19T17:00:08+00:00
-6. اخبار ساعت شش عصر-۲۸ آذر ۱۴۰۵- کمبود گاز در ایران
-   https://www.youtube.com/watch?v=PifQo_f2dC0
-   2026-12-19T15:01:11+00:00
-7. پرگار: دی‌ماه بعد از یک سال، حاصل آن
-   https://www.youtube.com/watch?v=eAKvbzH1SJE
-   2026-12-19T15:00:14+00:00
-8. شمال تهران در آخرین روزهای پاییز سفید‌پوش شد
-   https://www.youtube.com/shorts/_HCwesuUH7w
-   2026-12-19T11:06:45+00:00
-9. جهانبخش پازوکی درگذشت
-   https://www.youtube.com/shorts/oEquHvWKt2Q
-   2026-12-19T10:56:33+00:00
-10. اظهارات مقام‌های ایران در آستانه اولین سالگرد کشتار دی: از اعتراف به «اشتباه» تا هشدار به « معترضان»
-   https://www.youtube.com/shorts/KvUMtK73vQ4
-   2026-12-18T23:35:33+00:00
-11. به‌روز؛ مبلمان کاغذی
-   https://www.youtube.com/watch?v=qTGEpp9xchI
-   2026-12-18T19:30:26+00:00
-12. رایزتی وزرای خارجه هشت کشور در برلین برای پایان جنگ آمریکا و ایران - جام جهان‌نما، جمعه ۲۷ آذر
-   https://www.youtube.com/watch?v=OI4WZv1xGso
-   2026-12-18T19:19:08+00:00
-13. در میان امواج - میناب؛ بازار دست فروش‌ها
-   https://www.youtube.com/watch?v=tePuH5HzYdE
-   2026-12-18T18:30:23+00:00
-14. کلیک؛ فضا در تخیل کودکان ایرانی
-   https://www.youtube.com/watch?v=oHzqgjOI9zI
-   2026-12-18T17:00:08+00:00
-15. وزیر خارجه بریتانیا: ایران باید پذیرد که راه حل دیپلماتیک به نفع همه است
-   https://www.youtube.com/shorts/VhI9qq1fPNE
-   2026-12-18T15:57:35+00:00
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. «به من دست نزن»؛ لحظات ناب جیمی‌جامپ زن استقلالی در قلعه‌حسن‌خان
-   https://www.youtube.com/shorts/pzf3IgppKj0
-   2026-12-19T18:21:47+00:00
-2. سردی سالن نشستی در وزارت کشور در پی کمبود انرژی
-   https://www.youtube.com/shorts/f1q-ePi5VGw
-   2026-12-19T17:07:43+00:00
-3. گزارش روز با مجتبا پورمحسن: جزئیات تازه از عملیات جاسوسی و ترور سپاه در لندن
-   https://www.youtube.com/watch?v=VRfcfQRtrBI
-   2026-12-19T16:41:27+00:00
-4. خودداری مرضیه خندان، ملی‌پوش کشتی آلیش زنان از بازگشت به ایران
-   https://www.youtube.com/watch?v=liGGxVo_vKk
-   2026-12-19T16:12:30+00:00
-5. اقتصاد و بازار: تعطیلی‌های گسترده در پی بحران انرژی؛ افزایش ۱۶۰ درصدی هزینه واردات کالا
-   https://www.youtube.com/watch?v=qoHejz1Qf0c
-   2026-12-19T15:58:18+00:00
-6. اعتراضات علیه افزایش هزینه‌های زندگی در فرانسه
-   https://www.youtube.com/shorts/Vk_c7DUS6Fk
-   2026-12-19T15:57:49+00:00
-7. آقایاری: محاصره دریایی آمریکا، جمهوری اسلامی را در آستانه فروپاشی اقتصادی قرار داده است
-   https://www.youtube.com/watch?v=_mmp9ZbWXYw
-   2026-12-19T15:45:09+00:00
-8. جمهوری اسلامی در آفریقا چه می‌خواهد؟
-   https://www.youtube.com/watch?v=r2w92RJNXEo
-   2026-12-19T15:21:14+00:00
-9. اخبار عصرگاهی | شنبه ۲۸ آذر
-   https://www.youtube.com/watch?v=uzrwm71ghDA
-   2026-12-19T15:10:19+00:00
-10. آکسیوس: جنگ با ایران اولویت نخست دیدار ترامپ و آیزنکوت خواهد بود
-   https://www.youtube.com/watch?v=KAZnO7XKEnc
-   2026-12-19T15:01:30+00:00
-11. انفجار گاز و آتش‌سوزی گسترده در لاگوس نیجریه
-   https://www.youtube.com/shorts/IaUr7YzbpnM
-   2026-12-19T14:46:12+00:00
-12. طرح احتمالی بازگشت ترکیه به برنامه جنگنده‌های اف‌۳۵
-   https://www.youtube.com/watch?v=cU65IHOTSUc
-   2026-12-19T14:44:32+00:00
-13. راهپیمایی ایرانیان استکهلم با شعار «نور پیروز خواهد شد»
-   https://www.youtube.com/watch?v=AJwhVgAyEk8
-   2026-12-19T13:56:32+00:00
-14. وقتی مسابقه والیبال به رینگ بوکس تبدیل می‌شود
-   https://www.youtube.com/shorts/L67RblcW76A
-   2026-12-19T13:25:07+00:00
-15. مروری بر روزنامه‌های ایران شنبه ۲۸ آذر، با مجتبی هاشمی
-   https://www.youtube.com/watch?v=351GI_wuib8
-   2026-12-19T11:20:20+00:00
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | شنبه ۲۸ آذر
+1. اخبار بامدادی | یکشنبه ۲۹ آذر
+   https://soundcloud.com/iranintl/dzlzgua4yzvt
+   Unknown
+2. اخبار شبانگاهی | یکشنبه ۲۹ آذر
+   https://soundcloud.com/iranintl/cv09kcgjwx6b
+   Unknown
+3. چشم‌انداز: نفس‌های آخر گروه‌های وابسته به سپاه در عراق
+   https://soundcloud.com/iranintl/oxjpnxyovfdv
+   Unknown
+4. تیتراول با نیوشا صارمی: هشدار درباره احتمال حمله شیمیایی جمهوری اسلامی به واشینگتن
+   https://soundcloud.com/iranintl/yxidqu2khyas
+   Unknown
+5. اخبار عصرگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/y4vgmcjyfyxp
    Unknown
-2. اخبار نیم‌روزی | شنبه ۲۸ آذر
+6. اخبار نیم‌روزی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/7illgvfkmzpo
    Unknown
-3. اخبار بامدادی | شنبه ۲۸ آذر
+7. اخبار بامدادی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/nzrphxtu9xl0
    Unknown
-4. اخبار شبانگاهی | شنبه ۲۸ آذر
+8. اخبار شبانگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/xepi7j3dncps
    Unknown
-5. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
+9. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
    https://soundcloud.com/iranintl/6ca3hlt1idmw
    Unknown
-6. اخبار عصرگاهی | جمعه ۲۷ آذر
+10. اخبار عصرگاهی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/sntinztknjkh
    Unknown
-7. اخبار نیم‌روزی | جمعه ۲۷ آذر
+11. اخبار نیم‌روزی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/kdmb0zwobiph
    Unknown
-8. اخبار بامدادی | جمعه ۲۷ آذر
+12. اخبار بامدادی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/eggmx0ql7dgs
    Unknown
-9. اخبار شبانگاهی | جمعه ۲۷ آذر
+13. اخبار شبانگاهی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/7vc2ggwgr9ih
    Unknown
-10. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه» | قسمت آخر
+14. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه» | قسمت آخر
    https://soundcloud.com/iranintl/ngy9qvvpdd8t
    Unknown
-11. ۲۴ با فرداد فرحزاد: یک هفته تا تصمیم آمریکا و اسرائیل درباره جمهوری‌اسلامی
+15. ۲۴ با فرداد فرحزاد: یک هفته تا تصمیم آمریکا و اسرائیل درباره جمهوری‌اسلامی
    https://soundcloud.com/iranintl/uownm6a33wcy
    Unknown
-12. اخبار عصرگاهی | پنج‌شنبه ۲۶ آذر
+16. اخبار عصرگاهی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/zfrqnpczlwce
    Unknown
-13. اخبار نیم‌روزی | پنج‌شنبه ۲۶ آذر
+17. اخبار نیم‌روزی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/recsyjrz1ajm
    Unknown
-14. اخبار بامدادی | پنجشنبه ۲۶ آذر
+18. اخبار بامدادی | پنجشنبه ۲۶ آذر
    https://soundcloud.com/iranintl/kft0qz7bk0tu
    Unknown
-15. اخبار شبانگاهی | پنج‌شنبه ۲۶ آذر
+19. اخبار شبانگاهی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/jtixgscffiy6
    Unknown
-16. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت سوم
+20. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت سوم
    https://soundcloud.com/iranintl/hd8bjm0hpjj8
-   Unknown
-17. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از عملیات مشترک آمریکا و اسرائیل علیه جمهوری اسلامی
-   https://soundcloud.com/iranintl/aublhdu4jlwg
-   Unknown
-18. چشم‌انداز: رژیم مجتبی خامنه‌ای چگونه حکومتی خواهد بود؟!
-   https://soundcloud.com/iranintl/em8ej5awuboj
-   Unknown
-19. تیتراول با نیوشا صارمی: حمایت آیزنکوت ازحمله مشترک به ایران؛تهدید تهران به رویارویی مستقیم به آمریکا
-   https://soundcloud.com/iranintl/ei8ggpvtyhvw
-   Unknown
-20. اخبار عصرگاهی | چهارشنبه ۲۵ آذر
-   https://soundcloud.com/iranintl/4qwdiactpcl0
    Unknown
 SoundCloud: https://soundcloud.com/bbcpersian
 Found 80 tracks
-1. جام جهان‌نما ۱۸ دسامبر۲۰۲۶ / ۲۷ آذر ۱۴۰۵
+1. جام جهان‌نما ۱۹ دسامبر۲۰۲۶ / ۲۸ آذر ۱۴۰۵
+   https://soundcloud.com/bbcpersian/jh36cm6cehhc
+   Unknown
+2. جام جهان‌نما ۱۸ دسامبر۲۰۲۶ / ۲۷ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/y2dj0u1mcbj3
    Unknown
-2. جام جهان‌نما ۱۷ دسامبر۲۰۲۶ / ۲۶ آذر ۱۴۰۵
+3. جام جهان‌نما ۱۷ دسامبر۲۰۲۶ / ۲۶ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/stf0irwrujok
    Unknown
-3. جام جهان‌نما ۱۶ دسامبر۲۰۲۶ / ۲۵ آذر ۱۴۰۵
+4. جام جهان‌نما ۱۶ دسامبر۲۰۲۶ / ۲۵ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/vajwk9bdtqe7
    Unknown
-4. جام جهان‌نما ۱۵ دسامبر۲۰۲۶ / ۲۴ آذر ۱۴۰۵
+5. جام جهان‌نما ۱۵ دسامبر۲۰۲۶ / ۲۴ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/xoohztaebhby
    Unknown
-5. جام جهان‌نما ۱۴ دسامبر۲۰۲۶ / ۲۳ آذر ۱۴۰۵
+6. جام جهان‌نما ۱۴ دسامبر۲۰۲۶ / ۲۳ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ei2vtevo1afb
    Unknown
-6. جام جهان‌نما ۱۳ دسامبر۲۰۲۶ / ۲۲ آذر ۱۴۰۵
+7. جام جهان‌نما ۱۳ دسامبر۲۰۲۶ / ۲۲ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/iczxonttrkyh
    Unknown
-7. جام جهان‌نما ۱۲ دسامبر۲۰۲۶ / ۲۱ آذر ۱۴۰۵
+8. جام جهان‌نما ۱۲ دسامبر۲۰۲۶ / ۲۱ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ulme5onnmmhg
    Unknown
-8. جام جهان‌نما ۱۱ دسامبر۲۰۲۶ / ۲۰ آذر ۱۴۰۵
+9. جام جهان‌نما ۱۱ دسامبر۲۰۲۶ / ۲۰ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ffxbqhfprs9j
    Unknown
-9. جام جهان‌نما ۱۰ دسامبر۲۰۲۶ / ۱۹ آذر ۱۴۰۵
+10. جام جهان‌نما ۱۰ دسامبر۲۰۲۶ / ۱۹ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/pyzfuzmf4qr9
    Unknown
-10. جام جهان‌نما ۹ دسامبر۲۰۲۶ / ۱۸ آذر ۱۴۰۵
+11. جام جهان‌نما ۹ دسامبر۲۰۲۶ / ۱۸ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/m5mszq7tpdtk
    Unknown
-11. جام جهان‌نما ۸ دسامبر۲۰۲۶ / ۱۷ آذر ۱۴۰۵
+12. جام جهان‌نما ۸ دسامبر۲۰۲۶ / ۱۷ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/0ig1hxrtgo0g
    Unknown
-12. جام جهان‌نما ۷ دسامبر۲۰۲۶ / ۱۶ آذر ۱۴۰۵
+13. جام جهان‌نما ۷ دسامبر۲۰۲۶ / ۱۶ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/wriuw2wohvfx
    Unknown
-13. جام جهان‌نما ۶ دسامبر۲۰۲۶ / ۱۵ آذر ۱۴۰۵
+14. جام جهان‌نما ۶ دسامبر۲۰۲۶ / ۱۵ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/883tml3t3kgj
    Unknown
-14. جام جهان‌نما ۵  دسامبر۲۰۲۶ /  ۱۴ آذر ۱۴۰۵
+15. جام جهان‌نما ۵  دسامبر۲۰۲۶ /  ۱۴ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/tfqvznlgzns0
    Unknown
-15. جام جهان‌نما ۴ دسامبر۲۰۲۶ / ۱۳ آذر ۱۴۰۵
+16. جام جهان‌نما ۴ دسامبر۲۰۲۶ / ۱۳ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/tetphjy318pp
    Unknown
-16. جام جهان‌نما ۳ دسامبر۲۰۲۶ / ۱۲ آذر ۱۴۰۵
+17. جام جهان‌نما ۳ دسامبر۲۰۲۶ / ۱۲ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/sl2yflpuuilk
    Unknown
-17. جام جهان‌نما ۲ دسامبر۲۰۲۶ / ۱۱ آذر ۱۴۰۵
+18. جام جهان‌نما ۲ دسامبر۲۰۲۶ / ۱۱ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/lzpkwns83spg
    Unknown
-18. جام جهان‌نما ۱ دسامبر۲۰۲۶ / ۱۰ آذر ۱۴۰۵
+19. جام جهان‌نما ۱ دسامبر۲۰۲۶ / ۱۰ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/cw4ltg3032wm
    Unknown
-19. جام جهان‌نما ۳۰ نوامبر ۲۰۲۶ / ۹ آذر ۱۴۰۵
+20. جام جهان‌نما ۳۰ نوامبر ۲۰۲۶ / ۹ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/mekioafxvzeu
    Unknown
-20. جام جهان‌نما ۲۹ نوامبر ۲۰۲۶ / ۸ آذر ۱۴۰۵
-   https://soundcloud.com/bbcpersian/qt8xw4d7kud3
-   Unknown
 Saved: data/channel_catalog.md
-Saved: data/catalog_index.json (70 items)
+Saved: data/catalog_index.json (40 items)
 ✅ Catalog Issue updated: #4 → https://github.com/alipoorkaramali/youtube-news-watcher/issues/4
