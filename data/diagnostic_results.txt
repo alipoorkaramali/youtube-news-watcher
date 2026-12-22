@@ -4,388 +4,151 @@ Saved channels: 2 YouTube, 2 SoundCloud
 
 Item: platform=youtube, id=UCHZk9MrT3DGWmVqdsj5y0EA, keywords=['اخبار ساعت شش']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. نتانیاهو: قرار بود به ایران حمله کنیم آیزنکوت جلویش را گرفت - ۶۰ دقیقه دوشنبه ۳۰ آذر
-   https://www.youtube.com/watch?v=r1wN0z_OFIE
-   2026-12-21T18:00:00+00:00
-2. کنسرت «هزاردستان»؛ سیمین غانم، سارا نائینی و وحید تاج
-   https://www.youtube.com/watch?v=jLaPwKOgA70
-   2026-12-21T17:36:15+00:00
-3. یلدا، جشن زندگی در روزگار سوگ - برنامه رادیویی جام جهان‌نما - دوشنبه ۳۰ آذر ۱۴۰۵
-   https://www.youtube.com/watch?v=SdX5DtPVseo
-   2026-12-21T17:02:47+00:00
-4. بابک مرادی‌فر، زندانی سیاسی: در آستانه شب یلدا، امید خود را به پیروزی از دست نداده‌ایم
-   https://www.youtube.com/shorts/ZhZBo2TmqDc
-   2026-12-21T15:02:57+00:00
-5. اخبار ساعت شش عصر
-   https://www.youtube.com/watch?v=UKq_lAMKI9s
-   2026-12-21T15:00:19+00:00
-6. دونات، گربه ناشنوا، صاحب بلندترین میوی جهان شد
-   https://www.youtube.com/shorts/cdYF5WdSM9M
-   2026-12-21T13:44:41+00:00
-7. فرار دو زندانی با استفاده از ملحفه در بلژیک
-   https://www.youtube.com/shorts/7shP35Z1sJc
-   2026-12-21T13:40:56+00:00
-8. وزیر نفت جدید ایران؛ وعده افزایش تولید، بدون تضمین صادرات - ۶۰ دقیقه یکشنبه ۲۹ آذر
-   https://www.youtube.com/watch?v=IAghqfdwFqs
-   2026-12-20T19:30:54+00:00
-9. ابهام درباره «حادثه امنیتی» انفجار دو خودرو در حومه تهران؛ جام جهان‌نما ۲۹ آذر ۱۴۰۵
-   https://www.youtube.com/watch?v=3F8IWJp8RQA
-   2026-12-20T18:09:56+00:00
-10. به‌روز؛ ترسیم زندگی
-   https://www.youtube.com/watch?v=keywMpzTodo
-   2026-12-20T17:00:30+00:00
-11. ⠀سرخط خبرها، یکشنبه ۲۹ آذر ۱۴۰۵
-   https://www.youtube.com/shorts/0qgxT1yOJD0
-   2026-12-20T16:37:07+00:00
-12. پادکست هوش مصنوعی: رقابت چین و آمریکا سر هوشواره به نفع کیست؟
-   https://www.youtube.com/watch?v=1QmXkUTj-fg
-   2026-12-20T16:00:37+00:00
-13. باران ۶ ساله از هرات در سایه ممنوعیت از تحصیل: می‌خواهم اولین خبرنگار کودک افغان باشم
-   https://www.youtube.com/shorts/vHCUiW9AscU
-   2026-12-20T15:05:04+00:00
-14. اخبار ساعت شش عصر یکشنبه ۲۹ آذر؛ رای اعتماد مجلس ایران به حمید بورد، وزیر پیشنهادی نفت
-   https://www.youtube.com/watch?v=bl_qqeV_zSk
-   2026-12-20T15:00:17+00:00
-15. بررسی اظهارات ایران؛ مین در تنگه هرمز و عبور کشتی‌ها
-   https://www.youtube.com/watch?v=-YuU6TCuLBQ
-   2026-12-20T15:00:14+00:00
-Keyword matches:
-  [    ] نتانیاهو: قرار بود به ایران حمله کنیم آیزنکوت جلویش را گرفت - ۶۰ دقیقه دوشنبه ۳۰ آذر
-  [    ] کنسرت «هزاردستان»؛ سیمین غانم، سارا نائینی و وحید تاج
-  [    ] یلدا، جشن زندگی در روزگار سوگ - برنامه رادیویی جام جهان‌نما - دوشنبه ۳۰ آذر ۱۴۰۵
-  [    ] بابک مرادی‌فر، زندانی سیاسی: در آستانه شب یلدا، امید خود را به پیروزی از دست نداده‌ایم
-  [MATCH] اخبار ساعت شش عصر
-  [    ] دونات، گربه ناشنوا، صاحب بلندترین میوی جهان شد
-  [    ] فرار دو زندانی با استفاده از ملحفه در بلژیک
-  [    ] وزیر نفت جدید ایران؛ وعده افزایش تولید، بدون تضمین صادرات - ۶۰ دقیقه یکشنبه ۲۹ آذر
-  [    ] ابهام درباره «حادثه امنیتی» انفجار دو خودرو در حومه تهران؛ جام جهان‌نما ۲۹ آذر ۱۴۰۵
-  [    ] به‌روز؛ ترسیم زندگی
-  [    ] ⠀سرخط خبرها، یکشنبه ۲۹ آذر ۱۴۰۵
-  [    ] پادکست هوش مصنوعی: رقابت چین و آمریکا سر هوشواره به نفع کیست؟
-  [    ] باران ۶ ساله از هرات در سایه ممنوعیت از تحصیل: می‌خواهم اولین خبرنگار کودک افغان باشم
-  [MATCH] اخبار ساعت شش عصر یکشنبه ۲۹ آذر؛ رای اعتماد مجلس ایران به حمید بورد، وزیر پیشنهادی نفت
-  [    ] بررسی اظهارات ایران؛ مین در تنگه هرمز و عبور کشتی‌ها
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
+No titles
 
 Item: platform=youtube, id=UCHZk9MrT3DGWmVqdsj5y0EA, keywords=['۶۰ دقیقه']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. نتانیاهو: قرار بود به ایران حمله کنیم آیزنکوت جلویش را گرفت - ۶۰ دقیقه دوشنبه ۳۰ آذر
-   https://www.youtube.com/watch?v=r1wN0z_OFIE
-   2026-12-21T18:00:00+00:00
-2. کنسرت «هزاردستان»؛ سیمین غانم، سارا نائینی و وحید تاج
-   https://www.youtube.com/watch?v=jLaPwKOgA70
-   2026-12-21T17:36:15+00:00
-3. یلدا، جشن زندگی در روزگار سوگ - برنامه رادیویی جام جهان‌نما - دوشنبه ۳۰ آذر ۱۴۰۵
-   https://www.youtube.com/watch?v=SdX5DtPVseo
-   2026-12-21T17:02:47+00:00
-4. بابک مرادی‌فر، زندانی سیاسی: در آستانه شب یلدا، امید خود را به پیروزی از دست نداده‌ایم
-   https://www.youtube.com/shorts/ZhZBo2TmqDc
-   2026-12-21T15:02:57+00:00
-5. اخبار ساعت شش عصر
-   https://www.youtube.com/watch?v=UKq_lAMKI9s
-   2026-12-21T15:00:19+00:00
-6. دونات، گربه ناشنوا، صاحب بلندترین میوی جهان شد
-   https://www.youtube.com/shorts/cdYF5WdSM9M
-   2026-12-21T13:44:41+00:00
-7. فرار دو زندانی با استفاده از ملحفه در بلژیک
-   https://www.youtube.com/shorts/7shP35Z1sJc
-   2026-12-21T13:40:56+00:00
-8. وزیر نفت جدید ایران؛ وعده افزایش تولید، بدون تضمین صادرات - ۶۰ دقیقه یکشنبه ۲۹ آذر
-   https://www.youtube.com/watch?v=IAghqfdwFqs
-   2026-12-20T19:30:54+00:00
-9. ابهام درباره «حادثه امنیتی» انفجار دو خودرو در حومه تهران؛ جام جهان‌نما ۲۹ آذر ۱۴۰۵
-   https://www.youtube.com/watch?v=3F8IWJp8RQA
-   2026-12-20T18:09:56+00:00
-10. به‌روز؛ ترسیم زندگی
-   https://www.youtube.com/watch?v=keywMpzTodo
-   2026-12-20T17:00:30+00:00
-11. ⠀سرخط خبرها، یکشنبه ۲۹ آذر ۱۴۰۵
-   https://www.youtube.com/shorts/0qgxT1yOJD0
-   2026-12-20T16:37:07+00:00
-12. پادکست هوش مصنوعی: رقابت چین و آمریکا سر هوشواره به نفع کیست؟
-   https://www.youtube.com/watch?v=1QmXkUTj-fg
-   2026-12-20T16:00:37+00:00
-13. باران ۶ ساله از هرات در سایه ممنوعیت از تحصیل: می‌خواهم اولین خبرنگار کودک افغان باشم
-   https://www.youtube.com/shorts/vHCUiW9AscU
-   2026-12-20T15:05:04+00:00
-14. اخبار ساعت شش عصر یکشنبه ۲۹ آذر؛ رای اعتماد مجلس ایران به حمید بورد، وزیر پیشنهادی نفت
-   https://www.youtube.com/watch?v=bl_qqeV_zSk
-   2026-12-20T15:00:17+00:00
-15. بررسی اظهارات ایران؛ مین در تنگه هرمز و عبور کشتی‌ها
-   https://www.youtube.com/watch?v=-YuU6TCuLBQ
-   2026-12-20T15:00:14+00:00
-Keyword matches:
-  [MATCH] نتانیاهو: قرار بود به ایران حمله کنیم آیزنکوت جلویش را گرفت - ۶۰ دقیقه دوشنبه ۳۰ آذر
-  [    ] کنسرت «هزاردستان»؛ سیمین غانم، سارا نائینی و وحید تاج
-  [    ] یلدا، جشن زندگی در روزگار سوگ - برنامه رادیویی جام جهان‌نما - دوشنبه ۳۰ آذر ۱۴۰۵
-  [    ] بابک مرادی‌فر، زندانی سیاسی: در آستانه شب یلدا، امید خود را به پیروزی از دست نداده‌ایم
-  [    ] اخبار ساعت شش عصر
-  [    ] دونات، گربه ناشنوا، صاحب بلندترین میوی جهان شد
-  [    ] فرار دو زندانی با استفاده از ملحفه در بلژیک
-  [MATCH] وزیر نفت جدید ایران؛ وعده افزایش تولید، بدون تضمین صادرات - ۶۰ دقیقه یکشنبه ۲۹ آذر
-  [    ] ابهام درباره «حادثه امنیتی» انفجار دو خودرو در حومه تهران؛ جام جهان‌نما ۲۹ آذر ۱۴۰۵
-  [    ] به‌روز؛ ترسیم زندگی
-  [    ] ⠀سرخط خبرها، یکشنبه ۲۹ آذر ۱۴۰۵
-  [    ] پادکست هوش مصنوعی: رقابت چین و آمریکا سر هوشواره به نفع کیست؟
-  [    ] باران ۶ ساله از هرات در سایه ممنوعیت از تحصیل: می‌خواهم اولین خبرنگار کودک افغان باشم
-  [    ] اخبار ساعت شش عصر یکشنبه ۲۹ آذر؛ رای اعتماد مجلس ایران به حمید بورد، وزیر پیشنهادی نفت
-  [    ] بررسی اظهارات ایران؛ مین در تنگه هرمز و عبور کشتی‌ها
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار بامدادی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. پیشینه فال حافظ و جایگاه آن در آیین شب یلدا
-   https://www.youtube.com/watch?v=zlh6SjQIyAQ
-   2026-12-21T18:47:35+00:00
-2. جزیره قشم: تک‌نوازی هنگ‌ درام
-   https://www.youtube.com/shorts/jvGxejVe36E
-   2026-12-21T18:45:10+00:00
-3. گفت‌وگو با حمید رحمانیان، هنرمند و کارگردان ایرانی‌آمریکایی، در ویژه برنامه یلدا ۱۴۰۵
-   https://www.youtube.com/watch?v=kLa8UklhxkM
-   2026-12-21T18:30:39+00:00
-4. آیین شب یلدا
-   https://www.youtube.com/watch?v=Io17WxpXa5g
-   2026-12-21T18:30:27+00:00
-5. گیلان: لالایی
-   https://www.youtube.com/shorts/xf42LRB0uR4
-   2026-12-21T18:30:27+00:00
-6. بازتاب شعر، موسیقی و حافظه تاریخی ایرانیان در خیزش دی
-   https://www.youtube.com/watch?v=tfqQEYcB4qI
-   2026-12-21T18:28:14+00:00
-7. سیستان و بلوچستان: هم‌نوازی بنجو و دهلک
-   https://www.youtube.com/shorts/jauCqrfPXqc
-   2026-12-21T18:15:39+00:00
-8. گفت‌وگو با مسعود سالاری، نویسنده در ویژه برنامه یلدا ۱۴۰۵
-   https://www.youtube.com/watch?v=Q49W4NlK4_s
-   2026-12-21T18:11:55+00:00
-9. اردبیل: هم‌نوازی قوپوز و بالابان
-   https://www.youtube.com/shorts/y--3DZaVnVk
-   2026-12-21T18:00:22+00:00
-10. شب چله؛ میراث زنده ایران‌زمین
-   https://www.youtube.com/watch?v=Ef3cxNbXzG0
-   2026-12-21T17:45:23+00:00
-11. ویژه برنامه یلدا ۱۴۰۵؛ جای خالی عزیزان و با امید به آینده‌ای روشن
-   https://www.youtube.com/watch?v=33DWBw4YObQ
-   2026-12-21T17:39:48+00:00
-12. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
-   https://www.youtube.com/watch?v=hQzCAYUr-Eg
-   2026-12-21T17:35:35+00:00
-13. چهار نفر در حمله پهپادی به خودرویی در جاده بغداد به بصره کشته شدند
-   https://www.youtube.com/shorts/TJAGmtScQrk
-   2026-12-21T16:55:06+00:00
-14. گزارش روز با مجتبا پورمحسن: بازگشت اسرائیل به استراتژی هزاران زخم در ایران
-   https://www.youtube.com/watch?v=LxEokXHkOdQ
-   2026-12-21T16:46:36+00:00
-15. انفجار در پل کریمه پس از حمله موشکی اوکراین
-   https://www.youtube.com/shorts/F6y3BV4YJHc
-   2026-12-21T15:35:19+00:00
-Keyword matches:
-  [    ] پیشینه فال حافظ و جایگاه آن در آیین شب یلدا
-  [    ] جزیره قشم: تک‌نوازی هنگ‌ درام
-  [    ] گفت‌وگو با حمید رحمانیان، هنرمند و کارگردان ایرانی‌آمریکایی، در ویژه برنامه یلدا ۱۴۰۵
-  [    ] آیین شب یلدا
-  [    ] گیلان: لالایی
-  [    ] بازتاب شعر، موسیقی و حافظه تاریخی ایرانیان در خیزش دی
-  [    ] سیستان و بلوچستان: هم‌نوازی بنجو و دهلک
-  [    ] گفت‌وگو با مسعود سالاری، نویسنده در ویژه برنامه یلدا ۱۴۰۵
-  [    ] اردبیل: هم‌نوازی قوپوز و بالابان
-  [    ] شب چله؛ میراث زنده ایران‌زمین
-  [    ] ویژه برنامه یلدا ۱۴۰۵؛ جای خالی عزیزان و با امید به آینده‌ای روشن
-  [    ] تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
-  [    ] چهار نفر در حمله پهپادی به خودرویی در جاده بغداد به بصره کشته شدند
-  [    ] گزارش روز با مجتبا پورمحسن: بازگشت اسرائیل به استراتژی هزاران زخم در ایران
-  [    ] انفجار در پل کریمه پس از حمله موشکی اوکراین
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار شبانگاهی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. پیشینه فال حافظ و جایگاه آن در آیین شب یلدا
-   https://www.youtube.com/watch?v=zlh6SjQIyAQ
-   2026-12-21T18:47:35+00:00
-2. جزیره قشم: تک‌نوازی هنگ‌ درام
-   https://www.youtube.com/shorts/jvGxejVe36E
-   2026-12-21T18:45:10+00:00
-3. گفت‌وگو با حمید رحمانیان، هنرمند و کارگردان ایرانی‌آمریکایی، در ویژه برنامه یلدا ۱۴۰۵
-   https://www.youtube.com/watch?v=kLa8UklhxkM
-   2026-12-21T18:30:39+00:00
-4. آیین شب یلدا
-   https://www.youtube.com/watch?v=Io17WxpXa5g
-   2026-12-21T18:30:27+00:00
-5. گیلان: لالایی
-   https://www.youtube.com/shorts/xf42LRB0uR4
-   2026-12-21T18:30:27+00:00
-6. بازتاب شعر، موسیقی و حافظه تاریخی ایرانیان در خیزش دی
-   https://www.youtube.com/watch?v=tfqQEYcB4qI
-   2026-12-21T18:28:14+00:00
-7. سیستان و بلوچستان: هم‌نوازی بنجو و دهلک
-   https://www.youtube.com/shorts/jauCqrfPXqc
-   2026-12-21T18:15:39+00:00
-8. گفت‌وگو با مسعود سالاری، نویسنده در ویژه برنامه یلدا ۱۴۰۵
-   https://www.youtube.com/watch?v=Q49W4NlK4_s
-   2026-12-21T18:11:55+00:00
-9. اردبیل: هم‌نوازی قوپوز و بالابان
-   https://www.youtube.com/shorts/y--3DZaVnVk
-   2026-12-21T18:00:22+00:00
-10. شب چله؛ میراث زنده ایران‌زمین
-   https://www.youtube.com/watch?v=Ef3cxNbXzG0
-   2026-12-21T17:45:23+00:00
-11. ویژه برنامه یلدا ۱۴۰۵؛ جای خالی عزیزان و با امید به آینده‌ای روشن
-   https://www.youtube.com/watch?v=33DWBw4YObQ
-   2026-12-21T17:39:48+00:00
-12. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
-   https://www.youtube.com/watch?v=hQzCAYUr-Eg
-   2026-12-21T17:35:35+00:00
-13. چهار نفر در حمله پهپادی به خودرویی در جاده بغداد به بصره کشته شدند
-   https://www.youtube.com/shorts/TJAGmtScQrk
-   2026-12-21T16:55:06+00:00
-14. گزارش روز با مجتبا پورمحسن: بازگشت اسرائیل به استراتژی هزاران زخم در ایران
-   https://www.youtube.com/watch?v=LxEokXHkOdQ
-   2026-12-21T16:46:36+00:00
-15. انفجار در پل کریمه پس از حمله موشکی اوکراین
-   https://www.youtube.com/shorts/F6y3BV4YJHc
-   2026-12-21T15:35:19+00:00
-Keyword matches:
-  [    ] پیشینه فال حافظ و جایگاه آن در آیین شب یلدا
-  [    ] جزیره قشم: تک‌نوازی هنگ‌ درام
-  [    ] گفت‌وگو با حمید رحمانیان، هنرمند و کارگردان ایرانی‌آمریکایی، در ویژه برنامه یلدا ۱۴۰۵
-  [    ] آیین شب یلدا
-  [    ] گیلان: لالایی
-  [    ] بازتاب شعر، موسیقی و حافظه تاریخی ایرانیان در خیزش دی
-  [    ] سیستان و بلوچستان: هم‌نوازی بنجو و دهلک
-  [    ] گفت‌وگو با مسعود سالاری، نویسنده در ویژه برنامه یلدا ۱۴۰۵
-  [    ] اردبیل: هم‌نوازی قوپوز و بالابان
-  [    ] شب چله؛ میراث زنده ایران‌زمین
-  [    ] ویژه برنامه یلدا ۱۴۰۵؛ جای خالی عزیزان و با امید به آینده‌ای روشن
-  [    ] تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
-  [    ] چهار نفر در حمله پهپادی به خودرویی در جاده بغداد به بصره کشته شدند
-  [    ] گزارش روز با مجتبا پورمحسن: بازگشت اسرائیل به استراتژی هزاران زخم در ایران
-  [    ] انفجار در پل کریمه پس از حمله موشکی اوکراین
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار بامدادی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
+1. اخبار بامدادی | سه‌شنبه ۱ دی
+   https://soundcloud.com/iranintl/sv0xttu1r5jc
+   Unknown
+2. اخبار شبانگاهی | سه‌شنبه ۱ دی
+   https://soundcloud.com/iranintl/ezeld5iglory
+   Unknown
+3. ۲۴ با فرداد فرحزاد: کشته‌شدن دو فرمانده ارشد سپاه پاسداران در عراق
+   https://soundcloud.com/iranintl/9zpwotir1ino
+   Unknown
+4. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
    https://soundcloud.com/iranintl/fllaempfkxz8
    Unknown
-2. اخبار عصرگاهی | دوشنبه ۳۰ آذر
+5. اخبار عصرگاهی | دوشنبه ۳۰ آذر
    https://soundcloud.com/iranintl/hx524ntbcui4
    Unknown
-3. اخبار نیمروزی | دوشنبه ۳۰ آذر
+6. اخبار نیمروزی | دوشنبه ۳۰ آذر
    https://soundcloud.com/iranintl/utnszn3cswmx
    Unknown
-4. اخبار بامدادی | دوشنبه ۳۰ آذر
+7. اخبار بامدادی | دوشنبه ۳۰ آذر
    https://soundcloud.com/iranintl/ehf1280gfdwr
    Unknown
-5. چشم‌انداز: آیا ترور صفادشت، کار موساد و اسرائیل است؟
+8. چشم‌انداز: آیا ترور صفادشت، کار موساد و اسرائیل است؟
    https://soundcloud.com/iranintl/uwqwh0aremjy
    Unknown
-6. تیتراول با نیوشا صارمی: کشته شدن دو نفر در «ترور هدفمند» در غرب تهران؛ رد پای اسرائیل؟
+9. تیتراول با نیوشا صارمی: کشته شدن دو نفر در «ترور هدفمند» در غرب تهران؛ رد پای اسرائیل؟
    https://soundcloud.com/iranintl/vmwkefjhd1q3
    Unknown
-7. اخبار عصرگاهی | یکشنبه ۲۹ آذر
+10. اخبار عصرگاهی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/eesstnvzfzay
    Unknown
-8. اخبار نیمروزی | یکشنبه ۲۹ آذر
+11. اخبار نیمروزی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/lkkarnjjsfce
    Unknown
-9. اخبار بامدادی | یکشنبه ۲۹ آذر
+12. اخبار بامدادی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/dzlzgua4yzvt
    Unknown
-10. اخبار شبانگاهی | یکشنبه ۲۹ آذر
+13. اخبار شبانگاهی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/cv09kcgjwx6b
    Unknown
-11. چشم‌انداز: نفس‌های آخر گروه‌های وابسته به سپاه در عراق
+14. چشم‌انداز: نفس‌های آخر گروه‌های وابسته به سپاه در عراق
    https://soundcloud.com/iranintl/oxjpnxyovfdv
    Unknown
-12. تیتراول با نیوشا صارمی: هشدار درباره احتمال حمله شیمیایی جمهوری اسلامی به واشینگتن
+15. تیتراول با نیوشا صارمی: هشدار درباره احتمال حمله شیمیایی جمهوری اسلامی به واشینگتن
    https://soundcloud.com/iranintl/yxidqu2khyas
    Unknown
-13. اخبار عصرگاهی | شنبه ۲۸ آذر
+16. اخبار عصرگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/y4vgmcjyfyxp
    Unknown
-14. اخبار نیم‌روزی | شنبه ۲۸ آذر
+17. اخبار نیم‌روزی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/7illgvfkmzpo
    Unknown
-15. اخبار بامدادی | شنبه ۲۸ آذر
+18. اخبار بامدادی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/nzrphxtu9xl0
    Unknown
-16. اخبار شبانگاهی | شنبه ۲۸ آذر
+19. اخبار شبانگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/xepi7j3dncps
    Unknown
-17. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
+20. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
    https://soundcloud.com/iranintl/6ca3hlt1idmw
    Unknown
-18. اخبار عصرگاهی | جمعه ۲۷ آذر
+21. اخبار عصرگاهی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/sntinztknjkh
    Unknown
-19. اخبار نیم‌روزی | جمعه ۲۷ آذر
+22. اخبار نیم‌روزی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/kdmb0zwobiph
    Unknown
-20. اخبار بامدادی | جمعه ۲۷ آذر
+23. اخبار بامدادی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/eggmx0ql7dgs
    Unknown
-21. اخبار شبانگاهی | جمعه ۲۷ آذر
+24. اخبار شبانگاهی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/7vc2ggwgr9ih
    Unknown
-22. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه» | قسمت آخر
+25. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه» | قسمت آخر
    https://soundcloud.com/iranintl/ngy9qvvpdd8t
    Unknown
-23. ۲۴ با فرداد فرحزاد: یک هفته تا تصمیم آمریکا و اسرائیل درباره جمهوری‌اسلامی
+26. ۲۴ با فرداد فرحزاد: یک هفته تا تصمیم آمریکا و اسرائیل درباره جمهوری‌اسلامی
    https://soundcloud.com/iranintl/uownm6a33wcy
    Unknown
-24. اخبار عصرگاهی | پنج‌شنبه ۲۶ آذر
+27. اخبار عصرگاهی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/zfrqnpczlwce
    Unknown
-25. اخبار نیم‌روزی | پنج‌شنبه ۲۶ آذر
+28. اخبار نیم‌روزی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/recsyjrz1ajm
    Unknown
-26. اخبار بامدادی | پنجشنبه ۲۶ آذر
+29. اخبار بامدادی | پنجشنبه ۲۶ آذر
    https://soundcloud.com/iranintl/kft0qz7bk0tu
    Unknown
-27. اخبار شبانگاهی | پنج‌شنبه ۲۶ آذر
+30. اخبار شبانگاهی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/jtixgscffiy6
    Unknown
-28. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت سوم
+31. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت سوم
    https://soundcloud.com/iranintl/hd8bjm0hpjj8
    Unknown
-29. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از عملیات مشترک آمریکا و اسرائیل علیه جمهوری اسلامی
+32. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از عملیات مشترک آمریکا و اسرائیل علیه جمهوری اسلامی
    https://soundcloud.com/iranintl/aublhdu4jlwg
    Unknown
-30. چشم‌انداز: رژیم مجتبی خامنه‌ای چگونه حکومتی خواهد بود؟!
+33. چشم‌انداز: رژیم مجتبی خامنه‌ای چگونه حکومتی خواهد بود؟!
    https://soundcloud.com/iranintl/em8ej5awuboj
    Unknown
-31. تیتراول با نیوشا صارمی: حمایت آیزنکوت ازحمله مشترک به ایران؛تهدید تهران به رویارویی مستقیم به آمریکا
+34. تیتراول با نیوشا صارمی: حمایت آیزنکوت ازحمله مشترک به ایران؛تهدید تهران به رویارویی مستقیم به آمریکا
    https://soundcloud.com/iranintl/ei8ggpvtyhvw
    Unknown
-32. اخبار عصرگاهی | چهارشنبه ۲۵ آذر
+35. اخبار عصرگاهی | چهارشنبه ۲۵ آذر
    https://soundcloud.com/iranintl/4qwdiactpcl0
    Unknown
-33. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت دوم
+36. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت دوم
    https://soundcloud.com/iranintl/kkkjzvfjqknk
    Unknown
-34. ۲۴ با فرداد فرحزاد: ترامپ: تکلیف جمهوری‌اسلامی را بعد از دیدار با آیزنکوت مشخص می‌کنم
+37. ۲۴ با فرداد فرحزاد: ترامپ: تکلیف جمهوری‌اسلامی را بعد از دیدار با آیزنکوت مشخص می‌کنم
    https://soundcloud.com/iranintl/yfyqhqtw3ios
    Unknown
-35. چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
+38. چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
    https://soundcloud.com/iranintl/zv65ss993cii
    Unknown
-36. تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
+39. تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
    https://soundcloud.com/iranintl/logyemzxmfna
    Unknown
-37. اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
+40. اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
    https://soundcloud.com/iranintl/iyxhasppim1e
    Unknown
-38. اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
-   https://soundcloud.com/iranintl/no2mptwv2aau
-   Unknown
-39. اخبار بامدادی | سه‌شنبه ۲۴ آذر
-   https://soundcloud.com/iranintl/uclursvs6ybz
-   Unknown
-40. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
-   https://soundcloud.com/iranintl/ph4zcw459vm1
-   Unknown
 Titles:
+  [MATCH] اخبار بامدادی | سه‌شنبه ۱ دی
+  [    ] اخبار شبانگاهی | سه‌شنبه ۱ دی
+  [    ] ۲۴ با فرداد فرحزاد: کشته‌شدن دو فرمانده ارشد سپاه پاسداران در عراق
   [    ] تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
   [    ] اخبار عصرگاهی | دوشنبه ۳۰ آذر
   [    ] اخبار نیمروزی | دوشنبه ۳۰ آذر
@@ -423,134 +186,134 @@ Titles:
   [    ] چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
   [    ] تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
   [    ] اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
-  [    ] اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
-  [MATCH] اخبار بامدادی | سه‌شنبه ۲۴ آذر
-  [    ] برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار نیمروزی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
+1. اخبار بامدادی | سه‌شنبه ۱ دی
+   https://soundcloud.com/iranintl/sv0xttu1r5jc
+   Unknown
+2. اخبار شبانگاهی | سه‌شنبه ۱ دی
+   https://soundcloud.com/iranintl/ezeld5iglory
+   Unknown
+3. ۲۴ با فرداد فرحزاد: کشته‌شدن دو فرمانده ارشد سپاه پاسداران در عراق
+   https://soundcloud.com/iranintl/9zpwotir1ino
+   Unknown
+4. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
    https://soundcloud.com/iranintl/fllaempfkxz8
    Unknown
-2. اخبار عصرگاهی | دوشنبه ۳۰ آذر
+5. اخبار عصرگاهی | دوشنبه ۳۰ آذر
    https://soundcloud.com/iranintl/hx524ntbcui4
    Unknown
-3. اخبار نیمروزی | دوشنبه ۳۰ آذر
+6. اخبار نیمروزی | دوشنبه ۳۰ آذر
    https://soundcloud.com/iranintl/utnszn3cswmx
    Unknown
-4. اخبار بامدادی | دوشنبه ۳۰ آذر
+7. اخبار بامدادی | دوشنبه ۳۰ آذر
    https://soundcloud.com/iranintl/ehf1280gfdwr
    Unknown
-5. چشم‌انداز: آیا ترور صفادشت، کار موساد و اسرائیل است؟
+8. چشم‌انداز: آیا ترور صفادشت، کار موساد و اسرائیل است؟
    https://soundcloud.com/iranintl/uwqwh0aremjy
    Unknown
-6. تیتراول با نیوشا صارمی: کشته شدن دو نفر در «ترور هدفمند» در غرب تهران؛ رد پای اسرائیل؟
+9. تیتراول با نیوشا صارمی: کشته شدن دو نفر در «ترور هدفمند» در غرب تهران؛ رد پای اسرائیل؟
    https://soundcloud.com/iranintl/vmwkefjhd1q3
    Unknown
-7. اخبار عصرگاهی | یکشنبه ۲۹ آذر
+10. اخبار عصرگاهی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/eesstnvzfzay
    Unknown
-8. اخبار نیمروزی | یکشنبه ۲۹ آذر
+11. اخبار نیمروزی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/lkkarnjjsfce
    Unknown
-9. اخبار بامدادی | یکشنبه ۲۹ آذر
+12. اخبار بامدادی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/dzlzgua4yzvt
    Unknown
-10. اخبار شبانگاهی | یکشنبه ۲۹ آذر
+13. اخبار شبانگاهی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/cv09kcgjwx6b
    Unknown
-11. چشم‌انداز: نفس‌های آخر گروه‌های وابسته به سپاه در عراق
+14. چشم‌انداز: نفس‌های آخر گروه‌های وابسته به سپاه در عراق
    https://soundcloud.com/iranintl/oxjpnxyovfdv
    Unknown
-12. تیتراول با نیوشا صارمی: هشدار درباره احتمال حمله شیمیایی جمهوری اسلامی به واشینگتن
+15. تیتراول با نیوشا صارمی: هشدار درباره احتمال حمله شیمیایی جمهوری اسلامی به واشینگتن
    https://soundcloud.com/iranintl/yxidqu2khyas
    Unknown
-13. اخبار عصرگاهی | شنبه ۲۸ آذر
+16. اخبار عصرگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/y4vgmcjyfyxp
    Unknown
-14. اخبار نیم‌روزی | شنبه ۲۸ آذر
+17. اخبار نیم‌روزی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/7illgvfkmzpo
    Unknown
-15. اخبار بامدادی | شنبه ۲۸ آذر
+18. اخبار بامدادی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/nzrphxtu9xl0
    Unknown
-16. اخبار شبانگاهی | شنبه ۲۸ آذر
+19. اخبار شبانگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/xepi7j3dncps
    Unknown
-17. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
+20. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
    https://soundcloud.com/iranintl/6ca3hlt1idmw
    Unknown
-18. اخبار عصرگاهی | جمعه ۲۷ آذر
+21. اخبار عصرگاهی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/sntinztknjkh
    Unknown
-19. اخبار نیم‌روزی | جمعه ۲۷ آذر
+22. اخبار نیم‌روزی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/kdmb0zwobiph
    Unknown
-20. اخبار بامدادی | جمعه ۲۷ آذر
+23. اخبار بامدادی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/eggmx0ql7dgs
    Unknown
-21. اخبار شبانگاهی | جمعه ۲۷ آذر
+24. اخبار شبانگاهی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/7vc2ggwgr9ih
    Unknown
-22. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه» | قسمت آخر
+25. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه» | قسمت آخر
    https://soundcloud.com/iranintl/ngy9qvvpdd8t
    Unknown
-23. ۲۴ با فرداد فرحزاد: یک هفته تا تصمیم آمریکا و اسرائیل درباره جمهوری‌اسلامی
+26. ۲۴ با فرداد فرحزاد: یک هفته تا تصمیم آمریکا و اسرائیل درباره جمهوری‌اسلامی
    https://soundcloud.com/iranintl/uownm6a33wcy
    Unknown
-24. اخبار عصرگاهی | پنج‌شنبه ۲۶ آذر
+27. اخبار عصرگاهی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/zfrqnpczlwce
    Unknown
-25. اخبار نیم‌روزی | پنج‌شنبه ۲۶ آذر
+28. اخبار نیم‌روزی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/recsyjrz1ajm
    Unknown
-26. اخبار بامدادی | پنجشنبه ۲۶ آذر
+29. اخبار بامدادی | پنجشنبه ۲۶ آذر
    https://soundcloud.com/iranintl/kft0qz7bk0tu
    Unknown
-27. اخبار شبانگاهی | پنج‌شنبه ۲۶ آذر
+30. اخبار شبانگاهی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/jtixgscffiy6
    Unknown
-28. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت سوم
+31. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت سوم
    https://soundcloud.com/iranintl/hd8bjm0hpjj8
    Unknown
-29. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از عملیات مشترک آمریکا و اسرائیل علیه جمهوری اسلامی
+32. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از عملیات مشترک آمریکا و اسرائیل علیه جمهوری اسلامی
    https://soundcloud.com/iranintl/aublhdu4jlwg
    Unknown
-30. چشم‌انداز: رژیم مجتبی خامنه‌ای چگونه حکومتی خواهد بود؟!
+33. چشم‌انداز: رژیم مجتبی خامنه‌ای چگونه حکومتی خواهد بود؟!
    https://soundcloud.com/iranintl/em8ej5awuboj
    Unknown
-31. تیتراول با نیوشا صارمی: حمایت آیزنکوت ازحمله مشترک به ایران؛تهدید تهران به رویارویی مستقیم به آمریکا
+34. تیتراول با نیوشا صارمی: حمایت آیزنکوت ازحمله مشترک به ایران؛تهدید تهران به رویارویی مستقیم به آمریکا
    https://soundcloud.com/iranintl/ei8ggpvtyhvw
    Unknown
-32. اخبار عصرگاهی | چهارشنبه ۲۵ آذر
+35. اخبار عصرگاهی | چهارشنبه ۲۵ آذر
    https://soundcloud.com/iranintl/4qwdiactpcl0
    Unknown
-33. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت دوم
+36. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت دوم
    https://soundcloud.com/iranintl/kkkjzvfjqknk
    Unknown
-34. ۲۴ با فرداد فرحزاد: ترامپ: تکلیف جمهوری‌اسلامی را بعد از دیدار با آیزنکوت مشخص می‌کنم
+37. ۲۴ با فرداد فرحزاد: ترامپ: تکلیف جمهوری‌اسلامی را بعد از دیدار با آیزنکوت مشخص می‌کنم
    https://soundcloud.com/iranintl/yfyqhqtw3ios
    Unknown
-35. چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
+38. چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
    https://soundcloud.com/iranintl/zv65ss993cii
    Unknown
-36. تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
+39. تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
    https://soundcloud.com/iranintl/logyemzxmfna
    Unknown
-37. اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
+40. اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
    https://soundcloud.com/iranintl/iyxhasppim1e
    Unknown
-38. اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
-   https://soundcloud.com/iranintl/no2mptwv2aau
-   Unknown
-39. اخبار بامدادی | سه‌شنبه ۲۴ آذر
-   https://soundcloud.com/iranintl/uclursvs6ybz
-   Unknown
-40. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
-   https://soundcloud.com/iranintl/ph4zcw459vm1
-   Unknown
 Titles:
+  [    ] اخبار بامدادی | سه‌شنبه ۱ دی
+  [    ] اخبار شبانگاهی | سه‌شنبه ۱ دی
+  [    ] ۲۴ با فرداد فرحزاد: کشته‌شدن دو فرمانده ارشد سپاه پاسداران در عراق
   [    ] تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
   [    ] اخبار عصرگاهی | دوشنبه ۳۰ آذر
   [MATCH] اخبار نیمروزی | دوشنبه ۳۰ آذر
@@ -588,134 +351,134 @@ Titles:
   [    ] چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
   [    ] تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
   [    ] اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
-  [    ] اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
-  [    ] اخبار بامدادی | سه‌شنبه ۲۴ آذر
-  [    ] برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار شبانگاهی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
+1. اخبار بامدادی | سه‌شنبه ۱ دی
+   https://soundcloud.com/iranintl/sv0xttu1r5jc
+   Unknown
+2. اخبار شبانگاهی | سه‌شنبه ۱ دی
+   https://soundcloud.com/iranintl/ezeld5iglory
+   Unknown
+3. ۲۴ با فرداد فرحزاد: کشته‌شدن دو فرمانده ارشد سپاه پاسداران در عراق
+   https://soundcloud.com/iranintl/9zpwotir1ino
+   Unknown
+4. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
    https://soundcloud.com/iranintl/fllaempfkxz8
    Unknown
-2. اخبار عصرگاهی | دوشنبه ۳۰ آذر
+5. اخبار عصرگاهی | دوشنبه ۳۰ آذر
    https://soundcloud.com/iranintl/hx524ntbcui4
    Unknown
-3. اخبار نیمروزی | دوشنبه ۳۰ آذر
+6. اخبار نیمروزی | دوشنبه ۳۰ آذر
    https://soundcloud.com/iranintl/utnszn3cswmx
    Unknown
-4. اخبار بامدادی | دوشنبه ۳۰ آذر
+7. اخبار بامدادی | دوشنبه ۳۰ آذر
    https://soundcloud.com/iranintl/ehf1280gfdwr
    Unknown
-5. چشم‌انداز: آیا ترور صفادشت، کار موساد و اسرائیل است؟
+8. چشم‌انداز: آیا ترور صفادشت، کار موساد و اسرائیل است؟
    https://soundcloud.com/iranintl/uwqwh0aremjy
    Unknown
-6. تیتراول با نیوشا صارمی: کشته شدن دو نفر در «ترور هدفمند» در غرب تهران؛ رد پای اسرائیل؟
+9. تیتراول با نیوشا صارمی: کشته شدن دو نفر در «ترور هدفمند» در غرب تهران؛ رد پای اسرائیل؟
    https://soundcloud.com/iranintl/vmwkefjhd1q3
    Unknown
-7. اخبار عصرگاهی | یکشنبه ۲۹ آذر
+10. اخبار عصرگاهی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/eesstnvzfzay
    Unknown
-8. اخبار نیمروزی | یکشنبه ۲۹ آذر
+11. اخبار نیمروزی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/lkkarnjjsfce
    Unknown
-9. اخبار بامدادی | یکشنبه ۲۹ آذر
+12. اخبار بامدادی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/dzlzgua4yzvt
    Unknown
-10. اخبار شبانگاهی | یکشنبه ۲۹ آذر
+13. اخبار شبانگاهی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/cv09kcgjwx6b
    Unknown
-11. چشم‌انداز: نفس‌های آخر گروه‌های وابسته به سپاه در عراق
+14. چشم‌انداز: نفس‌های آخر گروه‌های وابسته به سپاه در عراق
    https://soundcloud.com/iranintl/oxjpnxyovfdv
    Unknown
-12. تیتراول با نیوشا صارمی: هشدار درباره احتمال حمله شیمیایی جمهوری اسلامی به واشینگتن
+15. تیتراول با نیوشا صارمی: هشدار درباره احتمال حمله شیمیایی جمهوری اسلامی به واشینگتن
    https://soundcloud.com/iranintl/yxidqu2khyas
    Unknown
-13. اخبار عصرگاهی | شنبه ۲۸ آذر
+16. اخبار عصرگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/y4vgmcjyfyxp
    Unknown
-14. اخبار نیم‌روزی | شنبه ۲۸ آذر
+17. اخبار نیم‌روزی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/7illgvfkmzpo
    Unknown
-15. اخبار بامدادی | شنبه ۲۸ آذر
+18. اخبار بامدادی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/nzrphxtu9xl0
    Unknown
-16. اخبار شبانگاهی | شنبه ۲۸ آذر
+19. اخبار شبانگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/xepi7j3dncps
    Unknown
-17. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
+20. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
    https://soundcloud.com/iranintl/6ca3hlt1idmw
    Unknown
-18. اخبار عصرگاهی | جمعه ۲۷ آذر
+21. اخبار عصرگاهی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/sntinztknjkh
    Unknown
-19. اخبار نیم‌روزی | جمعه ۲۷ آذر
+22. اخبار نیم‌روزی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/kdmb0zwobiph
    Unknown
-20. اخبار بامدادی | جمعه ۲۷ آذر
+23. اخبار بامدادی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/eggmx0ql7dgs
    Unknown
-21. اخبار شبانگاهی | جمعه ۲۷ آذر
+24. اخبار شبانگاهی | جمعه ۲۷ آذر
    https://soundcloud.com/iranintl/7vc2ggwgr9ih
    Unknown
-22. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه» | قسمت آخر
+25. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه» | قسمت آخر
    https://soundcloud.com/iranintl/ngy9qvvpdd8t
    Unknown
-23. ۲۴ با فرداد فرحزاد: یک هفته تا تصمیم آمریکا و اسرائیل درباره جمهوری‌اسلامی
+26. ۲۴ با فرداد فرحزاد: یک هفته تا تصمیم آمریکا و اسرائیل درباره جمهوری‌اسلامی
    https://soundcloud.com/iranintl/uownm6a33wcy
    Unknown
-24. اخبار عصرگاهی | پنج‌شنبه ۲۶ آذر
+27. اخبار عصرگاهی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/zfrqnpczlwce
    Unknown
-25. اخبار نیم‌روزی | پنج‌شنبه ۲۶ آذر
+28. اخبار نیم‌روزی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/recsyjrz1ajm
    Unknown
-26. اخبار بامدادی | پنجشنبه ۲۶ آذر
+29. اخبار بامدادی | پنجشنبه ۲۶ آذر
    https://soundcloud.com/iranintl/kft0qz7bk0tu
    Unknown
-27. اخبار شبانگاهی | پنج‌شنبه ۲۶ آذر
+30. اخبار شبانگاهی | پنج‌شنبه ۲۶ آذر
    https://soundcloud.com/iranintl/jtixgscffiy6
    Unknown
-28. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت سوم
+31. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت سوم
    https://soundcloud.com/iranintl/hd8bjm0hpjj8
    Unknown
-29. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از عملیات مشترک آمریکا و اسرائیل علیه جمهوری اسلامی
+32. ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از عملیات مشترک آمریکا و اسرائیل علیه جمهوری اسلامی
    https://soundcloud.com/iranintl/aublhdu4jlwg
    Unknown
-30. چشم‌انداز: رژیم مجتبی خامنه‌ای چگونه حکومتی خواهد بود؟!
+33. چشم‌انداز: رژیم مجتبی خامنه‌ای چگونه حکومتی خواهد بود؟!
    https://soundcloud.com/iranintl/em8ej5awuboj
    Unknown
-31. تیتراول با نیوشا صارمی: حمایت آیزنکوت ازحمله مشترک به ایران؛تهدید تهران به رویارویی مستقیم به آمریکا
+34. تیتراول با نیوشا صارمی: حمایت آیزنکوت ازحمله مشترک به ایران؛تهدید تهران به رویارویی مستقیم به آمریکا
    https://soundcloud.com/iranintl/ei8ggpvtyhvw
    Unknown
-32. اخبار عصرگاهی | چهارشنبه ۲۵ آذر
+35. اخبار عصرگاهی | چهارشنبه ۲۵ آذر
    https://soundcloud.com/iranintl/4qwdiactpcl0
    Unknown
-33. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت دوم
+36. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت دوم
    https://soundcloud.com/iranintl/kkkjzvfjqknk
    Unknown
-34. ۲۴ با فرداد فرحزاد: ترامپ: تکلیف جمهوری‌اسلامی را بعد از دیدار با آیزنکوت مشخص می‌کنم
+37. ۲۴ با فرداد فرحزاد: ترامپ: تکلیف جمهوری‌اسلامی را بعد از دیدار با آیزنکوت مشخص می‌کنم
    https://soundcloud.com/iranintl/yfyqhqtw3ios
    Unknown
-35. چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
+38. چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
    https://soundcloud.com/iranintl/zv65ss993cii
    Unknown
-36. تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
+39. تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
    https://soundcloud.com/iranintl/logyemzxmfna
    Unknown
-37. اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
+40. اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
    https://soundcloud.com/iranintl/iyxhasppim1e
    Unknown
-38. اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
-   https://soundcloud.com/iranintl/no2mptwv2aau
-   Unknown
-39. اخبار بامدادی | سه‌شنبه ۲۴ آذر
-   https://soundcloud.com/iranintl/uclursvs6ybz
-   Unknown
-40. برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
-   https://soundcloud.com/iranintl/ph4zcw459vm1
-   Unknown
 Titles:
+  [    ] اخبار بامدادی | سه‌شنبه ۱ دی
+  [MATCH] اخبار شبانگاهی | سه‌شنبه ۱ دی
+  [    ] ۲۴ با فرداد فرحزاد: کشته‌شدن دو فرمانده ارشد سپاه پاسداران در عراق
   [    ] تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
   [    ] اخبار عصرگاهی | دوشنبه ۳۰ آذر
   [    ] اخبار نیمروزی | دوشنبه ۳۰ آذر
@@ -753,9 +516,6 @@ Titles:
   [    ] چشم‌انداز: طرح‌های خطرناک حکومت ایران برای حمله پیش‌دستانه به آمریکا
   [    ] تیتراول با نیوشا صارمی: تاکید ترامپ بر همسویی آیزنکوت و نتانیاهو درباره جنگ ایران
   [    ] اخبار عصرگاهی | سه‌شنبه ۲۴ آذر
-  [    ] اخبار نیم‌روزی | سه‌شنبه ۲۴ آذر
-  [    ] اخبار بامدادی | سه‌شنبه ۲۴ آذر
-  [    ] برنامه با کامبیز حسینی | چهار شب تریبون آزاد در «برنامه»| قسمت اول
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/bbcpersian, keywords=['جام جهان\u200cنما']
 SoundCloud: https://soundcloud.com/bbcpersian
@@ -924,289 +684,124 @@ Titles:
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['نیم']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. پیشینه فال حافظ و جایگاه آن در آیین شب یلدا
-   https://www.youtube.com/watch?v=zlh6SjQIyAQ
-   2026-12-21T18:47:35+00:00
-2. جزیره قشم: تک‌نوازی هنگ‌ درام
-   https://www.youtube.com/shorts/jvGxejVe36E
-   2026-12-21T18:45:10+00:00
-3. گفت‌وگو با حمید رحمانیان، هنرمند و کارگردان ایرانی‌آمریکایی، در ویژه برنامه یلدا ۱۴۰۵
-   https://www.youtube.com/watch?v=kLa8UklhxkM
-   2026-12-21T18:30:39+00:00
-4. آیین شب یلدا
-   https://www.youtube.com/watch?v=Io17WxpXa5g
-   2026-12-21T18:30:27+00:00
-5. گیلان: لالایی
-   https://www.youtube.com/shorts/xf42LRB0uR4
-   2026-12-21T18:30:27+00:00
-6. بازتاب شعر، موسیقی و حافظه تاریخی ایرانیان در خیزش دی
-   https://www.youtube.com/watch?v=tfqQEYcB4qI
-   2026-12-21T18:28:14+00:00
-7. سیستان و بلوچستان: هم‌نوازی بنجو و دهلک
-   https://www.youtube.com/shorts/jauCqrfPXqc
-   2026-12-21T18:15:39+00:00
-8. گفت‌وگو با مسعود سالاری، نویسنده در ویژه برنامه یلدا ۱۴۰۵
-   https://www.youtube.com/watch?v=Q49W4NlK4_s
-   2026-12-21T18:11:55+00:00
-9. اردبیل: هم‌نوازی قوپوز و بالابان
-   https://www.youtube.com/shorts/y--3DZaVnVk
-   2026-12-21T18:00:22+00:00
-10. شب چله؛ میراث زنده ایران‌زمین
-   https://www.youtube.com/watch?v=Ef3cxNbXzG0
-   2026-12-21T17:45:23+00:00
-11. ویژه برنامه یلدا ۱۴۰۵؛ جای خالی عزیزان و با امید به آینده‌ای روشن
-   https://www.youtube.com/watch?v=33DWBw4YObQ
-   2026-12-21T17:39:48+00:00
-12. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
-   https://www.youtube.com/watch?v=hQzCAYUr-Eg
-   2026-12-21T17:35:35+00:00
-13. چهار نفر در حمله پهپادی به خودرویی در جاده بغداد به بصره کشته شدند
-   https://www.youtube.com/shorts/TJAGmtScQrk
-   2026-12-21T16:55:06+00:00
-14. گزارش روز با مجتبا پورمحسن: بازگشت اسرائیل به استراتژی هزاران زخم در ایران
-   https://www.youtube.com/watch?v=LxEokXHkOdQ
-   2026-12-21T16:46:36+00:00
-15. انفجار در پل کریمه پس از حمله موشکی اوکراین
-   https://www.youtube.com/shorts/F6y3BV4YJHc
-   2026-12-21T15:35:19+00:00
-Keyword matches:
-  [    ] پیشینه فال حافظ و جایگاه آن در آیین شب یلدا
-  [    ] جزیره قشم: تک‌نوازی هنگ‌ درام
-  [    ] گفت‌وگو با حمید رحمانیان، هنرمند و کارگردان ایرانی‌آمریکایی، در ویژه برنامه یلدا ۱۴۰۵
-  [    ] آیین شب یلدا
-  [    ] گیلان: لالایی
-  [    ] بازتاب شعر، موسیقی و حافظه تاریخی ایرانیان در خیزش دی
-  [    ] سیستان و بلوچستان: هم‌نوازی بنجو و دهلک
-  [    ] گفت‌وگو با مسعود سالاری، نویسنده در ویژه برنامه یلدا ۱۴۰۵
-  [    ] اردبیل: هم‌نوازی قوپوز و بالابان
-  [    ] شب چله؛ میراث زنده ایران‌زمین
-  [    ] ویژه برنامه یلدا ۱۴۰۵؛ جای خالی عزیزان و با امید به آینده‌ای روشن
-  [    ] تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
-  [    ] چهار نفر در حمله پهپادی به خودرویی در جاده بغداد به بصره کشته شدند
-  [    ] گزارش روز با مجتبا پورمحسن: بازگشت اسرائیل به استراتژی هزاران زخم در ایران
-  [    ] انفجار در پل کریمه پس از حمله موشکی اوکراین
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['عصر']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. پیشینه فال حافظ و جایگاه آن در آیین شب یلدا
-   https://www.youtube.com/watch?v=zlh6SjQIyAQ
-   2026-12-21T18:47:35+00:00
-2. جزیره قشم: تک‌نوازی هنگ‌ درام
-   https://www.youtube.com/shorts/jvGxejVe36E
-   2026-12-21T18:45:10+00:00
-3. گفت‌وگو با حمید رحمانیان، هنرمند و کارگردان ایرانی‌آمریکایی، در ویژه برنامه یلدا ۱۴۰۵
-   https://www.youtube.com/watch?v=kLa8UklhxkM
-   2026-12-21T18:30:39+00:00
-4. آیین شب یلدا
-   https://www.youtube.com/watch?v=Io17WxpXa5g
-   2026-12-21T18:30:27+00:00
-5. گیلان: لالایی
-   https://www.youtube.com/shorts/xf42LRB0uR4
-   2026-12-21T18:30:27+00:00
-6. بازتاب شعر، موسیقی و حافظه تاریخی ایرانیان در خیزش دی
-   https://www.youtube.com/watch?v=tfqQEYcB4qI
-   2026-12-21T18:28:14+00:00
-7. سیستان و بلوچستان: هم‌نوازی بنجو و دهلک
-   https://www.youtube.com/shorts/jauCqrfPXqc
-   2026-12-21T18:15:39+00:00
-8. گفت‌وگو با مسعود سالاری، نویسنده در ویژه برنامه یلدا ۱۴۰۵
-   https://www.youtube.com/watch?v=Q49W4NlK4_s
-   2026-12-21T18:11:55+00:00
-9. اردبیل: هم‌نوازی قوپوز و بالابان
-   https://www.youtube.com/shorts/y--3DZaVnVk
-   2026-12-21T18:00:22+00:00
-10. شب چله؛ میراث زنده ایران‌زمین
-   https://www.youtube.com/watch?v=Ef3cxNbXzG0
-   2026-12-21T17:45:23+00:00
-11. ویژه برنامه یلدا ۱۴۰۵؛ جای خالی عزیزان و با امید به آینده‌ای روشن
-   https://www.youtube.com/watch?v=33DWBw4YObQ
-   2026-12-21T17:39:48+00:00
-12. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
-   https://www.youtube.com/watch?v=hQzCAYUr-Eg
-   2026-12-21T17:35:35+00:00
-13. چهار نفر در حمله پهپادی به خودرویی در جاده بغداد به بصره کشته شدند
-   https://www.youtube.com/shorts/TJAGmtScQrk
-   2026-12-21T16:55:06+00:00
-14. گزارش روز با مجتبا پورمحسن: بازگشت اسرائیل به استراتژی هزاران زخم در ایران
-   https://www.youtube.com/watch?v=LxEokXHkOdQ
-   2026-12-21T16:46:36+00:00
-15. انفجار در پل کریمه پس از حمله موشکی اوکراین
-   https://www.youtube.com/shorts/F6y3BV4YJHc
-   2026-12-21T15:35:19+00:00
-Keyword matches:
-  [    ] پیشینه فال حافظ و جایگاه آن در آیین شب یلدا
-  [    ] جزیره قشم: تک‌نوازی هنگ‌ درام
-  [    ] گفت‌وگو با حمید رحمانیان، هنرمند و کارگردان ایرانی‌آمریکایی، در ویژه برنامه یلدا ۱۴۰۵
-  [    ] آیین شب یلدا
-  [    ] گیلان: لالایی
-  [    ] بازتاب شعر، موسیقی و حافظه تاریخی ایرانیان در خیزش دی
-  [    ] سیستان و بلوچستان: هم‌نوازی بنجو و دهلک
-  [    ] گفت‌وگو با مسعود سالاری، نویسنده در ویژه برنامه یلدا ۱۴۰۵
-  [    ] اردبیل: هم‌نوازی قوپوز و بالابان
-  [    ] شب چله؛ میراث زنده ایران‌زمین
-  [    ] ویژه برنامه یلدا ۱۴۰۵؛ جای خالی عزیزان و با امید به آینده‌ای روشن
-  [    ] تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
-  [    ] چهار نفر در حمله پهپادی به خودرویی در جاده بغداد به بصره کشته شدند
-  [    ] گزارش روز با مجتبا پورمحسن: بازگشت اسرائیل به استراتژی هزاران زخم در ایران
-  [    ] انفجار در پل کریمه پس از حمله موشکی اوکراین
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 Building channel_catalog.md
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
 Found 15 videos in feed
 1. نتانیاهو: قرار بود به ایران حمله کنیم آیزنکوت جلویش را گرفت - ۶۰ دقیقه دوشنبه ۳۰ آذر
    https://www.youtube.com/watch?v=r1wN0z_OFIE
-   2026-12-21T18:00:00+00:00
-2. کنسرت «هزاردستان»؛ سیمین غانم، سارا نائینی و وحید تاج
+   2026-12-21T19:32:49+00:00
+2. رویارویی نظامی یا بازگشت به جنگ پنهان؟ ایهود اولمرت، نخست‌وزیر پیشین اسرائیل
+   https://www.youtube.com/watch?v=UalroaIENyU
+   2026-12-21T19:23:48+00:00
+3. مستند تحقیقی حکم آخر، «شکنجه» برای اعتراف و اعدام
+   https://www.youtube.com/watch?v=DiMfEPVWTOs
+   2026-12-21T19:00:21+00:00
+4. کنسرت «هزاردستان»؛ سیمین غانم، سارا نائینی و وحید تاج
    https://www.youtube.com/watch?v=jLaPwKOgA70
    2026-12-21T17:36:15+00:00
-3. یلدا، جشن زندگی در روزگار سوگ - برنامه رادیویی جام جهان‌نما - دوشنبه ۳۰ آذر ۱۴۰۵
+5. یلدا، جشن زندگی در روزگار سوگ - برنامه رادیویی جام جهان‌نما - دوشنبه ۳۰ آذر ۱۴۰۵
    https://www.youtube.com/watch?v=SdX5DtPVseo
    2026-12-21T17:02:47+00:00
-4. بابک مرادی‌فر، زندانی سیاسی: در آستانه شب یلدا، امید خود را به پیروزی از دست نداده‌ایم
+6. بابک مرادی‌فر، زندانی سیاسی: در آستانه شب یلدا، امید خود را به پیروزی از دست نداده‌ایم
    https://www.youtube.com/shorts/ZhZBo2TmqDc
    2026-12-21T15:02:57+00:00
-5. اخبار ساعت شش عصر
+7. اخبار ساعت شش عصر
    https://www.youtube.com/watch?v=UKq_lAMKI9s
    2026-12-21T15:00:19+00:00
-6. دونات، گربه ناشنوا، صاحب بلندترین میوی جهان شد
+8. دونات، گربه ناشنوا، صاحب بلندترین میوی جهان شد
    https://www.youtube.com/shorts/cdYF5WdSM9M
    2026-12-21T13:44:41+00:00
-7. فرار دو زندانی با استفاده از ملحفه در بلژیک
+9. فرار دو زندانی با استفاده از ملحفه در بلژیک
    https://www.youtube.com/shorts/7shP35Z1sJc
    2026-12-21T13:40:56+00:00
-8. وزیر نفت جدید ایران؛ وعده افزایش تولید، بدون تضمین صادرات - ۶۰ دقیقه یکشنبه ۲۹ آذر
+10. وزیر نفت جدید ایران؛ وعده افزایش تولید، بدون تضمین صادرات - ۶۰ دقیقه یکشنبه ۲۹ آذر
    https://www.youtube.com/watch?v=IAghqfdwFqs
    2026-12-20T19:30:54+00:00
-9. ابهام درباره «حادثه امنیتی» انفجار دو خودرو در حومه تهران؛ جام جهان‌نما ۲۹ آذر ۱۴۰۵
+11. ابهام درباره «حادثه امنیتی» انفجار دو خودرو در حومه تهران؛ جام جهان‌نما ۲۹ آذر ۱۴۰۵
    https://www.youtube.com/watch?v=3F8IWJp8RQA
    2026-12-20T18:09:56+00:00
-10. به‌روز؛ ترسیم زندگی
+12. به‌روز؛ ترسیم زندگی
    https://www.youtube.com/watch?v=keywMpzTodo
    2026-12-20T17:00:30+00:00
-11. ⠀سرخط خبرها، یکشنبه ۲۹ آذر ۱۴۰۵
+13. ⠀سرخط خبرها، یکشنبه ۲۹ آذر ۱۴۰۵
    https://www.youtube.com/shorts/0qgxT1yOJD0
    2026-12-20T16:37:07+00:00
-12. پادکست هوش مصنوعی: رقابت چین و آمریکا سر هوشواره به نفع کیست؟
+14. پادکست هوش مصنوعی: رقابت چین و آمریکا سر هوشواره به نفع کیست؟
    https://www.youtube.com/watch?v=1QmXkUTj-fg
    2026-12-20T16:00:37+00:00
-13. باران ۶ ساله از هرات در سایه ممنوعیت از تحصیل: می‌خواهم اولین خبرنگار کودک افغان باشم
+15. باران ۶ ساله از هرات در سایه ممنوعیت از تحصیل: می‌خواهم اولین خبرنگار کودک افغان باشم
    https://www.youtube.com/shorts/vHCUiW9AscU
    2026-12-20T15:05:04+00:00
-14. اخبار ساعت شش عصر یکشنبه ۲۹ آذر؛ رای اعتماد مجلس ایران به حمید بورد، وزیر پیشنهادی نفت
-   https://www.youtube.com/watch?v=bl_qqeV_zSk
-   2026-12-20T15:00:17+00:00
-15. بررسی اظهارات ایران؛ مین در تنگه هرمز و عبور کشتی‌ها
-   https://www.youtube.com/watch?v=-YuU6TCuLBQ
-   2026-12-20T15:00:14+00:00
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. پیشینه فال حافظ و جایگاه آن در آیین شب یلدا
-   https://www.youtube.com/watch?v=zlh6SjQIyAQ
-   2026-12-21T18:47:35+00:00
-2. جزیره قشم: تک‌نوازی هنگ‌ درام
-   https://www.youtube.com/shorts/jvGxejVe36E
-   2026-12-21T18:45:10+00:00
-3. گفت‌وگو با حمید رحمانیان، هنرمند و کارگردان ایرانی‌آمریکایی، در ویژه برنامه یلدا ۱۴۰۵
-   https://www.youtube.com/watch?v=kLa8UklhxkM
-   2026-12-21T18:30:39+00:00
-4. آیین شب یلدا
-   https://www.youtube.com/watch?v=Io17WxpXa5g
-   2026-12-21T18:30:27+00:00
-5. گیلان: لالایی
-   https://www.youtube.com/shorts/xf42LRB0uR4
-   2026-12-21T18:30:27+00:00
-6. بازتاب شعر، موسیقی و حافظه تاریخی ایرانیان در خیزش دی
-   https://www.youtube.com/watch?v=tfqQEYcB4qI
-   2026-12-21T18:28:14+00:00
-7. سیستان و بلوچستان: هم‌نوازی بنجو و دهلک
-   https://www.youtube.com/shorts/jauCqrfPXqc
-   2026-12-21T18:15:39+00:00
-8. گفت‌وگو با مسعود سالاری، نویسنده در ویژه برنامه یلدا ۱۴۰۵
-   https://www.youtube.com/watch?v=Q49W4NlK4_s
-   2026-12-21T18:11:55+00:00
-9. اردبیل: هم‌نوازی قوپوز و بالابان
-   https://www.youtube.com/shorts/y--3DZaVnVk
-   2026-12-21T18:00:22+00:00
-10. شب چله؛ میراث زنده ایران‌زمین
-   https://www.youtube.com/watch?v=Ef3cxNbXzG0
-   2026-12-21T17:45:23+00:00
-11. ویژه برنامه یلدا ۱۴۰۵؛ جای خالی عزیزان و با امید به آینده‌ای روشن
-   https://www.youtube.com/watch?v=33DWBw4YObQ
-   2026-12-21T17:39:48+00:00
-12. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
-   https://www.youtube.com/watch?v=hQzCAYUr-Eg
-   2026-12-21T17:35:35+00:00
-13. چهار نفر در حمله پهپادی به خودرویی در جاده بغداد به بصره کشته شدند
-   https://www.youtube.com/shorts/TJAGmtScQrk
-   2026-12-21T16:55:06+00:00
-14. گزارش روز با مجتبا پورمحسن: بازگشت اسرائیل به استراتژی هزاران زخم در ایران
-   https://www.youtube.com/watch?v=LxEokXHkOdQ
-   2026-12-21T16:46:36+00:00
-15. انفجار در پل کریمه پس از حمله موشکی اوکراین
-   https://www.youtube.com/shorts/F6y3BV4YJHc
-   2026-12-21T15:35:19+00:00
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
+1. اخبار بامدادی | سه‌شنبه ۱ دی
+   https://soundcloud.com/iranintl/sv0xttu1r5jc
+   Unknown
+2. اخبار شبانگاهی | سه‌شنبه ۱ دی
+   https://soundcloud.com/iranintl/ezeld5iglory
+   Unknown
+3. ۲۴ با فرداد فرحزاد: کشته‌شدن دو فرمانده ارشد سپاه پاسداران در عراق
+   https://soundcloud.com/iranintl/9zpwotir1ino
+   Unknown
+4. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
    https://soundcloud.com/iranintl/fllaempfkxz8
    Unknown
-2. اخبار عصرگاهی | دوشنبه ۳۰ آذر
+5. اخبار عصرگاهی | دوشنبه ۳۰ آذر
    https://soundcloud.com/iranintl/hx524ntbcui4
    Unknown
-3. اخبار نیمروزی | دوشنبه ۳۰ آذر
+6. اخبار نیمروزی | دوشنبه ۳۰ آذر
    https://soundcloud.com/iranintl/utnszn3cswmx
    Unknown
-4. اخبار بامدادی | دوشنبه ۳۰ آذر
+7. اخبار بامدادی | دوشنبه ۳۰ آذر
    https://soundcloud.com/iranintl/ehf1280gfdwr
    Unknown
-5. چشم‌انداز: آیا ترور صفادشت، کار موساد و اسرائیل است؟
+8. چشم‌انداز: آیا ترور صفادشت، کار موساد و اسرائیل است؟
    https://soundcloud.com/iranintl/uwqwh0aremjy
    Unknown
-6. تیتراول با نیوشا صارمی: کشته شدن دو نفر در «ترور هدفمند» در غرب تهران؛ رد پای اسرائیل؟
+9. تیتراول با نیوشا صارمی: کشته شدن دو نفر در «ترور هدفمند» در غرب تهران؛ رد پای اسرائیل؟
    https://soundcloud.com/iranintl/vmwkefjhd1q3
    Unknown
-7. اخبار عصرگاهی | یکشنبه ۲۹ آذر
+10. اخبار عصرگاهی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/eesstnvzfzay
    Unknown
-8. اخبار نیمروزی | یکشنبه ۲۹ آذر
+11. اخبار نیمروزی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/lkkarnjjsfce
    Unknown
-9. اخبار بامدادی | یکشنبه ۲۹ آذر
+12. اخبار بامدادی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/dzlzgua4yzvt
    Unknown
-10. اخبار شبانگاهی | یکشنبه ۲۹ آذر
+13. اخبار شبانگاهی | یکشنبه ۲۹ آذر
    https://soundcloud.com/iranintl/cv09kcgjwx6b
    Unknown
-11. چشم‌انداز: نفس‌های آخر گروه‌های وابسته به سپاه در عراق
+14. چشم‌انداز: نفس‌های آخر گروه‌های وابسته به سپاه در عراق
    https://soundcloud.com/iranintl/oxjpnxyovfdv
    Unknown
-12. تیتراول با نیوشا صارمی: هشدار درباره احتمال حمله شیمیایی جمهوری اسلامی به واشینگتن
+15. تیتراول با نیوشا صارمی: هشدار درباره احتمال حمله شیمیایی جمهوری اسلامی به واشینگتن
    https://soundcloud.com/iranintl/yxidqu2khyas
    Unknown
-13. اخبار عصرگاهی | شنبه ۲۸ آذر
+16. اخبار عصرگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/y4vgmcjyfyxp
    Unknown
-14. اخبار نیم‌روزی | شنبه ۲۸ آذر
+17. اخبار نیم‌روزی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/7illgvfkmzpo
    Unknown
-15. اخبار بامدادی | شنبه ۲۸ آذر
+18. اخبار بامدادی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/nzrphxtu9xl0
    Unknown
-16. اخبار شبانگاهی | شنبه ۲۸ آذر
+19. اخبار شبانگاهی | شنبه ۲۸ آذر
    https://soundcloud.com/iranintl/xepi7j3dncps
    Unknown
-17. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
+20. ۲۴ با فرداد فرحزاد: بررسی فوریت جنگ با جمهوری‌اسلامی پیش از سفر آيزنکوت به آمریکا
    https://soundcloud.com/iranintl/6ca3hlt1idmw
-   Unknown
-18. اخبار عصرگاهی | جمعه ۲۷ آذر
-   https://soundcloud.com/iranintl/sntinztknjkh
-   Unknown
-19. اخبار نیم‌روزی | جمعه ۲۷ آذر
-   https://soundcloud.com/iranintl/kdmb0zwobiph
-   Unknown
-20. اخبار بامدادی | جمعه ۲۷ آذر
-   https://soundcloud.com/iranintl/eggmx0ql7dgs
    Unknown
 SoundCloud: https://soundcloud.com/bbcpersian
 Found 80 tracks
@@ -1271,5 +866,5 @@ Found 80 tracks
    https://soundcloud.com/bbcpersian/lzpkwns83spg
    Unknown
 Saved: data/channel_catalog.md
-Saved: data/catalog_index.json (70 items)
+Saved: data/catalog_index.json (55 items)
 ✅ Catalog Issue updated: #4 → https://github.com/alipoorkaramali/youtube-news-watcher/issues/4
