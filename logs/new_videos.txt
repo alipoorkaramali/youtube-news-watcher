@@ -3,3 +3,5 @@
 2026-12-23T11:30:56.026675+00:00 | youtube | اخبار نیمروزی | چهارشنبه ۲ دی | 18 minutes ago | https://www.youtube.com/watch?v=cKeox0-_y8w
 2026-12-23T12:30:57.222897+00:00 | soundcloud | اخبار نیمروزی | چهارشنبه ۲ دی | 0 minutes ago | SKIP_DEDUP(youtube) | https://soundcloud.com/iranintl/wyw0phtl0ll2
 2026-12-23T15:15:46.331689+00:00 | youtube | اخبار ساعت شش عصر- ۲ دی ۱۴۰۵- تنش ایران و آمریکا | 15 minutes ago | https://www.youtube.com/watch?v=ZU5_UK7CQz4
+2026-12-23T15:30:54.756225+00:00 | soundcloud | اخبار شبانگاهی | چهارشنبه ۲ دی | 0 minutes ago | https://soundcloud.com/iranintl/xgdbrpghgypq
+2026-12-23T15:30:55.175662+00:00 | youtube | اخبار عصرگاهی | چهارشنبه ۲ دی | 12 minutes ago | https://www.youtube.com/watch?v=Or_42iURY_0
