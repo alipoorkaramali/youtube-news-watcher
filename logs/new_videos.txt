@@ -3,3 +3,5 @@
 2026-12-24T11:30:57.935984+00:00 | soundcloud | اخبار نیمروزی | پنج‌شنبه ۳ دی | 0 minutes ago | https://soundcloud.com/iranintl/dzts5yybtlkt
 2026-12-24T11:30:58.747418+00:00 | youtube | اخبار نیمروزی | پنج‌شنبه ۳ دی | 32 minutes ago | SKIP_DEDUP(soundcloud) | https://www.youtube.com/watch?v=krcypqsLswk
 2026-12-24T15:15:41.530626+00:00 | youtube | اخبار ساعت شش عصر | 15 minutes ago | https://www.youtube.com/watch?v=6TdbJaLjrDY
+2026-12-24T15:30:59.374431+00:00 | soundcloud | اخبار شبانگاهی | پنج‌شنبه ۳ دی | 0 minutes ago | https://soundcloud.com/iranintl/melqr7bn1myp
+2026-12-24T15:30:59.830546+00:00 | youtube | اخبار عصرگاهی | پنج‌شنبه ۳ دی | 27 minutes ago | https://www.youtube.com/watch?v=fAMPEwaGOg4
