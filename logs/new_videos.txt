@@ -2,3 +2,5 @@
 2026-12-26T06:30:52.704481+00:00 | soundcloud | اخبار بامدادی | شنبه ۵ دی | 0 minutes ago | SKIP_DEDUP(youtube) | https://soundcloud.com/iranintl/k3ozjyjranoo
 2026-12-26T11:30:54.649940+00:00 | youtube | اخبار نیم‌روزی | شنبه ۵ دی | 34 minutes ago | https://www.youtube.com/watch?v=lhqo6pRLUz8
 2026-12-26T15:15:41.151235+00:00 | youtube | اخبار ساعت شش عصر- ۵ دی ۱۴۰۵- بالا گرفتن تنش در عراق | 14 minutes ago | https://www.youtube.com/watch?v=-3maXlHJbNo
+2026-12-26T15:45:53.783305+00:00 | soundcloud | اخبار شبانگاهی | شنبه ۵ دی | 0 minutes ago | https://soundcloud.com/iranintl/lqapur5xys7z
+2026-12-26T15:45:54.114056+00:00 | youtube | اخبار عصرگاهی | شنبه ۵ دی | 48 minutes ago | https://www.youtube.com/watch?v=9VurEL_l4-0
