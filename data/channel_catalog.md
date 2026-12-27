@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-27T11:01:00.339454+00:00
-Generated (Iran): 2026-12-27T14:31:00.339468+00:00
+Generated (UTC):  2026-12-27T15:01:03.703026+00:00
+Generated (Iran): 2026-12-27T18:31:03.703043+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-27 10:08:17]
+    1. [2026-12-27 14:00:00]
+       اخبار ساعت شش عصر
+       https://www.youtube.com/watch?v=-DYJ1cxi9zI
+
+    2. [2026-12-27 13:55:09]
+       تصاویر از ناو آمریکا در نزدیکی ساحل کوبا همزمان با گمانه‌زنی درباره اقدام نظامی واشنگتن
+       https://www.youtube.com/shorts/PbGeqbndBfY
+
+    3. [2026-12-27 12:49:27]
+       تصاویر دوربین مدار بسته از رانش زمین در اندونزی
+       https://www.youtube.com/shorts/SWayZ9qfcY8
+
+    4. [2026-12-27 10:08:17]
        ۱۲۰ زخمی در درگیری میان پلیس و معترضان در اسرائیل
        https://www.youtube.com/shorts/xhjJzbBhiyY
 
-    2. [2026-12-26 19:32:02]
+    5. [2026-12-26 19:32:02]
        بغداد تا بیروت؛ حکومت ایران در برابر چالش حفظ نفوذ منطقه‌ای - ۶۰ دقیقه شنبه ۵ دی
        https://www.youtube.com/watch?v=d7BQJCvL2ys
 
-    3. [2026-12-26 18:19:17]
+    6. [2026-12-26 18:19:17]
        اعلام آماده‌باش در عراق
        https://www.youtube.com/shorts/sbJBXfk51z8
 
-    4. [2026-12-26 17:51:46]
+    7. [2026-12-26 17:51:46]
        حزب‌الله بار دیگر راه‌های منتهی به فرودگاه بیروت را مسدود کرد
        https://www.youtube.com/shorts/l7pZVPMw5Xw
 
-    5. [2026-12-26 17:39:19]
+    8. [2026-12-26 17:39:19]
        صف کپسول گاز در یخبندان سیستان و بلوچستان
        https://www.youtube.com/shorts/C8OkeoeqQwk
 
-    6. [2026-12-26 17:02:42]
+    9. [2026-12-26 17:02:42]
        بحران و ناآرامی در عراق ادامه جنگ ایران است؟ راه‌حل خروج از بحران چیست؟ جام جهان‌نما شنبه ۵ دی ۱۴۰۵
        https://www.youtube.com/watch?v=edDlzSGqpqo
 
-    7. [2026-12-26 16:07:04]
+    10. [2026-12-26 16:07:04]
        ممانعت از ورود خانواده‌ها  به خاوران
        https://www.youtube.com/shorts/xmEXvs0Ue9w
 
-    8. [2026-12-26 15:23:16]
+    11. [2026-12-26 15:23:16]
        استقبال از فراخوان کاشت بلوط در دامنه‌های زاگرس
        https://www.youtube.com/shorts/sn6AU_n6eFc
 
-    9. [2026-12-26 15:15:51]
+    12. [2026-12-26 15:15:51]
        املت هم لوکس شد
        https://www.youtube.com/shorts/F4Nttb8lm0c
 
-    10. [2026-12-26 15:00:48]
+    13. [2026-12-26 15:00:48]
        اخبار ساعت شش عصر- ۵ دی ۱۴۰۵- بالا گرفتن تنش در عراق
        https://www.youtube.com/watch?v=-3maXlHJbNo
 
-    11. [2026-12-26 10:57:17]
+    14. [2026-12-26 10:57:17]
        بارش برف در چله تابستان استرالیا
        https://www.youtube.com/shorts/3yIyv9PuuzY
 
-    12. [2026-12-26 10:39:43]
+    15. [2026-12-26 10:39:43]
        فیل‌هایی که در تایلند به جای بابانوئل هدیه می‌دهند
        https://www.youtube.com/shorts/HIC7RKeUd8Y
-
-    13. [2026-12-25 19:30:11]
-       به‌روز؛ رها در آب‌های جهان
-       https://www.youtube.com/watch?v=JjlqyNUhU00
-
-    14. [2026-12-25 18:30:36]
-       فیلم کامل «این مرد نیچه نیست»؛ درباره عبدالعلی دستغیب
-       https://www.youtube.com/watch?v=DunCZrN307o
-
-    15. [2026-12-25 17:02:41]
-       بحران در سیاست داخلی عراق؛ ایران چه نقشی دارد؟ جام جهان‌نما جمعه ۴ دی ۱۴۰۵
-       https://www.youtube.com/watch?v=tc6sPHzerow
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-27 10:57:42]
+    16. [2026-12-27 14:32:53]
+       حملات پهپادی روسیه، هزاران خانه در کی‌یف را بدون گرمایش گذاشت
+       https://www.youtube.com/watch?v=SHTNOI0nlCo
+
+    17. [2026-12-27 14:25:30]
+       منشه امیر: دولت اسرائیل تغییر کرده، اما سیاست آن تغییر نکرده است
+       https://www.youtube.com/watch?v=gNrD0C9fXjY
+
+    18. [2026-12-27 14:00:13]
+       آیزنکوت بر تداوم عملیات علیه حزب‌الله و حماس تاکید کرد
+       https://www.youtube.com/watch?v=TnSMseE3ymc
+
+    19. [2026-12-27 13:18:38]
+       تشدید تنش‌های سیاسی و ناآرامی‌ها در پی اعلام بازگشت شیخ حسینه به بنگلادش
+       https://www.youtube.com/watch?v=13l2iEOJwW8
+
+    20. [2026-12-27 13:16:50]
+       روح‌الله رحیم‌پور: جمهوری اسلامی همچنان سیاست ابهام هسته‌ای را دنبال می‌کند
+       https://www.youtube.com/watch?v=LyYKgFKNYvM
+
+    21. [2026-12-27 13:15:56]
+       ترکیه ۱۸ اثر تاریخی متعلق به ایران را بازگرداند
+       https://www.youtube.com/watch?v=lH5J5-MW_LA
+
+    22. [2026-12-27 13:06:31]
+       گزارش دانش‌آموزان از بازگشایی مدارس در کلاس‌های سرد
+       https://www.youtube.com/watch?v=HxxHyIRNbCU
+
+    23. [2026-12-27 12:08:57]
+       شخصیت‌های محبوب کارتونی در رژه بادکنک‌های غول‌پیکر هنگ‌کنگ
+       https://www.youtube.com/shorts/lYVPFWOxg2I
+
+    24. [2026-12-27 11:30:56]
+       مروری بر روزنامه‌های ایران یک‌شنبه ۶ دی
+       https://www.youtube.com/watch?v=yivdpbyuOBg
+
+    25. [2026-12-27 11:24:18]
+       شنای سنتی کریسمس در آب سرد دریاچه‌ای در برلین
+       https://www.youtube.com/shorts/ZNUSOtrozQE
+
+    26. [2026-12-27 11:18:18]
+       آسیه امینی: جمهوری اسلامی فضاهای شهری را به سنگرهای نظامی تبدیل کرده است
+       https://www.youtube.com/watch?v=N2XwiCsiRGI
+
+    27. [2026-12-27 10:57:42]
        اخبار نیم‌روزی | یکشنبه ۶ دی
        https://www.youtube.com/watch?v=XiQVuUSd1k8
 
-    17. [2026-12-27 10:47:42]
+    28. [2026-12-27 10:47:42]
        عطا حسینیان: بودجه ۱۴۰۶ متکی به استقراض، خلق پول و تورم سنگین است
        https://www.youtube.com/watch?v=hh1JsxmgD4U
 
-    18. [2026-12-27 10:23:31]
+    29. [2026-12-27 10:23:31]
        سخنگوی ارشد نیروهای مسلح: تفاوت موشک‌سازی ما با دشمن در هدف و آرمان آن است
        https://www.youtube.com/shorts/Q47ePWooon8
 
-    19. [2026-12-27 10:21:30]
+    30. [2026-12-27 10:21:30]
        آرش آزرمی: دولت در شرایط رکود سنگین اقتصادی به دنبال افزایش درآمدهای مالیاتی است
        https://www.youtube.com/watch?v=pV-OibiFhEQ
-
-    20. [2026-12-27 09:50:14]
-       رییس سازمان انرژی اتمی: بازرسی‌های آژانس از تاسیسات هسته‌ای فعلا متوقف می‌ماند
-       https://www.youtube.com/shorts/jxeBws9fZV4
-
-    21. [2026-12-27 09:21:07]
-       ورود موشک روسی به حریم هوایی فنلاند؛ احتمال افزایش تنش میان روسیه و اروپا
-       https://www.youtube.com/watch?v=hc-uJq4W8nI
-
-    22. [2026-12-27 09:16:33]
-       محمدجواد اکبرین: دولت عراق در مهار کتائب حزب‌الله به موفقیت رسیده است
-       https://www.youtube.com/watch?v=l3yJErXvmTY
-
-    23. [2026-12-27 09:02:42]
-       اشکان نظام‌آبادی: بودجه ۱۴۰۶ رسما از تورم برای تامین مالی دولت استفاده می‌کند
-       https://www.youtube.com/watch?v=UuX8z3k6DLI
-
-    24. [2026-12-27 08:49:58]
-       عربستان سعودی از حمله به چهار کشتی مرتبط با حوثی‌ها خبر داد
-       https://www.youtube.com/shorts/LN4c0XNrlyw
-
-    25. [2026-12-27 08:15:18]
-       آتش‌سوزی در مغازه‌های ترقه و مواد آتش‌بازی در فیلیپین
-       https://www.youtube.com/shorts/bkbogfzkXS8
-
-    26. [2026-12-27 07:48:28]
-       کشته شدن دو فرمانده ارشد حزب‌الله و حماس در حملات اسرائیل
-       https://www.youtube.com/watch?v=RiBWlItRcDQ
-
-    27. [2026-12-27 07:01:50]
-       ترکیه حملات حوثی‌ها به عربستان سعودی را محکوم کرد
-       https://www.youtube.com/watch?v=s82AIIvFtjI
-
-    28. [2026-12-27 06:52:31]
-       فرزین کرباسی: جمهوری اسلامی در تنش‌های عراق نقش پررنگی دارد
-       https://www.youtube.com/watch?v=bFCthu4PaYk
-
-    29. [2026-12-27 05:05:10]
-       شیوع ابولا در کنگو؛ حملات مسلحانه روند درمان را مختل کرده است
-       https://www.youtube.com/watch?v=FDUftORhhYY
-
-    30. [2026-12-27 05:00:04]
-       روایت اعتراضات دی‌ماه؛ صداهایی که در یادها می‌ماند.
-       https://www.youtube.com/shorts/ctwylG45zsQ
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار نیم‌روزی | یکشنبه ۶ دی
+       https://soundcloud.com/iranintl/a7ludshb49h5
+
+    32. [Unknown]
        اخبار بامدادی | یکشنبه ۶ دی
        https://soundcloud.com/iranintl/tkwgkwloraej
 
-    32. [Unknown]
+    33. [Unknown]
        اخبار شبانگاهی | یکشنبه ۶ دی
        https://soundcloud.com/iranintl/u8ctdmylykbm
 
-    33. [Unknown]
+    34. [Unknown]
        سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
        https://soundcloud.com/iranintl/vqqeuoyapgbw
 
-    34. [Unknown]
+    35. [Unknown]
        چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
        https://soundcloud.com/iranintl/m2tppcyhw6it
 
-    35. [Unknown]
+    36. [Unknown]
        تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
        https://soundcloud.com/iranintl/jx16w8a3n3dn
 
-    36. [Unknown]
+    37. [Unknown]
        اخبار عصرگاهی | شنبه ۵ دی
        https://soundcloud.com/iranintl/9fo0gtatap88
 
-    37. [Unknown]
+    38. [Unknown]
        اخبار نیم‌روزی | شنبه ۵ دی
        https://soundcloud.com/iranintl/5iotscczslsd
 
-    38. [Unknown]
+    39. [Unknown]
        اخبار بامدادی | شنبه ۵ دی
        https://soundcloud.com/iranintl/k3ozjyjranoo
 
-    39. [Unknown]
+    40. [Unknown]
        اخبار شبانگاهی | شنبه ۵ دی
        https://soundcloud.com/iranintl/lqapur5xys7z
 
-    40. [Unknown]
+    41. [Unknown]
        ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
        https://soundcloud.com/iranintl/noyimvufiupa
 
-    41. [Unknown]
+    42. [Unknown]
        اخبار عصرگاهی | جمعه ۴ دی
        https://soundcloud.com/iranintl/hbaolthk7isu
 
-    42. [Unknown]
+    43. [Unknown]
        اخبار نیمروزی | جمعه ۴ دی
        https://soundcloud.com/iranintl/6vv83rwjdnxl
 
-    43. [Unknown]
+    44. [Unknown]
        اخبار بامدادی | جمعه ۴ دی
        https://soundcloud.com/iranintl/f9crdzp1s3yj
 
-    44. [Unknown]
+    45. [Unknown]
        اخبار شبانگاهی | جمعه ۴ دی
        https://soundcloud.com/iranintl/xktbi8a89tkg
 
-    45. [Unknown]
+    46. [Unknown]
        ۲۴ با فرداد فرحزاد: تاکید آیزنکوت بر ادامه جنگ
        https://soundcloud.com/iranintl/kcojozpvjhde
 
-    46. [Unknown]
+    47. [Unknown]
        دومینو: کمبود منابع انرژی در سراسر ایران
        https://soundcloud.com/iranintl/kvwnrms8pdjn
 
-    47. [Unknown]
+    48. [Unknown]
        اخبار عصرگاهی | پنج‌شنبه ۳ دی
        https://soundcloud.com/iranintl/bkkvf81ukb0e
 
-    48. [Unknown]
+    49. [Unknown]
        اخبار نیمروزی | پنج‌شنبه ۳ دی
        https://soundcloud.com/iranintl/dzts5yybtlkt
 
-    49. [Unknown]
+    50. [Unknown]
        اخبار بامدادی | پنج‌شنبه ۳ دی
        https://soundcloud.com/iranintl/e1lk7qafbc8a
-
-    50. [Unknown]
-       اخبار شبانگاهی | پنج‌شنبه ۳ دی
-       https://soundcloud.com/iranintl/melqr7bn1myp
 
 ----------------------------------------
 
