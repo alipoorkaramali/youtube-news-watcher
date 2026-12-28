@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-28T11:01:16.109218+00:00
-Generated (Iran): 2026-12-28T14:31:16.109236+00:00
+Generated (UTC):  2026-12-28T15:01:09.044823+00:00
+Generated (Iran): 2026-12-28T18:31:09.044844+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-28 10:55:45]
+    1. [2026-12-28 14:00:00]
+       اخبار ساعت شش عصر- ۷ دی ۱۴۰۵- حمله آمریکا به کوبا
+       https://www.youtube.com/watch?v=gtSIP3PWpps
+
+    2. [2026-12-28 14:24:23]
+       شعله و دود غلیظ در خیابان انبار نفت تهران
+       https://www.youtube.com/shorts/3I7IXHn-EQw
+
+    3. [2026-12-28 14:23:20]
+       آتش‌سوزی در محوطه اداره برق بعثت تهران در خیابان انبار نفت مهار شد
+       https://www.youtube.com/shorts/gcNl03wMtJU
+
+    4. [2026-12-28 14:00:58]
+       تجمع اعتراضی بازنشستگان مخابرات در شهرهای ایران
+       https://www.youtube.com/shorts/Lhb90G3Nssc
+
+    5. [2026-12-28 12:48:55]
+       لحظه حمله آمریکا به کوبا از دوربین شهروندان هاوانا
+       https://www.youtube.com/shorts/vkOz8PJeK_o
+
+    6. [2026-12-28 12:10:40]
+       آنچه تاکنون از حمله آمریکا به کوبا می‌دانیم
+       https://www.youtube.com/shorts/zx_h8-_k2UU
+
+    7. [2026-12-28 11:09:01]
+       گزارش از محل کشته شدن فرمانده نظامی حزب‌الله
+       https://www.youtube.com/shorts/CpM7vQRVP7g
+
+    8. [2026-12-28 10:55:45]
        راهپیمایی دو فضانورد برای تعمیر ایستگاه فضایی
        https://www.youtube.com/shorts/gr8O8PwDxO4
 
-    2. [2026-12-27 19:31:15]
+    9. [2026-12-27 19:31:15]
        حزب‌الله زیر فشار اسرائیل و دولت لبنان؛ عقب‌نشینی یا رویارویی؟ - ۶۰ دقیقه یکشنبه ۶ دی
        https://www.youtube.com/watch?v=wiLA6q6GyqQ
 
-    3. [2026-12-27 17:38:04]
+    10. [2026-12-27 17:38:04]
        غروب اشترانکو، «دلبری وشکوه»
        https://www.youtube.com/shorts/OXX5NKdJY2E
 
-    4. [2026-12-27 17:23:55]
+    11. [2026-12-27 17:23:55]
        دست‌کم ۲۱ کشته در هجوم جمعیت برای گرفتن غذای نذری کریسمس در نیجریه
        https://www.youtube.com/shorts/PJvpho6MKyQ
 
-    5. [2026-12-27 17:03:10]
+    12. [2026-12-27 17:03:10]
        بودجه ۱۴۰۶ ایران؛ پول مردم کجا می‌رود؟ - برنامه رادیویی جام جهان‌نما، یکشنبه ۶ دی
        https://www.youtube.com/watch?v=0kvYXmwykqc
 
-    6. [2026-12-27 17:00:36]
+    13. [2026-12-27 17:00:36]
        پادکست «ضربدر هوشواره»‏
        https://www.youtube.com/shorts/GTB1mPILyQ4
 
-    7. [2026-12-27 17:00:36]
+    14. [2026-12-27 17:00:36]
        به‌روز؛ پشت صحنه ویدیو بلاگ چه می‌گذرد؟
        https://www.youtube.com/watch?v=XsATKIKcEiY
 
-    8. [2026-12-27 15:52:09]
+    15. [2026-12-27 15:52:09]
        سرخط خبرهای یکشنبه ۶ دی ۱۴۰۵
        https://www.youtube.com/shorts/tjaJbpaS158
-
-    9. [2026-12-27 15:00:59]
-       کشته شدن فرماندهان ارشد حزب‌الله - اخبار ساعت شش عصر یکشنبه ۶ دی
-       https://www.youtube.com/watch?v=-DYJ1cxi9zI
-
-    10. [2026-12-27 13:55:09]
-       تصاویر از ناو آمریکا در نزدیکی ساحل کوبا همزمان با گمانه‌زنی درباره اقدام نظامی واشنگتن
-       https://www.youtube.com/shorts/PbGeqbndBfY
-
-    11. [2026-12-27 12:49:27]
-       تصاویر دوربین مدار بسته از رانش زمین در اندونزی
-       https://www.youtube.com/shorts/SWayZ9qfcY8
-
-    12. [2026-12-27 10:08:17]
-       ۱۲۰ زخمی در درگیری میان پلیس و معترضان در اسرائیل
-       https://www.youtube.com/shorts/xhjJzbBhiyY
-
-    13. [2026-12-26 19:32:02]
-       بغداد تا بیروت؛ حکومت ایران در برابر چالش حفظ نفوذ منطقه‌ای - ۶۰ دقیقه شنبه ۵ دی
-       https://www.youtube.com/watch?v=d7BQJCvL2ys
-
-    14. [2026-12-26 18:19:17]
-       اعلام آماده‌باش در عراق
-       https://www.youtube.com/shorts/sbJBXfk51z8
-
-    15. [2026-12-26 17:51:46]
-       حزب‌الله بار دیگر راه‌های منتهی به فرودگاه بیروت را مسدود کرد
-       https://www.youtube.com/shorts/l7pZVPMw5Xw
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-28 10:17:27]
-       ترکیه تدابیر امنیتی برای حفاظت از خلیل الحیه، رهبر حماس، را تشدید کرد
-       https://www.youtube.com/watch?v=ZEbDxL8wmE8
+    16. [2026-12-28 14:48:51]
+       تخریب یک ساختمان نظامی در هاوانا در پی حمله آمریکا
+       https://www.youtube.com/shorts/nD2ge0bK86w
 
-    17. [2026-12-28 09:45:27]
-       پیام شاهزاده رضا پهلوی در آستانه سالگرد اعتراضات دی‌ماه
-       https://www.youtube.com/watch?v=qmP8WZcD7JI
+    17. [2026-12-28 14:36:48]
+       ربودن دست‌کم ۱۶ کودک در شش استان ایران از ابتدای امسال
+       https://www.youtube.com/watch?v=7tklj_5tEJ4
 
-    18. [2026-12-28 09:23:34]
-       رضا طالبی: تداوم فشارهای سیاسی و اقتصادی علیه کوبا محتمل‌تر از جنگ است
-       https://www.youtube.com/watch?v=mA7VY4zPuUM
+    18. [2026-12-28 14:20:27]
+       مولود حاجی‌زاده: تورم سنگین خوراکی‌ها پیش از محاصره دریایی قابل پیش‌بینی بود
+       https://www.youtube.com/watch?v=NNIT-DzYyOY
 
-    19. [2026-12-28 09:20:38]
-       مخاطبان ایران‌اینترنشنال هوای آلوده تهران را به اتاق گاز تشبیه کردند
-       https://www.youtube.com/watch?v=NnFrLw8J2vY
+    19. [2026-12-28 14:17:22]
+       مخالفت جمهوری اسلامی با اقدامات دولت عراق علیه کتائب حزب‌الله
+       https://www.youtube.com/watch?v=SintfrBC2vM
 
-    20. [2026-12-28 09:14:46]
-       ترامپ از حمله آمریکا به تاسیسات نظامی در هاوانا خبر داد
-       https://www.youtube.com/shorts/Q5_v_J7No7w
+    20. [2026-12-28 13:34:20]
+       حضور نخست‌وزیر پیشین بنگلادش در مرز هند و بنگلادش
+       https://www.youtube.com/shorts/xWJm3kKbJQw
 
-    21. [2026-12-28 09:03:41]
-       ترامپ از حمله «دقیق و موفقیت‌آمیز» ارتش آمریکا به کوبا خبر داد
-       https://www.youtube.com/watch?v=-HCXzIB5niQ
+    21. [2026-12-28 13:30:27]
+       بازداشت یک دانش‌آموز معترض و تهدید دانش‌آموزان به مرگ در بیرجند
+       https://www.youtube.com/watch?v=bAWZsjL_ImE
 
-    22. [2026-12-28 08:57:04]
-       مرتضی کاظمیان: باید منتظر ادامه تنش و درگیری نظامی میان آمریکا و جمهوری اسلامی بود
-       https://www.youtube.com/watch?v=AJgpaFYjEW4
+    22. [2026-12-28 13:23:12]
+       شهرام خلدی: هدف ترامپ از فشار بر کوبا، تغییر حکومت این کشور است
+       https://www.youtube.com/watch?v=oK3SPlP41pg
 
-    23. [2026-12-28 08:24:23]
-       ترامپ: آمریکا اهداف نظامی در کوبا را هدف قرار داد
-       https://www.youtube.com/shorts/pyHf8BxKnsg
+    23. [2026-12-28 13:10:20]
+       واکنش رئیس‌جمهور کوبا به حمله آمریکا: اقدامی بزدلانه و غیرقابل توجیه
+       https://www.youtube.com/watch?v=DhcJUx3n9Mk
 
-    24. [2026-12-28 07:19:30]
-       اسرائیل در سال ۲۰۲۶؛ از جنگ ۴۰ روزه با جمهوری اسلامی تا پایان نخست‌وزیری نتانیاهو
-       https://www.youtube.com/watch?v=I_0OzDRpbyA
+    24. [2026-12-28 12:51:50]
+       آتش‌سوزی گسترده در محوطه کارخانه برق بعثت تهران
+       https://www.youtube.com/shorts/shMnyZ2WXxM
 
-    25. [2026-12-28 05:06:17]
-       سیل در پایتخت پاراگوئه ده‌ها هزار نفر را آواره کرد
-       https://www.youtube.com/watch?v=47KdEY6KNxk
+    25. [2026-12-28 12:32:12]
+       محمدجواد اکبرین: اژه‌ای همان ادبیات سال ۸۸ را درباره دی‌ماه ۱۴۰۴ تکرار می‌کند
+       https://www.youtube.com/watch?v=2YMUfBaeULE
 
-    26. [2026-12-28 05:04:35]
-       دولت استرالیا به ایران‌اینترنشنال: جمهوری اسلامی همچنان عاملی بی‌ثبات‌کننده است
-       https://www.youtube.com/watch?v=Wl0yoQmvFA8
+    26. [2026-12-28 12:26:46]
+       شنیده شدن صدای انفجار در هاوانا هم‌زمان با حمله آمریکا به کوبا
+       https://www.youtube.com/shorts/PM2pv2Q0wmg
 
-    27. [2026-12-28 04:48:48]
-       نگرانی از اجرای قریب‌الوقوع حکم اعدام امیرحسین اکبری منفرد
-       https://www.youtube.com/watch?v=rNmMVDPH8Z8
+    27. [2026-12-28 11:50:38]
+       نهادهای امنیتی خانواده‌های دادخواه دی‌ماه را از برگزاری مراسم در روز سالگرد منع کرده‌اند
+       https://www.youtube.com/watch?v=0Zn2OlHuUeY
 
-    28. [2026-12-28 04:37:02]
-       اخبار بامدادی | دوشنبه ۷ دی
-       https://www.youtube.com/watch?v=VlaxYamR8nw
+    28. [2026-12-28 11:30:47]
+       جشن و شادی در محله لیتل هاوانای میامی پس از حمله آمریکا به کوبا
+       https://www.youtube.com/shorts/D9AE1WR_1B0
 
-    29. [2026-12-28 04:32:52]
-       گردهمایی ایرانیان کلگری همزمان با سالگرد آغاز انقلاب ملی شیر و خورشید
-       https://www.youtube.com/watch?v=MJ4-G8yPwZQ
+    29. [2026-12-28 11:27:35]
+       واکنش روسیه و چهره‌های سیاسی اروپا به حمله نظامی آمریکا به کوبا
+       https://www.youtube.com/watch?v=kmbjY9WjxdU
 
-    30. [2026-12-28 04:26:34]
-       روزبه بولهری: مطالبات تجمع‌های اعتراضی دیگر صرفا صنفی نیست
-       https://www.youtube.com/watch?v=wZ5VlseiK8w
+    30. [2026-12-28 11:16:45]
+       ۷ دی ۱۴۰۴؛ از بسته شدن مغازه‌ها تا فراخوان اعتصاب سراسری
+       https://www.youtube.com/watch?v=4rz1H4S5PmA
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار نیم‌روزی | دوشنبه ۷ دی
+       https://soundcloud.com/iranintl/nvtifwqqsfas
+
+    32. [Unknown]
        اخبار بامدادی | دوشنبه ۷ دی
        https://soundcloud.com/iranintl/5tva6ck0sf7l
 
-    32. [Unknown]
+    33. [Unknown]
        اخبار شبانگاهی | دوشنبه ۷ دی
        https://soundcloud.com/iranintl/fobuenhosppn
 
-    33. [Unknown]
+    34. [Unknown]
        سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
        https://soundcloud.com/iranintl/jglg0yhhw3io
 
-    34. [Unknown]
+    35. [Unknown]
        چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
        https://soundcloud.com/iranintl/cbwh09unqptw
 
-    35. [Unknown]
+    36. [Unknown]
        تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
        https://soundcloud.com/iranintl/u650ieicxexp
 
-    36. [Unknown]
+    37. [Unknown]
        اخبار عصرگاهی | یکشنبه ۶ دی
        https://soundcloud.com/iranintl/gsqcnrt6kqee
 
-    37. [Unknown]
+    38. [Unknown]
        اخبار نیم‌روزی | یکشنبه ۶ دی
        https://soundcloud.com/iranintl/a7ludshb49h5
 
-    38. [Unknown]
+    39. [Unknown]
        اخبار بامدادی | یکشنبه ۶ دی
        https://soundcloud.com/iranintl/tkwgkwloraej
 
-    39. [Unknown]
+    40. [Unknown]
        اخبار شبانگاهی | یکشنبه ۶ دی
        https://soundcloud.com/iranintl/u8ctdmylykbm
 
-    40. [Unknown]
+    41. [Unknown]
        سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
        https://soundcloud.com/iranintl/vqqeuoyapgbw
 
-    41. [Unknown]
+    42. [Unknown]
        چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
        https://soundcloud.com/iranintl/m2tppcyhw6it
 
-    42. [Unknown]
+    43. [Unknown]
        تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
        https://soundcloud.com/iranintl/jx16w8a3n3dn
 
-    43. [Unknown]
+    44. [Unknown]
        اخبار عصرگاهی | شنبه ۵ دی
        https://soundcloud.com/iranintl/9fo0gtatap88
 
-    44. [Unknown]
+    45. [Unknown]
        اخبار نیم‌روزی | شنبه ۵ دی
        https://soundcloud.com/iranintl/5iotscczslsd
 
-    45. [Unknown]
+    46. [Unknown]
        اخبار بامدادی | شنبه ۵ دی
        https://soundcloud.com/iranintl/k3ozjyjranoo
 
-    46. [Unknown]
+    47. [Unknown]
        اخبار شبانگاهی | شنبه ۵ دی
        https://soundcloud.com/iranintl/lqapur5xys7z
 
-    47. [Unknown]
+    48. [Unknown]
        ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
        https://soundcloud.com/iranintl/noyimvufiupa
 
-    48. [Unknown]
+    49. [Unknown]
        اخبار عصرگاهی | جمعه ۴ دی
        https://soundcloud.com/iranintl/hbaolthk7isu
 
-    49. [Unknown]
+    50. [Unknown]
        اخبار نیمروزی | جمعه ۴ دی
        https://soundcloud.com/iranintl/6vv83rwjdnxl
-
-    50. [Unknown]
-       اخبار بامدادی | جمعه ۴ دی
-       https://soundcloud.com/iranintl/f9crdzp1s3yj
 
 ----------------------------------------
 
