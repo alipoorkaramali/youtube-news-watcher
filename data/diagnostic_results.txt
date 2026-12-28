@@ -7,7 +7,7 @@ Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmV
 Found 15 videos in feed
 1. حزب‌الله زیر فشار اسرائیل و دولت لبنان؛ عقب‌نشینی یا رویارویی؟ - ۶۰ دقیقه یکشنبه ۶ دی
    https://www.youtube.com/watch?v=wiLA6q6GyqQ
-   2026-12-27T18:00:00+00:00
+   2026-12-27T19:31:15+00:00
 2. غروب اشترانکو، «دلبری وشکوه»
    https://www.youtube.com/shorts/OXX5NKdJY2E
    2026-12-27T17:38:04+00:00
@@ -69,323 +69,147 @@ Keyword matches:
 
 Item: platform=youtube, id=UCHZk9MrT3DGWmVqdsj5y0EA, keywords=['۶۰ دقیقه']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. حزب‌الله زیر فشار اسرائیل و دولت لبنان؛ عقب‌نشینی یا رویارویی؟ - ۶۰ دقیقه یکشنبه ۶ دی
-   https://www.youtube.com/watch?v=wiLA6q6GyqQ
-   2026-12-27T18:00:00+00:00
-2. غروب اشترانکو، «دلبری وشکوه»
-   https://www.youtube.com/shorts/OXX5NKdJY2E
-   2026-12-27T17:38:04+00:00
-3. دست‌کم ۲۱ کشته در هجوم جمعیت برای گرفتن غذای نذری کریسمس در نیجریه
-   https://www.youtube.com/shorts/PJvpho6MKyQ
-   2026-12-27T17:23:55+00:00
-4. بودجه ۱۴۰۶ ایران؛ پول مردم کجا می‌رود؟ - برنامه رادیویی جام جهان‌نما، یکشنبه ۶ دی
-   https://www.youtube.com/watch?v=0kvYXmwykqc
-   2026-12-27T17:03:10+00:00
-5. پادکست «ضربدر هوشواره»‏
-   https://www.youtube.com/shorts/GTB1mPILyQ4
-   2026-12-27T17:00:36+00:00
-6. به‌روز؛ پشت صحنه ویدیو بلاگ چه می‌گذرد؟
-   https://www.youtube.com/watch?v=XsATKIKcEiY
-   2026-12-27T17:00:36+00:00
-7. سرخط خبرهای یکشنبه ۶ دی ۱۴۰۵
-   https://www.youtube.com/shorts/tjaJbpaS158
-   2026-12-27T15:52:09+00:00
-8. کشته شدن فرماندهان ارشد حزب‌الله - اخبار ساعت شش عصر یکشنبه ۶ دی
-   https://www.youtube.com/watch?v=-DYJ1cxi9zI
-   2026-12-27T15:00:59+00:00
-9. تصاویر از ناو آمریکا در نزدیکی ساحل کوبا همزمان با گمانه‌زنی درباره اقدام نظامی واشنگتن
-   https://www.youtube.com/shorts/PbGeqbndBfY
-   2026-12-27T13:55:09+00:00
-10. تصاویر دوربین مدار بسته از رانش زمین در اندونزی
-   https://www.youtube.com/shorts/SWayZ9qfcY8
-   2026-12-27T12:49:27+00:00
-11. ۱۲۰ زخمی در درگیری میان پلیس و معترضان در اسرائیل
-   https://www.youtube.com/shorts/xhjJzbBhiyY
-   2026-12-27T10:08:17+00:00
-12. بغداد تا بیروت؛ حکومت ایران در برابر چالش حفظ نفوذ منطقه‌ای - ۶۰ دقیقه شنبه ۵ دی
-   https://www.youtube.com/watch?v=d7BQJCvL2ys
-   2026-12-26T19:32:02+00:00
-13. اعلام آماده‌باش در عراق
-   https://www.youtube.com/shorts/sbJBXfk51z8
-   2026-12-26T18:19:17+00:00
-14. حزب‌الله بار دیگر راه‌های منتهی به فرودگاه بیروت را مسدود کرد
-   https://www.youtube.com/shorts/l7pZVPMw5Xw
-   2026-12-26T17:51:46+00:00
-15. صف کپسول گاز در یخبندان سیستان و بلوچستان
-   https://www.youtube.com/shorts/C8OkeoeqQwk
-   2026-12-26T17:39:19+00:00
-Keyword matches:
-  [MATCH] حزب‌الله زیر فشار اسرائیل و دولت لبنان؛ عقب‌نشینی یا رویارویی؟ - ۶۰ دقیقه یکشنبه ۶ دی
-  [    ] غروب اشترانکو، «دلبری وشکوه»
-  [    ] دست‌کم ۲۱ کشته در هجوم جمعیت برای گرفتن غذای نذری کریسمس در نیجریه
-  [    ] بودجه ۱۴۰۶ ایران؛ پول مردم کجا می‌رود؟ - برنامه رادیویی جام جهان‌نما، یکشنبه ۶ دی
-  [    ] پادکست «ضربدر هوشواره»‏
-  [    ] به‌روز؛ پشت صحنه ویدیو بلاگ چه می‌گذرد؟
-  [    ] سرخط خبرهای یکشنبه ۶ دی ۱۴۰۵
-  [    ] کشته شدن فرماندهان ارشد حزب‌الله - اخبار ساعت شش عصر یکشنبه ۶ دی
-  [    ] تصاویر از ناو آمریکا در نزدیکی ساحل کوبا همزمان با گمانه‌زنی درباره اقدام نظامی واشنگتن
-  [    ] تصاویر دوربین مدار بسته از رانش زمین در اندونزی
-  [    ] ۱۲۰ زخمی در درگیری میان پلیس و معترضان در اسرائیل
-  [MATCH] بغداد تا بیروت؛ حکومت ایران در برابر چالش حفظ نفوذ منطقه‌ای - ۶۰ دقیقه شنبه ۵ دی
-  [    ] اعلام آماده‌باش در عراق
-  [    ] حزب‌الله بار دیگر راه‌های منتهی به فرودگاه بیروت را مسدود کرد
-  [    ] صف کپسول گاز در یخبندان سیستان و بلوچستان
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار بامدادی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. صبا آلاله: فشار اقتصادی توان جامعه برای امیدواری و تصور آینده را تضعیف می‌کند
-   https://www.youtube.com/watch?v=7bGfWyRBYvA
-   2026-12-27T18:55:48+00:00
-2. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-   https://www.youtube.com/watch?v=_z6Xjemopc0
-   2026-12-27T18:52:59+00:00
-3. تلاش جمعی شهروندان برای نجات دو گربه بدسرپرست در اکباتان
-   https://www.youtube.com/shorts/8Jfj_20I_9Q
-   2026-12-27T18:06:39+00:00
-4. لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-   https://www.youtube.com/shorts/LPU8wnaRQFE
-   2026-12-27T18:00:51+00:00
-5. حملات اسراسیل علیه گروه‌های نیابتی جمهوری اسلامی از بیروت تا غزه
-   https://www.youtube.com/shorts/Nvv3WSVWDEg
-   2026-12-27T17:50:14+00:00
-6. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
-   https://www.youtube.com/watch?v=UiXg-HlQsH4
-   2026-12-27T17:46:22+00:00
-7. حمله حوثی‌ها به تاسیسات برق عربستان سعودی دو کشته و ۲۴ زخمی بر جای گذاشت
-   https://www.youtube.com/shorts/fOeKV8kONXs
-   2026-12-27T17:21:13+00:00
-8. گزارش روز با مجتبا پورمحسن: دو ضرب شست اسرائیل به جمهوری اسلامی در یک روز
-   https://www.youtube.com/watch?v=IHor_g9R0wQ
-   2026-12-27T16:39:20+00:00
-9. اصابت پهپاد روسیه به ساختمانی مسکونی در کی‌یف یک کشته و دو زخمی بر جای گذاشت
-   https://www.youtube.com/shorts/Sg4rvI50kXQ
-   2026-12-27T16:32:46+00:00
-10. محسنی اژه‌ای: وقتی پرچم حق بالا می‌رود شیطان هم وارد میدان می‌شود
-   https://www.youtube.com/shorts/d8JdFN-8378
-   2026-12-27T15:56:55+00:00
-11. اقتصاد و بازار: کسری سنگین لایحه بودجه ۱۴۰۶؛ توقف صادرات نفت و تشدید بحران معیشت
-   https://www.youtube.com/watch?v=Vrfsoze9tNA
-   2026-12-27T15:33:35+00:00
-12. آیزنکوت: در برابر دشمنانمان قدرتمند و مصمم هستیم
-   https://www.youtube.com/shorts/seXd2VwIewE
-   2026-12-27T15:19:56+00:00
-13. اخبار عصرگاهی | یکشنبه ۶ دی
-   https://www.youtube.com/watch?v=WoO09KJE2EQ
-   2026-12-27T15:02:40+00:00
-14. مسیر فرودگاه بیروت پس از مسدود شدن توسط هواداران حزب‌الله باز شد
-   https://www.youtube.com/shorts/b2B2ZSVc05o
-   2026-12-27T14:52:48+00:00
-15. حملات پهپادی روسیه، هزاران خانه در کی‌یف را بدون گرمایش گذاشت
-   https://www.youtube.com/watch?v=SHTNOI0nlCo
-   2026-12-27T14:32:53+00:00
-Keyword matches:
-  [    ] صبا آلاله: فشار اقتصادی توان جامعه برای امیدواری و تصور آینده را تضعیف می‌کند
-  [    ] چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-  [    ] تلاش جمعی شهروندان برای نجات دو گربه بدسرپرست در اکباتان
-  [    ] لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-  [    ] حملات اسراسیل علیه گروه‌های نیابتی جمهوری اسلامی از بیروت تا غزه
-  [    ] تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
-  [    ] حمله حوثی‌ها به تاسیسات برق عربستان سعودی دو کشته و ۲۴ زخمی بر جای گذاشت
-  [    ] گزارش روز با مجتبا پورمحسن: دو ضرب شست اسرائیل به جمهوری اسلامی در یک روز
-  [    ] اصابت پهپاد روسیه به ساختمانی مسکونی در کی‌یف یک کشته و دو زخمی بر جای گذاشت
-  [    ] محسنی اژه‌ای: وقتی پرچم حق بالا می‌رود شیطان هم وارد میدان می‌شود
-  [    ] اقتصاد و بازار: کسری سنگین لایحه بودجه ۱۴۰۶؛ توقف صادرات نفت و تشدید بحران معیشت
-  [    ] آیزنکوت: در برابر دشمنانمان قدرتمند و مصمم هستیم
-  [    ] اخبار عصرگاهی | یکشنبه ۶ دی
-  [    ] مسیر فرودگاه بیروت پس از مسدود شدن توسط هواداران حزب‌الله باز شد
-  [    ] حملات پهپادی روسیه، هزاران خانه در کی‌یف را بدون گرمایش گذاشت
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار شبانگاهی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. صبا آلاله: فشار اقتصادی توان جامعه برای امیدواری و تصور آینده را تضعیف می‌کند
-   https://www.youtube.com/watch?v=7bGfWyRBYvA
-   2026-12-27T18:55:48+00:00
-2. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-   https://www.youtube.com/watch?v=_z6Xjemopc0
-   2026-12-27T18:52:59+00:00
-3. تلاش جمعی شهروندان برای نجات دو گربه بدسرپرست در اکباتان
-   https://www.youtube.com/shorts/8Jfj_20I_9Q
-   2026-12-27T18:06:39+00:00
-4. لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-   https://www.youtube.com/shorts/LPU8wnaRQFE
-   2026-12-27T18:00:51+00:00
-5. حملات اسراسیل علیه گروه‌های نیابتی جمهوری اسلامی از بیروت تا غزه
-   https://www.youtube.com/shorts/Nvv3WSVWDEg
-   2026-12-27T17:50:14+00:00
-6. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
-   https://www.youtube.com/watch?v=UiXg-HlQsH4
-   2026-12-27T17:46:22+00:00
-7. حمله حوثی‌ها به تاسیسات برق عربستان سعودی دو کشته و ۲۴ زخمی بر جای گذاشت
-   https://www.youtube.com/shorts/fOeKV8kONXs
-   2026-12-27T17:21:13+00:00
-8. گزارش روز با مجتبا پورمحسن: دو ضرب شست اسرائیل به جمهوری اسلامی در یک روز
-   https://www.youtube.com/watch?v=IHor_g9R0wQ
-   2026-12-27T16:39:20+00:00
-9. اصابت پهپاد روسیه به ساختمانی مسکونی در کی‌یف یک کشته و دو زخمی بر جای گذاشت
-   https://www.youtube.com/shorts/Sg4rvI50kXQ
-   2026-12-27T16:32:46+00:00
-10. محسنی اژه‌ای: وقتی پرچم حق بالا می‌رود شیطان هم وارد میدان می‌شود
-   https://www.youtube.com/shorts/d8JdFN-8378
-   2026-12-27T15:56:55+00:00
-11. اقتصاد و بازار: کسری سنگین لایحه بودجه ۱۴۰۶؛ توقف صادرات نفت و تشدید بحران معیشت
-   https://www.youtube.com/watch?v=Vrfsoze9tNA
-   2026-12-27T15:33:35+00:00
-12. آیزنکوت: در برابر دشمنانمان قدرتمند و مصمم هستیم
-   https://www.youtube.com/shorts/seXd2VwIewE
-   2026-12-27T15:19:56+00:00
-13. اخبار عصرگاهی | یکشنبه ۶ دی
-   https://www.youtube.com/watch?v=WoO09KJE2EQ
-   2026-12-27T15:02:40+00:00
-14. مسیر فرودگاه بیروت پس از مسدود شدن توسط هواداران حزب‌الله باز شد
-   https://www.youtube.com/shorts/b2B2ZSVc05o
-   2026-12-27T14:52:48+00:00
-15. حملات پهپادی روسیه، هزاران خانه در کی‌یف را بدون گرمایش گذاشت
-   https://www.youtube.com/watch?v=SHTNOI0nlCo
-   2026-12-27T14:32:53+00:00
-Keyword matches:
-  [    ] صبا آلاله: فشار اقتصادی توان جامعه برای امیدواری و تصور آینده را تضعیف می‌کند
-  [    ] چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-  [    ] تلاش جمعی شهروندان برای نجات دو گربه بدسرپرست در اکباتان
-  [    ] لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-  [    ] حملات اسراسیل علیه گروه‌های نیابتی جمهوری اسلامی از بیروت تا غزه
-  [    ] تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
-  [    ] حمله حوثی‌ها به تاسیسات برق عربستان سعودی دو کشته و ۲۴ زخمی بر جای گذاشت
-  [    ] گزارش روز با مجتبا پورمحسن: دو ضرب شست اسرائیل به جمهوری اسلامی در یک روز
-  [    ] اصابت پهپاد روسیه به ساختمانی مسکونی در کی‌یف یک کشته و دو زخمی بر جای گذاشت
-  [    ] محسنی اژه‌ای: وقتی پرچم حق بالا می‌رود شیطان هم وارد میدان می‌شود
-  [    ] اقتصاد و بازار: کسری سنگین لایحه بودجه ۱۴۰۶؛ توقف صادرات نفت و تشدید بحران معیشت
-  [    ] آیزنکوت: در برابر دشمنانمان قدرتمند و مصمم هستیم
-  [    ] اخبار عصرگاهی | یکشنبه ۶ دی
-  [    ] مسیر فرودگاه بیروت پس از مسدود شدن توسط هواداران حزب‌الله باز شد
-  [    ] حملات پهپادی روسیه، هزاران خانه در کی‌یف را بدون گرمایش گذاشت
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار بامدادی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
+1. اخبار بامدادی | دوشنبه ۷ دی
+   https://soundcloud.com/iranintl/5tva6ck0sf7l
+   Unknown
+2. اخبار شبانگاهی | دوشنبه ۷ دی
+   https://soundcloud.com/iranintl/fobuenhosppn
+   Unknown
+3. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+   https://soundcloud.com/iranintl/jglg0yhhw3io
+   Unknown
+4. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
+   https://soundcloud.com/iranintl/cbwh09unqptw
+   Unknown
+5. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
    https://soundcloud.com/iranintl/u650ieicxexp
    Unknown
-2. اخبار عصرگاهی | یکشنبه ۶ دی
+6. اخبار عصرگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/gsqcnrt6kqee
    Unknown
-3. اخبار نیم‌روزی | یکشنبه ۶ دی
+7. اخبار نیم‌روزی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/a7ludshb49h5
    Unknown
-4. اخبار بامدادی | یکشنبه ۶ دی
+8. اخبار بامدادی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/tkwgkwloraej
    Unknown
-5. اخبار شبانگاهی | یکشنبه ۶ دی
+9. اخبار شبانگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/u8ctdmylykbm
    Unknown
-6. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
+10. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
    https://soundcloud.com/iranintl/vqqeuoyapgbw
    Unknown
-7. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
+11. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
    https://soundcloud.com/iranintl/m2tppcyhw6it
    Unknown
-8. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
+12. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
    https://soundcloud.com/iranintl/jx16w8a3n3dn
    Unknown
-9. اخبار عصرگاهی | شنبه ۵ دی
+13. اخبار عصرگاهی | شنبه ۵ دی
    https://soundcloud.com/iranintl/9fo0gtatap88
    Unknown
-10. اخبار نیم‌روزی | شنبه ۵ دی
+14. اخبار نیم‌روزی | شنبه ۵ دی
    https://soundcloud.com/iranintl/5iotscczslsd
    Unknown
-11. اخبار بامدادی | شنبه ۵ دی
+15. اخبار بامدادی | شنبه ۵ دی
    https://soundcloud.com/iranintl/k3ozjyjranoo
    Unknown
-12. اخبار شبانگاهی | شنبه ۵ دی
+16. اخبار شبانگاهی | شنبه ۵ دی
    https://soundcloud.com/iranintl/lqapur5xys7z
    Unknown
-13. ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
+17. ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
    https://soundcloud.com/iranintl/noyimvufiupa
    Unknown
-14. اخبار عصرگاهی | جمعه ۴ دی
+18. اخبار عصرگاهی | جمعه ۴ دی
    https://soundcloud.com/iranintl/hbaolthk7isu
    Unknown
-15. اخبار نیمروزی | جمعه ۴ دی
+19. اخبار نیمروزی | جمعه ۴ دی
    https://soundcloud.com/iranintl/6vv83rwjdnxl
    Unknown
-16. اخبار بامدادی | جمعه ۴ دی
+20. اخبار بامدادی | جمعه ۴ دی
    https://soundcloud.com/iranintl/f9crdzp1s3yj
    Unknown
-17. اخبار شبانگاهی | جمعه ۴ دی
+21. اخبار شبانگاهی | جمعه ۴ دی
    https://soundcloud.com/iranintl/xktbi8a89tkg
    Unknown
-18. ۲۴ با فرداد فرحزاد: تاکید آیزنکوت بر ادامه جنگ
+22. ۲۴ با فرداد فرحزاد: تاکید آیزنکوت بر ادامه جنگ
    https://soundcloud.com/iranintl/kcojozpvjhde
    Unknown
-19. دومینو: کمبود منابع انرژی در سراسر ایران
+23. دومینو: کمبود منابع انرژی در سراسر ایران
    https://soundcloud.com/iranintl/kvwnrms8pdjn
    Unknown
-20. اخبار عصرگاهی | پنج‌شنبه ۳ دی
+24. اخبار عصرگاهی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/bkkvf81ukb0e
    Unknown
-21. اخبار نیمروزی | پنج‌شنبه ۳ دی
+25. اخبار نیمروزی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/dzts5yybtlkt
    Unknown
-22. اخبار بامدادی | پنج‌شنبه ۳ دی
+26. اخبار بامدادی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/e1lk7qafbc8a
    Unknown
-23. اخبار شبانگاهی | پنج‌شنبه ۳ دی
+27. اخبار شبانگاهی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/melqr7bn1myp
    Unknown
-24. ۲۴ با فرداد فرحزاد: ترامپ: فعلا برنامه‌ای برای حمله به جمهوری‌اسلامی نداریم
+28. ۲۴ با فرداد فرحزاد: ترامپ: فعلا برنامه‌ای برای حمله به جمهوری‌اسلامی نداریم
    https://soundcloud.com/iranintl/sz0n0pvkokzq
    Unknown
-25. چشم‌انداز: آیا اعتراضات دی ماه یک «انقلاب» بود؟
+29. چشم‌انداز: آیا اعتراضات دی ماه یک «انقلاب» بود؟
    https://soundcloud.com/iranintl/p55za5z2pcwp
    Unknown
-26. تیتراول با نیوشا صارمی: مخالفت آیزنکوت با تعیین سرنگونی جمهوری اسلامی به‌عنوان هدف جنگ
+30. تیتراول با نیوشا صارمی: مخالفت آیزنکوت با تعیین سرنگونی جمهوری اسلامی به‌عنوان هدف جنگ
    https://soundcloud.com/iranintl/m4klk75tsova
    Unknown
-27. اخبار عصرگاهی | چهارشنبه ۲ دی
+31. اخبار عصرگاهی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/j0a5nm6mtjsb
    Unknown
-28. اخبار نیمروزی | چهارشنبه ۲ دی
+32. اخبار نیمروزی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/wyw0phtl0ll2
    Unknown
-29. اخبار بامدادی | چهارشنبه ۲ دی
+33. اخبار بامدادی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/rekjyk1gmeqo
    Unknown
-30. اخبار شبانگاهی | چهارشنبه ۲ دی
+34. اخبار شبانگاهی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/xgdbrpghgypq
    Unknown
-31. ۲۴ با فرداد فرحزاد: سرنوشت جنگ در گرو دیدار ترامپ و آیزنکوت
+35. ۲۴ با فرداد فرحزاد: سرنوشت جنگ در گرو دیدار ترامپ و آیزنکوت
    https://soundcloud.com/iranintl/67hbu23uuiho
    Unknown
-32. چشم‌انداز: جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر
+36. چشم‌انداز: جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر
    https://soundcloud.com/iranintl/9tok6nuncrwj
    Unknown
-33. تیتراول با نیوشا صارمی: اقدام بی‌سابقه نتانیاهو درباره ایران هم‌زمان با دیدار ترامپ و آیزنکوت
+37. تیتراول با نیوشا صارمی: اقدام بی‌سابقه نتانیاهو درباره ایران هم‌زمان با دیدار ترامپ و آیزنکوت
    https://soundcloud.com/iranintl/qpc1s6miyj0y
    Unknown
-34. اقتصاد و بازار: موج گرانی و ‌ناکارآمدی طرح‌های حمایتی دولت؛ بحران دارو و درمان در ایران
+38. اقتصاد و بازار: موج گرانی و ‌ناکارآمدی طرح‌های حمایتی دولت؛ بحران دارو و درمان در ایران
    https://soundcloud.com/iranintl/u5kzaeona9qv
    Unknown
-35. اخبار عصرگاهی | سه‌شنبه ۱ دی
+39. اخبار عصرگاهی | سه‌شنبه ۱ دی
    https://soundcloud.com/iranintl/3dmgylfao0mw
    Unknown
-36. اخبار نیمروزی | سه‌شنبه ۱ دی
+40. اخبار نیمروزی | سه‌شنبه ۱ دی
    https://soundcloud.com/iranintl/shusizkvkswq
    Unknown
-37. اخبار بامدادی | سه‌شنبه ۱ دی
-   https://soundcloud.com/iranintl/sv0xttu1r5jc
-   Unknown
-38. اخبار شبانگاهی | سه‌شنبه ۱ دی
-   https://soundcloud.com/iranintl/ezeld5iglory
-   Unknown
-39. ۲۴ با فرداد فرحزاد: کشته‌شدن دو فرمانده ارشد سپاه پاسداران در عراق
-   https://soundcloud.com/iranintl/9zpwotir1ino
-   Unknown
-40. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
-   https://soundcloud.com/iranintl/fllaempfkxz8
-   Unknown
 Titles:
+  [MATCH] اخبار بامدادی | دوشنبه ۷ دی
+  [    ] اخبار شبانگاهی | دوشنبه ۷ دی
+  [    ] سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+  [    ] چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
   [    ] تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
   [    ] اخبار عصرگاهی | یکشنبه ۶ دی
   [    ] اخبار نیم‌روزی | یکشنبه ۶ دی
@@ -422,135 +246,135 @@ Titles:
   [    ] اقتصاد و بازار: موج گرانی و ‌ناکارآمدی طرح‌های حمایتی دولت؛ بحران دارو و درمان در ایران
   [    ] اخبار عصرگاهی | سه‌شنبه ۱ دی
   [    ] اخبار نیمروزی | سه‌شنبه ۱ دی
-  [MATCH] اخبار بامدادی | سه‌شنبه ۱ دی
-  [    ] اخبار شبانگاهی | سه‌شنبه ۱ دی
-  [    ] ۲۴ با فرداد فرحزاد: کشته‌شدن دو فرمانده ارشد سپاه پاسداران در عراق
-  [    ] تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار نیمروزی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
+1. اخبار بامدادی | دوشنبه ۷ دی
+   https://soundcloud.com/iranintl/5tva6ck0sf7l
+   Unknown
+2. اخبار شبانگاهی | دوشنبه ۷ دی
+   https://soundcloud.com/iranintl/fobuenhosppn
+   Unknown
+3. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+   https://soundcloud.com/iranintl/jglg0yhhw3io
+   Unknown
+4. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
+   https://soundcloud.com/iranintl/cbwh09unqptw
+   Unknown
+5. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
    https://soundcloud.com/iranintl/u650ieicxexp
    Unknown
-2. اخبار عصرگاهی | یکشنبه ۶ دی
+6. اخبار عصرگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/gsqcnrt6kqee
    Unknown
-3. اخبار نیم‌روزی | یکشنبه ۶ دی
+7. اخبار نیم‌روزی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/a7ludshb49h5
    Unknown
-4. اخبار بامدادی | یکشنبه ۶ دی
+8. اخبار بامدادی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/tkwgkwloraej
    Unknown
-5. اخبار شبانگاهی | یکشنبه ۶ دی
+9. اخبار شبانگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/u8ctdmylykbm
    Unknown
-6. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
+10. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
    https://soundcloud.com/iranintl/vqqeuoyapgbw
    Unknown
-7. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
+11. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
    https://soundcloud.com/iranintl/m2tppcyhw6it
    Unknown
-8. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
+12. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
    https://soundcloud.com/iranintl/jx16w8a3n3dn
    Unknown
-9. اخبار عصرگاهی | شنبه ۵ دی
+13. اخبار عصرگاهی | شنبه ۵ دی
    https://soundcloud.com/iranintl/9fo0gtatap88
    Unknown
-10. اخبار نیم‌روزی | شنبه ۵ دی
+14. اخبار نیم‌روزی | شنبه ۵ دی
    https://soundcloud.com/iranintl/5iotscczslsd
    Unknown
-11. اخبار بامدادی | شنبه ۵ دی
+15. اخبار بامدادی | شنبه ۵ دی
    https://soundcloud.com/iranintl/k3ozjyjranoo
    Unknown
-12. اخبار شبانگاهی | شنبه ۵ دی
+16. اخبار شبانگاهی | شنبه ۵ دی
    https://soundcloud.com/iranintl/lqapur5xys7z
    Unknown
-13. ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
+17. ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
    https://soundcloud.com/iranintl/noyimvufiupa
    Unknown
-14. اخبار عصرگاهی | جمعه ۴ دی
+18. اخبار عصرگاهی | جمعه ۴ دی
    https://soundcloud.com/iranintl/hbaolthk7isu
    Unknown
-15. اخبار نیمروزی | جمعه ۴ دی
+19. اخبار نیمروزی | جمعه ۴ دی
    https://soundcloud.com/iranintl/6vv83rwjdnxl
    Unknown
-16. اخبار بامدادی | جمعه ۴ دی
+20. اخبار بامدادی | جمعه ۴ دی
    https://soundcloud.com/iranintl/f9crdzp1s3yj
    Unknown
-17. اخبار شبانگاهی | جمعه ۴ دی
+21. اخبار شبانگاهی | جمعه ۴ دی
    https://soundcloud.com/iranintl/xktbi8a89tkg
    Unknown
-18. ۲۴ با فرداد فرحزاد: تاکید آیزنکوت بر ادامه جنگ
+22. ۲۴ با فرداد فرحزاد: تاکید آیزنکوت بر ادامه جنگ
    https://soundcloud.com/iranintl/kcojozpvjhde
    Unknown
-19. دومینو: کمبود منابع انرژی در سراسر ایران
+23. دومینو: کمبود منابع انرژی در سراسر ایران
    https://soundcloud.com/iranintl/kvwnrms8pdjn
    Unknown
-20. اخبار عصرگاهی | پنج‌شنبه ۳ دی
+24. اخبار عصرگاهی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/bkkvf81ukb0e
    Unknown
-21. اخبار نیمروزی | پنج‌شنبه ۳ دی
+25. اخبار نیمروزی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/dzts5yybtlkt
    Unknown
-22. اخبار بامدادی | پنج‌شنبه ۳ دی
+26. اخبار بامدادی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/e1lk7qafbc8a
    Unknown
-23. اخبار شبانگاهی | پنج‌شنبه ۳ دی
+27. اخبار شبانگاهی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/melqr7bn1myp
    Unknown
-24. ۲۴ با فرداد فرحزاد: ترامپ: فعلا برنامه‌ای برای حمله به جمهوری‌اسلامی نداریم
+28. ۲۴ با فرداد فرحزاد: ترامپ: فعلا برنامه‌ای برای حمله به جمهوری‌اسلامی نداریم
    https://soundcloud.com/iranintl/sz0n0pvkokzq
    Unknown
-25. چشم‌انداز: آیا اعتراضات دی ماه یک «انقلاب» بود؟
+29. چشم‌انداز: آیا اعتراضات دی ماه یک «انقلاب» بود؟
    https://soundcloud.com/iranintl/p55za5z2pcwp
    Unknown
-26. تیتراول با نیوشا صارمی: مخالفت آیزنکوت با تعیین سرنگونی جمهوری اسلامی به‌عنوان هدف جنگ
+30. تیتراول با نیوشا صارمی: مخالفت آیزنکوت با تعیین سرنگونی جمهوری اسلامی به‌عنوان هدف جنگ
    https://soundcloud.com/iranintl/m4klk75tsova
    Unknown
-27. اخبار عصرگاهی | چهارشنبه ۲ دی
+31. اخبار عصرگاهی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/j0a5nm6mtjsb
    Unknown
-28. اخبار نیمروزی | چهارشنبه ۲ دی
+32. اخبار نیمروزی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/wyw0phtl0ll2
    Unknown
-29. اخبار بامدادی | چهارشنبه ۲ دی
+33. اخبار بامدادی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/rekjyk1gmeqo
    Unknown
-30. اخبار شبانگاهی | چهارشنبه ۲ دی
+34. اخبار شبانگاهی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/xgdbrpghgypq
    Unknown
-31. ۲۴ با فرداد فرحزاد: سرنوشت جنگ در گرو دیدار ترامپ و آیزنکوت
+35. ۲۴ با فرداد فرحزاد: سرنوشت جنگ در گرو دیدار ترامپ و آیزنکوت
    https://soundcloud.com/iranintl/67hbu23uuiho
    Unknown
-32. چشم‌انداز: جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر
+36. چشم‌انداز: جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر
    https://soundcloud.com/iranintl/9tok6nuncrwj
    Unknown
-33. تیتراول با نیوشا صارمی: اقدام بی‌سابقه نتانیاهو درباره ایران هم‌زمان با دیدار ترامپ و آیزنکوت
+37. تیتراول با نیوشا صارمی: اقدام بی‌سابقه نتانیاهو درباره ایران هم‌زمان با دیدار ترامپ و آیزنکوت
    https://soundcloud.com/iranintl/qpc1s6miyj0y
    Unknown
-34. اقتصاد و بازار: موج گرانی و ‌ناکارآمدی طرح‌های حمایتی دولت؛ بحران دارو و درمان در ایران
+38. اقتصاد و بازار: موج گرانی و ‌ناکارآمدی طرح‌های حمایتی دولت؛ بحران دارو و درمان در ایران
    https://soundcloud.com/iranintl/u5kzaeona9qv
    Unknown
-35. اخبار عصرگاهی | سه‌شنبه ۱ دی
+39. اخبار عصرگاهی | سه‌شنبه ۱ دی
    https://soundcloud.com/iranintl/3dmgylfao0mw
    Unknown
-36. اخبار نیمروزی | سه‌شنبه ۱ دی
+40. اخبار نیمروزی | سه‌شنبه ۱ دی
    https://soundcloud.com/iranintl/shusizkvkswq
    Unknown
-37. اخبار بامدادی | سه‌شنبه ۱ دی
-   https://soundcloud.com/iranintl/sv0xttu1r5jc
-   Unknown
-38. اخبار شبانگاهی | سه‌شنبه ۱ دی
-   https://soundcloud.com/iranintl/ezeld5iglory
-   Unknown
-39. ۲۴ با فرداد فرحزاد: کشته‌شدن دو فرمانده ارشد سپاه پاسداران در عراق
-   https://soundcloud.com/iranintl/9zpwotir1ino
-   Unknown
-40. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
-   https://soundcloud.com/iranintl/fllaempfkxz8
-   Unknown
 Titles:
+  [    ] اخبار بامدادی | دوشنبه ۷ دی
+  [    ] اخبار شبانگاهی | دوشنبه ۷ دی
+  [    ] سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+  [    ] چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
   [    ] تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
   [    ] اخبار عصرگاهی | یکشنبه ۶ دی
   [    ] اخبار نیم‌روزی | یکشنبه ۶ دی
@@ -587,135 +411,135 @@ Titles:
   [    ] اقتصاد و بازار: موج گرانی و ‌ناکارآمدی طرح‌های حمایتی دولت؛ بحران دارو و درمان در ایران
   [    ] اخبار عصرگاهی | سه‌شنبه ۱ دی
   [MATCH] اخبار نیمروزی | سه‌شنبه ۱ دی
-  [    ] اخبار بامدادی | سه‌شنبه ۱ دی
-  [    ] اخبار شبانگاهی | سه‌شنبه ۱ دی
-  [    ] ۲۴ با فرداد فرحزاد: کشته‌شدن دو فرمانده ارشد سپاه پاسداران در عراق
-  [    ] تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار شبانگاهی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
+1. اخبار بامدادی | دوشنبه ۷ دی
+   https://soundcloud.com/iranintl/5tva6ck0sf7l
+   Unknown
+2. اخبار شبانگاهی | دوشنبه ۷ دی
+   https://soundcloud.com/iranintl/fobuenhosppn
+   Unknown
+3. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+   https://soundcloud.com/iranintl/jglg0yhhw3io
+   Unknown
+4. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
+   https://soundcloud.com/iranintl/cbwh09unqptw
+   Unknown
+5. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
    https://soundcloud.com/iranintl/u650ieicxexp
    Unknown
-2. اخبار عصرگاهی | یکشنبه ۶ دی
+6. اخبار عصرگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/gsqcnrt6kqee
    Unknown
-3. اخبار نیم‌روزی | یکشنبه ۶ دی
+7. اخبار نیم‌روزی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/a7ludshb49h5
    Unknown
-4. اخبار بامدادی | یکشنبه ۶ دی
+8. اخبار بامدادی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/tkwgkwloraej
    Unknown
-5. اخبار شبانگاهی | یکشنبه ۶ دی
+9. اخبار شبانگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/u8ctdmylykbm
    Unknown
-6. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
+10. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
    https://soundcloud.com/iranintl/vqqeuoyapgbw
    Unknown
-7. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
+11. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
    https://soundcloud.com/iranintl/m2tppcyhw6it
    Unknown
-8. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
+12. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
    https://soundcloud.com/iranintl/jx16w8a3n3dn
    Unknown
-9. اخبار عصرگاهی | شنبه ۵ دی
+13. اخبار عصرگاهی | شنبه ۵ دی
    https://soundcloud.com/iranintl/9fo0gtatap88
    Unknown
-10. اخبار نیم‌روزی | شنبه ۵ دی
+14. اخبار نیم‌روزی | شنبه ۵ دی
    https://soundcloud.com/iranintl/5iotscczslsd
    Unknown
-11. اخبار بامدادی | شنبه ۵ دی
+15. اخبار بامدادی | شنبه ۵ دی
    https://soundcloud.com/iranintl/k3ozjyjranoo
    Unknown
-12. اخبار شبانگاهی | شنبه ۵ دی
+16. اخبار شبانگاهی | شنبه ۵ دی
    https://soundcloud.com/iranintl/lqapur5xys7z
    Unknown
-13. ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
+17. ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
    https://soundcloud.com/iranintl/noyimvufiupa
    Unknown
-14. اخبار عصرگاهی | جمعه ۴ دی
+18. اخبار عصرگاهی | جمعه ۴ دی
    https://soundcloud.com/iranintl/hbaolthk7isu
    Unknown
-15. اخبار نیمروزی | جمعه ۴ دی
+19. اخبار نیمروزی | جمعه ۴ دی
    https://soundcloud.com/iranintl/6vv83rwjdnxl
    Unknown
-16. اخبار بامدادی | جمعه ۴ دی
+20. اخبار بامدادی | جمعه ۴ دی
    https://soundcloud.com/iranintl/f9crdzp1s3yj
    Unknown
-17. اخبار شبانگاهی | جمعه ۴ دی
+21. اخبار شبانگاهی | جمعه ۴ دی
    https://soundcloud.com/iranintl/xktbi8a89tkg
    Unknown
-18. ۲۴ با فرداد فرحزاد: تاکید آیزنکوت بر ادامه جنگ
+22. ۲۴ با فرداد فرحزاد: تاکید آیزنکوت بر ادامه جنگ
    https://soundcloud.com/iranintl/kcojozpvjhde
    Unknown
-19. دومینو: کمبود منابع انرژی در سراسر ایران
+23. دومینو: کمبود منابع انرژی در سراسر ایران
    https://soundcloud.com/iranintl/kvwnrms8pdjn
    Unknown
-20. اخبار عصرگاهی | پنج‌شنبه ۳ دی
+24. اخبار عصرگاهی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/bkkvf81ukb0e
    Unknown
-21. اخبار نیمروزی | پنج‌شنبه ۳ دی
+25. اخبار نیمروزی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/dzts5yybtlkt
    Unknown
-22. اخبار بامدادی | پنج‌شنبه ۳ دی
+26. اخبار بامدادی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/e1lk7qafbc8a
    Unknown
-23. اخبار شبانگاهی | پنج‌شنبه ۳ دی
+27. اخبار شبانگاهی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/melqr7bn1myp
    Unknown
-24. ۲۴ با فرداد فرحزاد: ترامپ: فعلا برنامه‌ای برای حمله به جمهوری‌اسلامی نداریم
+28. ۲۴ با فرداد فرحزاد: ترامپ: فعلا برنامه‌ای برای حمله به جمهوری‌اسلامی نداریم
    https://soundcloud.com/iranintl/sz0n0pvkokzq
    Unknown
-25. چشم‌انداز: آیا اعتراضات دی ماه یک «انقلاب» بود؟
+29. چشم‌انداز: آیا اعتراضات دی ماه یک «انقلاب» بود؟
    https://soundcloud.com/iranintl/p55za5z2pcwp
    Unknown
-26. تیتراول با نیوشا صارمی: مخالفت آیزنکوت با تعیین سرنگونی جمهوری اسلامی به‌عنوان هدف جنگ
+30. تیتراول با نیوشا صارمی: مخالفت آیزنکوت با تعیین سرنگونی جمهوری اسلامی به‌عنوان هدف جنگ
    https://soundcloud.com/iranintl/m4klk75tsova
    Unknown
-27. اخبار عصرگاهی | چهارشنبه ۲ دی
+31. اخبار عصرگاهی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/j0a5nm6mtjsb
    Unknown
-28. اخبار نیمروزی | چهارشنبه ۲ دی
+32. اخبار نیمروزی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/wyw0phtl0ll2
    Unknown
-29. اخبار بامدادی | چهارشنبه ۲ دی
+33. اخبار بامدادی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/rekjyk1gmeqo
    Unknown
-30. اخبار شبانگاهی | چهارشنبه ۲ دی
+34. اخبار شبانگاهی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/xgdbrpghgypq
    Unknown
-31. ۲۴ با فرداد فرحزاد: سرنوشت جنگ در گرو دیدار ترامپ و آیزنکوت
+35. ۲۴ با فرداد فرحزاد: سرنوشت جنگ در گرو دیدار ترامپ و آیزنکوت
    https://soundcloud.com/iranintl/67hbu23uuiho
    Unknown
-32. چشم‌انداز: جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر
+36. چشم‌انداز: جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر
    https://soundcloud.com/iranintl/9tok6nuncrwj
    Unknown
-33. تیتراول با نیوشا صارمی: اقدام بی‌سابقه نتانیاهو درباره ایران هم‌زمان با دیدار ترامپ و آیزنکوت
+37. تیتراول با نیوشا صارمی: اقدام بی‌سابقه نتانیاهو درباره ایران هم‌زمان با دیدار ترامپ و آیزنکوت
    https://soundcloud.com/iranintl/qpc1s6miyj0y
    Unknown
-34. اقتصاد و بازار: موج گرانی و ‌ناکارآمدی طرح‌های حمایتی دولت؛ بحران دارو و درمان در ایران
+38. اقتصاد و بازار: موج گرانی و ‌ناکارآمدی طرح‌های حمایتی دولت؛ بحران دارو و درمان در ایران
    https://soundcloud.com/iranintl/u5kzaeona9qv
    Unknown
-35. اخبار عصرگاهی | سه‌شنبه ۱ دی
+39. اخبار عصرگاهی | سه‌شنبه ۱ دی
    https://soundcloud.com/iranintl/3dmgylfao0mw
    Unknown
-36. اخبار نیمروزی | سه‌شنبه ۱ دی
+40. اخبار نیمروزی | سه‌شنبه ۱ دی
    https://soundcloud.com/iranintl/shusizkvkswq
    Unknown
-37. اخبار بامدادی | سه‌شنبه ۱ دی
-   https://soundcloud.com/iranintl/sv0xttu1r5jc
-   Unknown
-38. اخبار شبانگاهی | سه‌شنبه ۱ دی
-   https://soundcloud.com/iranintl/ezeld5iglory
-   Unknown
-39. ۲۴ با فرداد فرحزاد: کشته‌شدن دو فرمانده ارشد سپاه پاسداران در عراق
-   https://soundcloud.com/iranintl/9zpwotir1ino
-   Unknown
-40. تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
-   https://soundcloud.com/iranintl/fllaempfkxz8
-   Unknown
 Titles:
+  [    ] اخبار بامدادی | دوشنبه ۷ دی
+  [MATCH] اخبار شبانگاهی | دوشنبه ۷ دی
+  [    ] سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+  [    ] چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
   [    ] تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
   [    ] اخبار عصرگاهی | یکشنبه ۶ دی
   [    ] اخبار نیم‌روزی | یکشنبه ۶ دی
@@ -752,135 +576,132 @@ Titles:
   [    ] اقتصاد و بازار: موج گرانی و ‌ناکارآمدی طرح‌های حمایتی دولت؛ بحران دارو و درمان در ایران
   [    ] اخبار عصرگاهی | سه‌شنبه ۱ دی
   [    ] اخبار نیمروزی | سه‌شنبه ۱ دی
-  [    ] اخبار بامدادی | سه‌شنبه ۱ دی
-  [MATCH] اخبار شبانگاهی | سه‌شنبه ۱ دی
-  [    ] ۲۴ با فرداد فرحزاد: کشته‌شدن دو فرمانده ارشد سپاه پاسداران در عراق
-  [    ] تیتراول با نیوشا صارمی: گزارش‌ها از کشته شدن «مقام ایرانی» در حمله به خودرویی در عراق
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/bbcpersian, keywords=['جام جهان\u200cنما']
 SoundCloud: https://soundcloud.com/bbcpersian
 Found 80 tracks
-1. جام جهان‌نما ۲۶ دسامبر۲۰۲۶ / ۵ دی ۱۴۰۵
+1. جام جهان‌نما ۲۷ دسامبر۲۰۲۶ / ۶ دی ۱۴۰۵
+   https://soundcloud.com/bbcpersian/okfrepniru9c
+   Unknown
+2. جام جهان‌نما ۲۶ دسامبر۲۰۲۶ / ۵ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/owytbrautrwd
    Unknown
-2. جام جهان‌نما ۲۵ دسامبر۲۰۲۶ / ۴ دی ۱۴۰۵
+3. جام جهان‌نما ۲۵ دسامبر۲۰۲۶ / ۴ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/iwqfrean0r09
    Unknown
-3. جام جهان‌نما ۲۴ دسامبر۲۰۲۶ / ۳ دی ۱۴۰۵
+4. جام جهان‌نما ۲۴ دسامبر۲۰۲۶ / ۳ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/8q53hjl0v0g2
    Unknown
-4. جام جهان‌نما ۲۳ دسامبر۲۰۲۶ / ۲ دی ۱۴۰۵
+5. جام جهان‌نما ۲۳ دسامبر۲۰۲۶ / ۲ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/ra4drawx2fxq
    Unknown
-5. جام جهان‌نما ۲۲ دسامبر۲۰۲۶ / ۱ دی ۱۴۰۵
+6. جام جهان‌نما ۲۲ دسامبر۲۰۲۶ / ۱ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/i0dtplebwyxs
    Unknown
-6. جام جهان‌نما ۲۱ دسامبر۲۰۲۶ / ۳۰ آذر ۱۴۰۵
+7. جام جهان‌نما ۲۱ دسامبر۲۰۲۶ / ۳۰ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/3s4bwtv4k7fd
    Unknown
-7. جام جهان‌نما ۲۰ دسامبر۲۰۲۶ / ۲۹ آذر ۱۴۰۵
+8. جام جهان‌نما ۲۰ دسامبر۲۰۲۶ / ۲۹ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ii9yhplg1hp6
    Unknown
-8. جام جهان‌نما ۱۹ دسامبر۲۰۲۶ / ۲۸ آذر ۱۴۰۵
+9. جام جهان‌نما ۱۹ دسامبر۲۰۲۶ / ۲۸ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/jh36cm6cehhc
    Unknown
-9. جام جهان‌نما ۱۸ دسامبر۲۰۲۶ / ۲۷ آذر ۱۴۰۵
+10. جام جهان‌نما ۱۸ دسامبر۲۰۲۶ / ۲۷ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/y2dj0u1mcbj3
    Unknown
-10. جام جهان‌نما ۱۷ دسامبر۲۰۲۶ / ۲۶ آذر ۱۴۰۵
+11. جام جهان‌نما ۱۷ دسامبر۲۰۲۶ / ۲۶ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/stf0irwrujok
    Unknown
-11. جام جهان‌نما ۱۶ دسامبر۲۰۲۶ / ۲۵ آذر ۱۴۰۵
+12. جام جهان‌نما ۱۶ دسامبر۲۰۲۶ / ۲۵ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/vajwk9bdtqe7
    Unknown
-12. جام جهان‌نما ۱۵ دسامبر۲۰۲۶ / ۲۴ آذر ۱۴۰۵
+13. جام جهان‌نما ۱۵ دسامبر۲۰۲۶ / ۲۴ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/xoohztaebhby
    Unknown
-13. جام جهان‌نما ۱۴ دسامبر۲۰۲۶ / ۲۳ آذر ۱۴۰۵
+14. جام جهان‌نما ۱۴ دسامبر۲۰۲۶ / ۲۳ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ei2vtevo1afb
    Unknown
-14. جام جهان‌نما ۱۳ دسامبر۲۰۲۶ / ۲۲ آذر ۱۴۰۵
+15. جام جهان‌نما ۱۳ دسامبر۲۰۲۶ / ۲۲ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/iczxonttrkyh
    Unknown
-15. جام جهان‌نما ۱۲ دسامبر۲۰۲۶ / ۲۱ آذر ۱۴۰۵
+16. جام جهان‌نما ۱۲ دسامبر۲۰۲۶ / ۲۱ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ulme5onnmmhg
    Unknown
-16. جام جهان‌نما ۱۱ دسامبر۲۰۲۶ / ۲۰ آذر ۱۴۰۵
+17. جام جهان‌نما ۱۱ دسامبر۲۰۲۶ / ۲۰ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ffxbqhfprs9j
    Unknown
-17. جام جهان‌نما ۱۰ دسامبر۲۰۲۶ / ۱۹ آذر ۱۴۰۵
+18. جام جهان‌نما ۱۰ دسامبر۲۰۲۶ / ۱۹ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/pyzfuzmf4qr9
    Unknown
-18. جام جهان‌نما ۹ دسامبر۲۰۲۶ / ۱۸ آذر ۱۴۰۵
+19. جام جهان‌نما ۹ دسامبر۲۰۲۶ / ۱۸ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/m5mszq7tpdtk
    Unknown
-19. جام جهان‌نما ۸ دسامبر۲۰۲۶ / ۱۷ آذر ۱۴۰۵
+20. جام جهان‌نما ۸ دسامبر۲۰۲۶ / ۱۷ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/0ig1hxrtgo0g
    Unknown
-20. جام جهان‌نما ۷ دسامبر۲۰۲۶ / ۱۶ آذر ۱۴۰۵
+21. جام جهان‌نما ۷ دسامبر۲۰۲۶ / ۱۶ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/wriuw2wohvfx
    Unknown
-21. جام جهان‌نما ۶ دسامبر۲۰۲۶ / ۱۵ آذر ۱۴۰۵
+22. جام جهان‌نما ۶ دسامبر۲۰۲۶ / ۱۵ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/883tml3t3kgj
    Unknown
-22. جام جهان‌نما ۵  دسامبر۲۰۲۶ /  ۱۴ آذر ۱۴۰۵
+23. جام جهان‌نما ۵  دسامبر۲۰۲۶ /  ۱۴ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/tfqvznlgzns0
    Unknown
-23. جام جهان‌نما ۴ دسامبر۲۰۲۶ / ۱۳ آذر ۱۴۰۵
+24. جام جهان‌نما ۴ دسامبر۲۰۲۶ / ۱۳ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/tetphjy318pp
    Unknown
-24. جام جهان‌نما ۳ دسامبر۲۰۲۶ / ۱۲ آذر ۱۴۰۵
+25. جام جهان‌نما ۳ دسامبر۲۰۲۶ / ۱۲ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/sl2yflpuuilk
    Unknown
-25. جام جهان‌نما ۲ دسامبر۲۰۲۶ / ۱۱ آذر ۱۴۰۵
+26. جام جهان‌نما ۲ دسامبر۲۰۲۶ / ۱۱ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/lzpkwns83spg
    Unknown
-26. جام جهان‌نما ۱ دسامبر۲۰۲۶ / ۱۰ آذر ۱۴۰۵
+27. جام جهان‌نما ۱ دسامبر۲۰۲۶ / ۱۰ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/cw4ltg3032wm
    Unknown
-27. جام جهان‌نما ۳۰ نوامبر ۲۰۲۶ / ۹ آذر ۱۴۰۵
+28. جام جهان‌نما ۳۰ نوامبر ۲۰۲۶ / ۹ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/mekioafxvzeu
    Unknown
-28. جام جهان‌نما ۲۹ نوامبر ۲۰۲۶ / ۸ آذر ۱۴۰۵
+29. جام جهان‌نما ۲۹ نوامبر ۲۰۲۶ / ۸ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/qt8xw4d7kud3
    Unknown
-29. جام جهان‌نما ۲۸ نوامبر ۲۰۲۶ / ۷ آذر ۱۴۰۵
+30. جام جهان‌نما ۲۸ نوامبر ۲۰۲۶ / ۷ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ncd5lawos3dg
    Unknown
-30. جام جهان‌نما ۲۷ نوامبر ۲۰۲۶ / ۶ آذر ۱۴۰۵
+31. جام جهان‌نما ۲۷ نوامبر ۲۰۲۶ / ۶ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/lbfbartiy4m9
    Unknown
-31. جام جهان‌نما ۲۶ نوامبر ۲۰۲۶ / ۵ آذر ۱۴۰۵
+32. جام جهان‌نما ۲۶ نوامبر ۲۰۲۶ / ۵ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ntvksjre3hwr
    Unknown
-32. جام جهان‌نما ۲۵ نوامبر ۲۰۲۶ / ۴ آذر ۱۴۰۵
+33. جام جهان‌نما ۲۵ نوامبر ۲۰۲۶ / ۴ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/wo6uyq1did0b
    Unknown
-33. جام جهان‌نما ۲۴ نوامبر ۲۰۲۶ / ۳ آذر ۱۴۰۵
+34. جام جهان‌نما ۲۴ نوامبر ۲۰۲۶ / ۳ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ws2yiiy7st69
    Unknown
-34. جام جهان‌نما ۲۳ نوامبر ۲۰۲۶ / ۲ آذر ۱۴۰۵
+35. جام جهان‌نما ۲۳ نوامبر ۲۰۲۶ / ۲ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/l7thf8nlpmzj
    Unknown
-35. جام جهان‌نما ۲۲ نوامبر ۲۰۲۶ / ۱ آذر ۱۴۰۵
+36. جام جهان‌نما ۲۲ نوامبر ۲۰۲۶ / ۱ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/taasuomj7aoc
    Unknown
-36. جام جهان‌نما ۲۱ نوامبر ۲۰۲۶ / ۳۰ آبان ۱۴۰۵
+37. جام جهان‌نما ۲۱ نوامبر ۲۰۲۶ / ۳۰ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/xusfnhsbtd54
    Unknown
-37. جام جهان‌نما ۲۰ نوامبر ۲۰۲۶ / ۲۹ آبان ۱۴۰۵
+38. جام جهان‌نما ۲۰ نوامبر ۲۰۲۶ / ۲۹ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/8m96fiuqnglb
    Unknown
-38. جام جهان‌نما ۱۹ نوامبر ۲۰۲۶ / ۲۸ آبان ۱۴۰۵
+39. جام جهان‌نما ۱۹ نوامبر ۲۰۲۶ / ۲۸ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/hd9og3hr3fom
    Unknown
-39. جام جهان‌نما ۱۸ نوامبر ۲۰۲۶ / ۲۷ آبان ۱۴۰۵
+40. جام جهان‌نما ۱۸ نوامبر ۲۰۲۶ / ۲۷ آبان ۱۴۰۵
    https://soundcloud.com/bbcpersian/beeog0oylhb0
    Unknown
-40. جام جهان‌نما ۱۷ نوامبر ۲۰۲۶ / ۲۶ آبان ۱۴۰۵
-   https://soundcloud.com/bbcpersian/9dl6aqcahllf
-   Unknown
 Titles:
+  [MATCH] جام جهان‌نما ۲۷ دسامبر۲۰۲۶ / ۶ دی ۱۴۰۵
   [MATCH] جام جهان‌نما ۲۶ دسامبر۲۰۲۶ / ۵ دی ۱۴۰۵
   [MATCH] جام جهان‌نما ۲۵ دسامبر۲۰۲۶ / ۴ دی ۱۴۰۵
   [MATCH] جام جهان‌نما ۲۴ دسامبر۲۰۲۶ / ۳ دی ۱۴۰۵
@@ -920,356 +741,145 @@ Titles:
   [MATCH] جام جهان‌نما ۲۰ نوامبر ۲۰۲۶ / ۲۹ آبان ۱۴۰۵
   [MATCH] جام جهان‌نما ۱۹ نوامبر ۲۰۲۶ / ۲۸ آبان ۱۴۰۵
   [MATCH] جام جهان‌نما ۱۸ نوامبر ۲۰۲۶ / ۲۷ آبان ۱۴۰۵
-  [MATCH] جام جهان‌نما ۱۷ نوامبر ۲۰۲۶ / ۲۶ آبان ۱۴۰۵
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['نیم']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. صبا آلاله: فشار اقتصادی توان جامعه برای امیدواری و تصور آینده را تضعیف می‌کند
-   https://www.youtube.com/watch?v=7bGfWyRBYvA
-   2026-12-27T18:55:48+00:00
-2. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-   https://www.youtube.com/watch?v=_z6Xjemopc0
-   2026-12-27T18:52:59+00:00
-3. تلاش جمعی شهروندان برای نجات دو گربه بدسرپرست در اکباتان
-   https://www.youtube.com/shorts/8Jfj_20I_9Q
-   2026-12-27T18:06:39+00:00
-4. لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-   https://www.youtube.com/shorts/LPU8wnaRQFE
-   2026-12-27T18:00:51+00:00
-5. حملات اسراسیل علیه گروه‌های نیابتی جمهوری اسلامی از بیروت تا غزه
-   https://www.youtube.com/shorts/Nvv3WSVWDEg
-   2026-12-27T17:50:14+00:00
-6. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
-   https://www.youtube.com/watch?v=UiXg-HlQsH4
-   2026-12-27T17:46:22+00:00
-7. حمله حوثی‌ها به تاسیسات برق عربستان سعودی دو کشته و ۲۴ زخمی بر جای گذاشت
-   https://www.youtube.com/shorts/fOeKV8kONXs
-   2026-12-27T17:21:13+00:00
-8. گزارش روز با مجتبا پورمحسن: دو ضرب شست اسرائیل به جمهوری اسلامی در یک روز
-   https://www.youtube.com/watch?v=IHor_g9R0wQ
-   2026-12-27T16:39:20+00:00
-9. اصابت پهپاد روسیه به ساختمانی مسکونی در کی‌یف یک کشته و دو زخمی بر جای گذاشت
-   https://www.youtube.com/shorts/Sg4rvI50kXQ
-   2026-12-27T16:32:46+00:00
-10. محسنی اژه‌ای: وقتی پرچم حق بالا می‌رود شیطان هم وارد میدان می‌شود
-   https://www.youtube.com/shorts/d8JdFN-8378
-   2026-12-27T15:56:55+00:00
-11. اقتصاد و بازار: کسری سنگین لایحه بودجه ۱۴۰۶؛ توقف صادرات نفت و تشدید بحران معیشت
-   https://www.youtube.com/watch?v=Vrfsoze9tNA
-   2026-12-27T15:33:35+00:00
-12. آیزنکوت: در برابر دشمنانمان قدرتمند و مصمم هستیم
-   https://www.youtube.com/shorts/seXd2VwIewE
-   2026-12-27T15:19:56+00:00
-13. اخبار عصرگاهی | یکشنبه ۶ دی
-   https://www.youtube.com/watch?v=WoO09KJE2EQ
-   2026-12-27T15:02:40+00:00
-14. مسیر فرودگاه بیروت پس از مسدود شدن توسط هواداران حزب‌الله باز شد
-   https://www.youtube.com/shorts/b2B2ZSVc05o
-   2026-12-27T14:52:48+00:00
-15. حملات پهپادی روسیه، هزاران خانه در کی‌یف را بدون گرمایش گذاشت
-   https://www.youtube.com/watch?v=SHTNOI0nlCo
-   2026-12-27T14:32:53+00:00
-Keyword matches:
-  [    ] صبا آلاله: فشار اقتصادی توان جامعه برای امیدواری و تصور آینده را تضعیف می‌کند
-  [    ] چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-  [    ] تلاش جمعی شهروندان برای نجات دو گربه بدسرپرست در اکباتان
-  [    ] لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-  [    ] حملات اسراسیل علیه گروه‌های نیابتی جمهوری اسلامی از بیروت تا غزه
-  [    ] تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
-  [    ] حمله حوثی‌ها به تاسیسات برق عربستان سعودی دو کشته و ۲۴ زخمی بر جای گذاشت
-  [    ] گزارش روز با مجتبا پورمحسن: دو ضرب شست اسرائیل به جمهوری اسلامی در یک روز
-  [    ] اصابت پهپاد روسیه به ساختمانی مسکونی در کی‌یف یک کشته و دو زخمی بر جای گذاشت
-  [    ] محسنی اژه‌ای: وقتی پرچم حق بالا می‌رود شیطان هم وارد میدان می‌شود
-  [    ] اقتصاد و بازار: کسری سنگین لایحه بودجه ۱۴۰۶؛ توقف صادرات نفت و تشدید بحران معیشت
-  [    ] آیزنکوت: در برابر دشمنانمان قدرتمند و مصمم هستیم
-  [    ] اخبار عصرگاهی | یکشنبه ۶ دی
-  [    ] مسیر فرودگاه بیروت پس از مسدود شدن توسط هواداران حزب‌الله باز شد
-  [    ] حملات پهپادی روسیه، هزاران خانه در کی‌یف را بدون گرمایش گذاشت
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['عصر']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. صبا آلاله: فشار اقتصادی توان جامعه برای امیدواری و تصور آینده را تضعیف می‌کند
-   https://www.youtube.com/watch?v=7bGfWyRBYvA
-   2026-12-27T18:55:48+00:00
-2. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-   https://www.youtube.com/watch?v=_z6Xjemopc0
-   2026-12-27T18:52:59+00:00
-3. تلاش جمعی شهروندان برای نجات دو گربه بدسرپرست در اکباتان
-   https://www.youtube.com/shorts/8Jfj_20I_9Q
-   2026-12-27T18:06:39+00:00
-4. لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-   https://www.youtube.com/shorts/LPU8wnaRQFE
-   2026-12-27T18:00:51+00:00
-5. حملات اسراسیل علیه گروه‌های نیابتی جمهوری اسلامی از بیروت تا غزه
-   https://www.youtube.com/shorts/Nvv3WSVWDEg
-   2026-12-27T17:50:14+00:00
-6. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
-   https://www.youtube.com/watch?v=UiXg-HlQsH4
-   2026-12-27T17:46:22+00:00
-7. حمله حوثی‌ها به تاسیسات برق عربستان سعودی دو کشته و ۲۴ زخمی بر جای گذاشت
-   https://www.youtube.com/shorts/fOeKV8kONXs
-   2026-12-27T17:21:13+00:00
-8. گزارش روز با مجتبا پورمحسن: دو ضرب شست اسرائیل به جمهوری اسلامی در یک روز
-   https://www.youtube.com/watch?v=IHor_g9R0wQ
-   2026-12-27T16:39:20+00:00
-9. اصابت پهپاد روسیه به ساختمانی مسکونی در کی‌یف یک کشته و دو زخمی بر جای گذاشت
-   https://www.youtube.com/shorts/Sg4rvI50kXQ
-   2026-12-27T16:32:46+00:00
-10. محسنی اژه‌ای: وقتی پرچم حق بالا می‌رود شیطان هم وارد میدان می‌شود
-   https://www.youtube.com/shorts/d8JdFN-8378
-   2026-12-27T15:56:55+00:00
-11. اقتصاد و بازار: کسری سنگین لایحه بودجه ۱۴۰۶؛ توقف صادرات نفت و تشدید بحران معیشت
-   https://www.youtube.com/watch?v=Vrfsoze9tNA
-   2026-12-27T15:33:35+00:00
-12. آیزنکوت: در برابر دشمنانمان قدرتمند و مصمم هستیم
-   https://www.youtube.com/shorts/seXd2VwIewE
-   2026-12-27T15:19:56+00:00
-13. اخبار عصرگاهی | یکشنبه ۶ دی
-   https://www.youtube.com/watch?v=WoO09KJE2EQ
-   2026-12-27T15:02:40+00:00
-14. مسیر فرودگاه بیروت پس از مسدود شدن توسط هواداران حزب‌الله باز شد
-   https://www.youtube.com/shorts/b2B2ZSVc05o
-   2026-12-27T14:52:48+00:00
-15. حملات پهپادی روسیه، هزاران خانه در کی‌یف را بدون گرمایش گذاشت
-   https://www.youtube.com/watch?v=SHTNOI0nlCo
-   2026-12-27T14:32:53+00:00
-Keyword matches:
-  [    ] صبا آلاله: فشار اقتصادی توان جامعه برای امیدواری و تصور آینده را تضعیف می‌کند
-  [    ] چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-  [    ] تلاش جمعی شهروندان برای نجات دو گربه بدسرپرست در اکباتان
-  [    ] لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-  [    ] حملات اسراسیل علیه گروه‌های نیابتی جمهوری اسلامی از بیروت تا غزه
-  [    ] تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
-  [    ] حمله حوثی‌ها به تاسیسات برق عربستان سعودی دو کشته و ۲۴ زخمی بر جای گذاشت
-  [    ] گزارش روز با مجتبا پورمحسن: دو ضرب شست اسرائیل به جمهوری اسلامی در یک روز
-  [    ] اصابت پهپاد روسیه به ساختمانی مسکونی در کی‌یف یک کشته و دو زخمی بر جای گذاشت
-  [    ] محسنی اژه‌ای: وقتی پرچم حق بالا می‌رود شیطان هم وارد میدان می‌شود
-  [    ] اقتصاد و بازار: کسری سنگین لایحه بودجه ۱۴۰۶؛ توقف صادرات نفت و تشدید بحران معیشت
-  [    ] آیزنکوت: در برابر دشمنانمان قدرتمند و مصمم هستیم
-  [MATCH] اخبار عصرگاهی | یکشنبه ۶ دی
-  [    ] مسیر فرودگاه بیروت پس از مسدود شدن توسط هواداران حزب‌الله باز شد
-  [    ] حملات پهپادی روسیه، هزاران خانه در کی‌یف را بدون گرمایش گذاشت
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 Building channel_catalog.md
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. حزب‌الله زیر فشار اسرائیل و دولت لبنان؛ عقب‌نشینی یا رویارویی؟ - ۶۰ دقیقه یکشنبه ۶ دی
-   https://www.youtube.com/watch?v=wiLA6q6GyqQ
-   2026-12-27T18:00:00+00:00
-2. غروب اشترانکو، «دلبری وشکوه»
-   https://www.youtube.com/shorts/OXX5NKdJY2E
-   2026-12-27T17:38:04+00:00
-3. دست‌کم ۲۱ کشته در هجوم جمعیت برای گرفتن غذای نذری کریسمس در نیجریه
-   https://www.youtube.com/shorts/PJvpho6MKyQ
-   2026-12-27T17:23:55+00:00
-4. بودجه ۱۴۰۶ ایران؛ پول مردم کجا می‌رود؟ - برنامه رادیویی جام جهان‌نما، یکشنبه ۶ دی
-   https://www.youtube.com/watch?v=0kvYXmwykqc
-   2026-12-27T17:03:10+00:00
-5. پادکست «ضربدر هوشواره»‏
-   https://www.youtube.com/shorts/GTB1mPILyQ4
-   2026-12-27T17:00:36+00:00
-6. به‌روز؛ پشت صحنه ویدیو بلاگ چه می‌گذرد؟
-   https://www.youtube.com/watch?v=XsATKIKcEiY
-   2026-12-27T17:00:36+00:00
-7. سرخط خبرهای یکشنبه ۶ دی ۱۴۰۵
-   https://www.youtube.com/shorts/tjaJbpaS158
-   2026-12-27T15:52:09+00:00
-8. کشته شدن فرماندهان ارشد حزب‌الله - اخبار ساعت شش عصر یکشنبه ۶ دی
-   https://www.youtube.com/watch?v=-DYJ1cxi9zI
-   2026-12-27T15:00:59+00:00
-9. تصاویر از ناو آمریکا در نزدیکی ساحل کوبا همزمان با گمانه‌زنی درباره اقدام نظامی واشنگتن
-   https://www.youtube.com/shorts/PbGeqbndBfY
-   2026-12-27T13:55:09+00:00
-10. تصاویر دوربین مدار بسته از رانش زمین در اندونزی
-   https://www.youtube.com/shorts/SWayZ9qfcY8
-   2026-12-27T12:49:27+00:00
-11. ۱۲۰ زخمی در درگیری میان پلیس و معترضان در اسرائیل
-   https://www.youtube.com/shorts/xhjJzbBhiyY
-   2026-12-27T10:08:17+00:00
-12. بغداد تا بیروت؛ حکومت ایران در برابر چالش حفظ نفوذ منطقه‌ای - ۶۰ دقیقه شنبه ۵ دی
-   https://www.youtube.com/watch?v=d7BQJCvL2ys
-   2026-12-26T19:32:02+00:00
-13. اعلام آماده‌باش در عراق
-   https://www.youtube.com/shorts/sbJBXfk51z8
-   2026-12-26T18:19:17+00:00
-14. حزب‌الله بار دیگر راه‌های منتهی به فرودگاه بیروت را مسدود کرد
-   https://www.youtube.com/shorts/l7pZVPMw5Xw
-   2026-12-26T17:51:46+00:00
-15. صف کپسول گاز در یخبندان سیستان و بلوچستان
-   https://www.youtube.com/shorts/C8OkeoeqQwk
-   2026-12-26T17:39:19+00:00
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. صبا آلاله: فشار اقتصادی توان جامعه برای امیدواری و تصور آینده را تضعیف می‌کند
-   https://www.youtube.com/watch?v=7bGfWyRBYvA
-   2026-12-27T18:55:48+00:00
-2. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-   https://www.youtube.com/watch?v=_z6Xjemopc0
-   2026-12-27T18:52:59+00:00
-3. تلاش جمعی شهروندان برای نجات دو گربه بدسرپرست در اکباتان
-   https://www.youtube.com/shorts/8Jfj_20I_9Q
-   2026-12-27T18:06:39+00:00
-4. لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
-   https://www.youtube.com/shorts/LPU8wnaRQFE
-   2026-12-27T18:00:51+00:00
-5. حملات اسراسیل علیه گروه‌های نیابتی جمهوری اسلامی از بیروت تا غزه
-   https://www.youtube.com/shorts/Nvv3WSVWDEg
-   2026-12-27T17:50:14+00:00
-6. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
-   https://www.youtube.com/watch?v=UiXg-HlQsH4
-   2026-12-27T17:46:22+00:00
-7. حمله حوثی‌ها به تاسیسات برق عربستان سعودی دو کشته و ۲۴ زخمی بر جای گذاشت
-   https://www.youtube.com/shorts/fOeKV8kONXs
-   2026-12-27T17:21:13+00:00
-8. گزارش روز با مجتبا پورمحسن: دو ضرب شست اسرائیل به جمهوری اسلامی در یک روز
-   https://www.youtube.com/watch?v=IHor_g9R0wQ
-   2026-12-27T16:39:20+00:00
-9. اصابت پهپاد روسیه به ساختمانی مسکونی در کی‌یف یک کشته و دو زخمی بر جای گذاشت
-   https://www.youtube.com/shorts/Sg4rvI50kXQ
-   2026-12-27T16:32:46+00:00
-10. محسنی اژه‌ای: وقتی پرچم حق بالا می‌رود شیطان هم وارد میدان می‌شود
-   https://www.youtube.com/shorts/d8JdFN-8378
-   2026-12-27T15:56:55+00:00
-11. اقتصاد و بازار: کسری سنگین لایحه بودجه ۱۴۰۶؛ توقف صادرات نفت و تشدید بحران معیشت
-   https://www.youtube.com/watch?v=Vrfsoze9tNA
-   2026-12-27T15:33:35+00:00
-12. آیزنکوت: در برابر دشمنانمان قدرتمند و مصمم هستیم
-   https://www.youtube.com/shorts/seXd2VwIewE
-   2026-12-27T15:19:56+00:00
-13. اخبار عصرگاهی | یکشنبه ۶ دی
-   https://www.youtube.com/watch?v=WoO09KJE2EQ
-   2026-12-27T15:02:40+00:00
-14. مسیر فرودگاه بیروت پس از مسدود شدن توسط هواداران حزب‌الله باز شد
-   https://www.youtube.com/shorts/b2B2ZSVc05o
-   2026-12-27T14:52:48+00:00
-15. حملات پهپادی روسیه، هزاران خانه در کی‌یف را بدون گرمایش گذاشت
-   https://www.youtube.com/watch?v=SHTNOI0nlCo
-   2026-12-27T14:32:53+00:00
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
+1. اخبار بامدادی | دوشنبه ۷ دی
+   https://soundcloud.com/iranintl/5tva6ck0sf7l
+   Unknown
+2. اخبار شبانگاهی | دوشنبه ۷ دی
+   https://soundcloud.com/iranintl/fobuenhosppn
+   Unknown
+3. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+   https://soundcloud.com/iranintl/jglg0yhhw3io
+   Unknown
+4. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
+   https://soundcloud.com/iranintl/cbwh09unqptw
+   Unknown
+5. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
    https://soundcloud.com/iranintl/u650ieicxexp
    Unknown
-2. اخبار عصرگاهی | یکشنبه ۶ دی
+6. اخبار عصرگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/gsqcnrt6kqee
    Unknown
-3. اخبار نیم‌روزی | یکشنبه ۶ دی
+7. اخبار نیم‌روزی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/a7ludshb49h5
    Unknown
-4. اخبار بامدادی | یکشنبه ۶ دی
+8. اخبار بامدادی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/tkwgkwloraej
    Unknown
-5. اخبار شبانگاهی | یکشنبه ۶ دی
+9. اخبار شبانگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/u8ctdmylykbm
    Unknown
-6. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
+10. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
    https://soundcloud.com/iranintl/vqqeuoyapgbw
    Unknown
-7. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
+11. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
    https://soundcloud.com/iranintl/m2tppcyhw6it
    Unknown
-8. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
+12. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
    https://soundcloud.com/iranintl/jx16w8a3n3dn
    Unknown
-9. اخبار عصرگاهی | شنبه ۵ دی
+13. اخبار عصرگاهی | شنبه ۵ دی
    https://soundcloud.com/iranintl/9fo0gtatap88
    Unknown
-10. اخبار نیم‌روزی | شنبه ۵ دی
+14. اخبار نیم‌روزی | شنبه ۵ دی
    https://soundcloud.com/iranintl/5iotscczslsd
    Unknown
-11. اخبار بامدادی | شنبه ۵ دی
+15. اخبار بامدادی | شنبه ۵ دی
    https://soundcloud.com/iranintl/k3ozjyjranoo
    Unknown
-12. اخبار شبانگاهی | شنبه ۵ دی
+16. اخبار شبانگاهی | شنبه ۵ دی
    https://soundcloud.com/iranintl/lqapur5xys7z
    Unknown
-13. ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
+17. ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
    https://soundcloud.com/iranintl/noyimvufiupa
    Unknown
-14. اخبار عصرگاهی | جمعه ۴ دی
+18. اخبار عصرگاهی | جمعه ۴ دی
    https://soundcloud.com/iranintl/hbaolthk7isu
    Unknown
-15. اخبار نیمروزی | جمعه ۴ دی
+19. اخبار نیمروزی | جمعه ۴ دی
    https://soundcloud.com/iranintl/6vv83rwjdnxl
    Unknown
-16. اخبار بامدادی | جمعه ۴ دی
+20. اخبار بامدادی | جمعه ۴ دی
    https://soundcloud.com/iranintl/f9crdzp1s3yj
-   Unknown
-17. اخبار شبانگاهی | جمعه ۴ دی
-   https://soundcloud.com/iranintl/xktbi8a89tkg
-   Unknown
-18. ۲۴ با فرداد فرحزاد: تاکید آیزنکوت بر ادامه جنگ
-   https://soundcloud.com/iranintl/kcojozpvjhde
-   Unknown
-19. دومینو: کمبود منابع انرژی در سراسر ایران
-   https://soundcloud.com/iranintl/kvwnrms8pdjn
-   Unknown
-20. اخبار عصرگاهی | پنج‌شنبه ۳ دی
-   https://soundcloud.com/iranintl/bkkvf81ukb0e
    Unknown
 SoundCloud: https://soundcloud.com/bbcpersian
 Found 80 tracks
-1. جام جهان‌نما ۲۶ دسامبر۲۰۲۶ / ۵ دی ۱۴۰۵
+1. جام جهان‌نما ۲۷ دسامبر۲۰۲۶ / ۶ دی ۱۴۰۵
+   https://soundcloud.com/bbcpersian/okfrepniru9c
+   Unknown
+2. جام جهان‌نما ۲۶ دسامبر۲۰۲۶ / ۵ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/owytbrautrwd
    Unknown
-2. جام جهان‌نما ۲۵ دسامبر۲۰۲۶ / ۴ دی ۱۴۰۵
+3. جام جهان‌نما ۲۵ دسامبر۲۰۲۶ / ۴ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/iwqfrean0r09
    Unknown
-3. جام جهان‌نما ۲۴ دسامبر۲۰۲۶ / ۳ دی ۱۴۰۵
+4. جام جهان‌نما ۲۴ دسامبر۲۰۲۶ / ۳ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/8q53hjl0v0g2
    Unknown
-4. جام جهان‌نما ۲۳ دسامبر۲۰۲۶ / ۲ دی ۱۴۰۵
+5. جام جهان‌نما ۲۳ دسامبر۲۰۲۶ / ۲ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/ra4drawx2fxq
    Unknown
-5. جام جهان‌نما ۲۲ دسامبر۲۰۲۶ / ۱ دی ۱۴۰۵
+6. جام جهان‌نما ۲۲ دسامبر۲۰۲۶ / ۱ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/i0dtplebwyxs
    Unknown
-6. جام جهان‌نما ۲۱ دسامبر۲۰۲۶ / ۳۰ آذر ۱۴۰۵
+7. جام جهان‌نما ۲۱ دسامبر۲۰۲۶ / ۳۰ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/3s4bwtv4k7fd
    Unknown
-7. جام جهان‌نما ۲۰ دسامبر۲۰۲۶ / ۲۹ آذر ۱۴۰۵
+8. جام جهان‌نما ۲۰ دسامبر۲۰۲۶ / ۲۹ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ii9yhplg1hp6
    Unknown
-8. جام جهان‌نما ۱۹ دسامبر۲۰۲۶ / ۲۸ آذر ۱۴۰۵
+9. جام جهان‌نما ۱۹ دسامبر۲۰۲۶ / ۲۸ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/jh36cm6cehhc
    Unknown
-9. جام جهان‌نما ۱۸ دسامبر۲۰۲۶ / ۲۷ آذر ۱۴۰۵
+10. جام جهان‌نما ۱۸ دسامبر۲۰۲۶ / ۲۷ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/y2dj0u1mcbj3
    Unknown
-10. جام جهان‌نما ۱۷ دسامبر۲۰۲۶ / ۲۶ آذر ۱۴۰۵
+11. جام جهان‌نما ۱۷ دسامبر۲۰۲۶ / ۲۶ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/stf0irwrujok
    Unknown
-11. جام جهان‌نما ۱۶ دسامبر۲۰۲۶ / ۲۵ آذر ۱۴۰۵
+12. جام جهان‌نما ۱۶ دسامبر۲۰۲۶ / ۲۵ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/vajwk9bdtqe7
    Unknown
-12. جام جهان‌نما ۱۵ دسامبر۲۰۲۶ / ۲۴ آذر ۱۴۰۵
+13. جام جهان‌نما ۱۵ دسامبر۲۰۲۶ / ۲۴ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/xoohztaebhby
    Unknown
-13. جام جهان‌نما ۱۴ دسامبر۲۰۲۶ / ۲۳ آذر ۱۴۰۵
+14. جام جهان‌نما ۱۴ دسامبر۲۰۲۶ / ۲۳ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ei2vtevo1afb
    Unknown
-14. جام جهان‌نما ۱۳ دسامبر۲۰۲۶ / ۲۲ آذر ۱۴۰۵
+15. جام جهان‌نما ۱۳ دسامبر۲۰۲۶ / ۲۲ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/iczxonttrkyh
    Unknown
-15. جام جهان‌نما ۱۲ دسامبر۲۰۲۶ / ۲۱ آذر ۱۴۰۵
+16. جام جهان‌نما ۱۲ دسامبر۲۰۲۶ / ۲۱ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ulme5onnmmhg
    Unknown
-16. جام جهان‌نما ۱۱ دسامبر۲۰۲۶ / ۲۰ آذر ۱۴۰۵
+17. جام جهان‌نما ۱۱ دسامبر۲۰۲۶ / ۲۰ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ffxbqhfprs9j
    Unknown
-17. جام جهان‌نما ۱۰ دسامبر۲۰۲۶ / ۱۹ آذر ۱۴۰۵
+18. جام جهان‌نما ۱۰ دسامبر۲۰۲۶ / ۱۹ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/pyzfuzmf4qr9
    Unknown
-18. جام جهان‌نما ۹ دسامبر۲۰۲۶ / ۱۸ آذر ۱۴۰۵
+19. جام جهان‌نما ۹ دسامبر۲۰۲۶ / ۱۸ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/m5mszq7tpdtk
    Unknown
-19. جام جهان‌نما ۸ دسامبر۲۰۲۶ / ۱۷ آذر ۱۴۰۵
+20. جام جهان‌نما ۸ دسامبر۲۰۲۶ / ۱۷ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/0ig1hxrtgo0g
    Unknown
-20. جام جهان‌نما ۷ دسامبر۲۰۲۶ / ۱۶ آذر ۱۴۰۵
-   https://soundcloud.com/bbcpersian/wriuw2wohvfx
-   Unknown
 Saved: data/channel_catalog.md
-Saved: data/catalog_index.json (70 items)
+Saved: data/catalog_index.json (40 items)
 ✅ Catalog Issue updated: #4 → https://github.com/alipoorkaramali/youtube-news-watcher/issues/4
