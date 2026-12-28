@@ -1,2 +1,3 @@
 2026-12-28T05:30:53.578885+00:00 | youtube | اخبار بامدادی | دوشنبه ۷ دی | 53 minutes ago | https://www.youtube.com/watch?v=VlaxYamR8nw
 2026-12-28T05:30:55.825423+00:00 | soundcloud | اخبار بامدادی | دوشنبه ۷ دی | 0 minutes ago | SKIP_DEDUP(youtube) | https://soundcloud.com/iranintl/5tva6ck0sf7l
+2026-12-28T11:30:52.275242+00:00 | youtube | اخبار نیم‌روزی | دوشنبه ۷ دی | 35 minutes ago | https://www.youtube.com/watch?v=sIPt28SXgp0
