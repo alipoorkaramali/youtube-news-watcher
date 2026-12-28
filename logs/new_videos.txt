@@ -2,3 +2,5 @@
 2026-12-28T05:30:55.825423+00:00 | soundcloud | اخبار بامدادی | دوشنبه ۷ دی | 0 minutes ago | SKIP_DEDUP(youtube) | https://soundcloud.com/iranintl/5tva6ck0sf7l
 2026-12-28T11:30:52.275242+00:00 | youtube | اخبار نیم‌روزی | دوشنبه ۷ دی | 35 minutes ago | https://www.youtube.com/watch?v=sIPt28SXgp0
 2026-12-28T15:15:44.857982+00:00 | youtube | اخبار ساعت شش عصر- ۷ دی ۱۴۰۵- حمله آمریکا به کوبا | 14 minutes ago | https://www.youtube.com/watch?v=gtSIP3PWpps
+2026-12-28T15:30:53.093522+00:00 | soundcloud | اخبار شبانگاهی | دوشنبه ۷ دی | 0 minutes ago | https://soundcloud.com/iranintl/fobuenhosppn
+2026-12-28T15:30:53.646182+00:00 | youtube | اخبار عصرگاهی | دوشنبه ۷ دی | 28 minutes ago | https://www.youtube.com/watch?v=NQEIJIaFjlc
