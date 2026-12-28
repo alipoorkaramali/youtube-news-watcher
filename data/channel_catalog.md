@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-28T15:01:09.044823+00:00
-Generated (Iran): 2026-12-28T18:31:09.044844+00:00
+Generated (UTC):  2026-12-28T19:01:06.485481+00:00
+Generated (Iran): 2026-12-28T22:31:06.485498+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-28 14:00:00]
+    1. [2026-12-28 18:00:00]
+       حمله آمریکا به هاوانا؛ آغاز پایان حکومت کمونیستی کوبا رقم خورد؟ - ۶۰ دقیقه دوشنبه ۷ دی
+       https://www.youtube.com/watch?v=RwupGCRo-Lg
+
+    2. [2026-12-28 18:10:11]
+       روایت شاهدان عینی از حمله آمریکا به کوبا
+       https://www.youtube.com/shorts/Yu1YIuNUUI8
+
+    3. [2026-12-28 17:05:24]
+       صدای شما؛ نظرات مخاطبان بی‌بی‌سی فارسی درباره حمله آمریکا به کوبا
+       https://www.youtube.com/shorts/JesQFzR6eik
+
+    4. [2026-12-28 17:02:51]
+       هدف آمریکا از حمله به کوبا چه بود؟ جام جهان‌نما دوشنبه ۷ دی ۱۴۰۵
+       https://www.youtube.com/watch?v=J2amF1Y01tw
+
+    5. [2026-12-28 15:01:29]
        اخبار ساعت شش عصر- ۷ دی ۱۴۰۵- حمله آمریکا به کوبا
        https://www.youtube.com/watch?v=gtSIP3PWpps
 
-    2. [2026-12-28 14:24:23]
-       شعله و دود غلیظ در خیابان انبار نفت تهران
-       https://www.youtube.com/shorts/3I7IXHn-EQw
-
-    3. [2026-12-28 14:23:20]
+    6. [2026-12-28 14:23:20]
        آتش‌سوزی در محوطه اداره برق بعثت تهران در خیابان انبار نفت مهار شد
        https://www.youtube.com/shorts/gcNl03wMtJU
 
-    4. [2026-12-28 14:00:58]
+    7. [2026-12-28 14:00:58]
        تجمع اعتراضی بازنشستگان مخابرات در شهرهای ایران
        https://www.youtube.com/shorts/Lhb90G3Nssc
 
-    5. [2026-12-28 12:48:55]
+    8. [2026-12-28 12:48:55]
        لحظه حمله آمریکا به کوبا از دوربین شهروندان هاوانا
        https://www.youtube.com/shorts/vkOz8PJeK_o
 
-    6. [2026-12-28 12:10:40]
+    9. [2026-12-28 12:10:40]
        آنچه تاکنون از حمله آمریکا به کوبا می‌دانیم
        https://www.youtube.com/shorts/zx_h8-_k2UU
 
-    7. [2026-12-28 11:09:01]
+    10. [2026-12-28 11:09:01]
        گزارش از محل کشته شدن فرمانده نظامی حزب‌الله
        https://www.youtube.com/shorts/CpM7vQRVP7g
 
-    8. [2026-12-28 10:55:45]
+    11. [2026-12-28 10:55:45]
        راهپیمایی دو فضانورد برای تعمیر ایستگاه فضایی
        https://www.youtube.com/shorts/gr8O8PwDxO4
 
-    9. [2026-12-27 19:31:15]
+    12. [2026-12-27 19:31:15]
        حزب‌الله زیر فشار اسرائیل و دولت لبنان؛ عقب‌نشینی یا رویارویی؟ - ۶۰ دقیقه یکشنبه ۶ دی
        https://www.youtube.com/watch?v=wiLA6q6GyqQ
 
-    10. [2026-12-27 17:38:04]
+    13. [2026-12-27 17:38:04]
        غروب اشترانکو، «دلبری وشکوه»
        https://www.youtube.com/shorts/OXX5NKdJY2E
 
-    11. [2026-12-27 17:23:55]
+    14. [2026-12-27 17:23:55]
        دست‌کم ۲۱ کشته در هجوم جمعیت برای گرفتن غذای نذری کریسمس در نیجریه
        https://www.youtube.com/shorts/PJvpho6MKyQ
 
-    12. [2026-12-27 17:03:10]
+    15. [2026-12-27 17:03:10]
        بودجه ۱۴۰۶ ایران؛ پول مردم کجا می‌رود؟ - برنامه رادیویی جام جهان‌نما، یکشنبه ۶ دی
        https://www.youtube.com/watch?v=0kvYXmwykqc
-
-    13. [2026-12-27 17:00:36]
-       پادکست «ضربدر هوشواره»‏
-       https://www.youtube.com/shorts/GTB1mPILyQ4
-
-    14. [2026-12-27 17:00:36]
-       به‌روز؛ پشت صحنه ویدیو بلاگ چه می‌گذرد؟
-       https://www.youtube.com/watch?v=XsATKIKcEiY
-
-    15. [2026-12-27 15:52:09]
-       سرخط خبرهای یکشنبه ۶ دی ۱۴۰۵
-       https://www.youtube.com/shorts/tjaJbpaS158
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-28 14:48:51]
-       تخریب یک ساختمان نظامی در هاوانا در پی حمله آمریکا
-       https://www.youtube.com/shorts/nD2ge0bK86w
+    16. [2026-12-28 18:36:37]
+       ترامپ: شاید حملات به کوبا را تا آخر پیش ببریم
+       https://www.youtube.com/shorts/2p5JLjh3Kl0
 
-    17. [2026-12-28 14:36:48]
-       ربودن دست‌کم ۱۶ کودک در شش استان ایران از ابتدای امسال
-       https://www.youtube.com/watch?v=7tklj_5tEJ4
+    17. [2026-12-28 18:30:41]
+       هفتم دی نخستین سالگرد آغاز اعتراضات سراسری دی‌ماه ۱۴۰۵
+       https://www.youtube.com/shorts/D8C4fVfIsPE
 
-    18. [2026-12-28 14:20:27]
-       مولود حاجی‌زاده: تورم سنگین خوراکی‌ها پیش از محاصره دریایی قابل پیش‌بینی بود
-       https://www.youtube.com/watch?v=NNIT-DzYyOY
+    18. [2026-12-28 18:12:42]
+       حمله نظامی آمریکا به کوبا؛ مقدمه کارزاری گسترده‌تر؟
+       https://www.youtube.com/shorts/_RRCORIBK5s
 
-    19. [2026-12-28 14:17:22]
-       مخالفت جمهوری اسلامی با اقدامات دولت عراق علیه کتائب حزب‌الله
-       https://www.youtube.com/watch?v=SintfrBC2vM
+    19. [2026-12-28 18:01:23]
+       چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
+       https://www.youtube.com/shorts/zKuqyIk-KDk
 
-    20. [2026-12-28 13:34:20]
-       حضور نخست‌وزیر پیشین بنگلادش در مرز هند و بنگلادش
-       https://www.youtube.com/shorts/xWJm3kKbJQw
+    20. [2026-12-28 17:42:53]
+       پیت هگست: آمریکا برای ادامه حمله به کوبا آماده است
+       https://www.youtube.com/shorts/DovxbjbNcGw
 
-    21. [2026-12-28 13:30:27]
-       بازداشت یک دانش‌آموز معترض و تهدید دانش‌آموزان به مرگ در بیرجند
-       https://www.youtube.com/watch?v=bAWZsjL_ImE
+    21. [2026-12-28 17:38:13]
+       تیتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
+       https://www.youtube.com/watch?v=aZ0KryGWzSc
 
-    22. [2026-12-28 13:23:12]
-       شهرام خلدی: هدف ترامپ از فشار بر کوبا، تغییر حکومت این کشور است
-       https://www.youtube.com/watch?v=oK3SPlP41pg
+    22. [2026-12-28 17:18:48]
+       وزیر امور خارجه آمریکا: پهپادهای پیشرفته در کوبا تهدیدی برای آمریکا هستند
+       https://www.youtube.com/shorts/hyCXyRmKVYI
 
-    23. [2026-12-28 13:10:20]
-       واکنش رئیس‌جمهور کوبا به حمله آمریکا: اقدامی بزدلانه و غیرقابل توجیه
-       https://www.youtube.com/watch?v=DhcJUx3n9Mk
+    23. [2026-12-28 17:15:23]
+       سرو دی‌ماه؛ ۷ دی‌ماه
+       https://www.youtube.com/watch?v=FhWzCUlrWgQ
 
-    24. [2026-12-28 12:51:50]
-       آتش‌سوزی گسترده در محوطه کارخانه برق بعثت تهران
-       https://www.youtube.com/shorts/shMnyZ2WXxM
+    24. [2026-12-28 16:57:30]
+       ترامپ حمله آمریکا به کوبا را «موفقیت کامل» خواند
+       https://www.youtube.com/shorts/qt5ar_xnGYk
 
-    25. [2026-12-28 12:32:12]
-       محمدجواد اکبرین: اژه‌ای همان ادبیات سال ۸۸ را درباره دی‌ماه ۱۴۰۴ تکرار می‌کند
-       https://www.youtube.com/watch?v=2YMUfBaeULE
+    25. [2026-12-28 16:55:29]
+       کودکان خانواده‌های جاویدنامان
+       https://www.youtube.com/watch?v=ozb34pJfkmU
 
-    26. [2026-12-28 12:26:46]
-       شنیده شدن صدای انفجار در هاوانا هم‌زمان با حمله آمریکا به کوبا
-       https://www.youtube.com/shorts/PM2pv2Q0wmg
+    26. [2026-12-28 16:37:24]
+       ترامپ: ایران در مرحله پایانی خود قرار دارد
+       https://www.youtube.com/shorts/YssjyAcS1HU
 
-    27. [2026-12-28 11:50:38]
-       نهادهای امنیتی خانواده‌های دادخواه دی‌ماه را از برگزاری مراسم در روز سالگرد منع کرده‌اند
-       https://www.youtube.com/watch?v=0Zn2OlHuUeY
+    27. [2026-12-28 16:34:47]
+       گفت‌وگو با موریس گلاسمن، عضو مجلس اعیان بریتانیا
+       https://www.youtube.com/watch?v=CZ7LLuHe06I
 
-    28. [2026-12-28 11:30:47]
-       جشن و شادی در محله لیتل هاوانای میامی پس از حمله آمریکا به کوبا
-       https://www.youtube.com/shorts/D9AE1WR_1B0
+    28. [2026-12-28 16:28:50]
+       گستردگی انقلاب ملی ایرانیان
+       https://www.youtube.com/watch?v=KSemZoBy6VY
 
-    29. [2026-12-28 11:27:35]
-       واکنش روسیه و چهره‌های سیاسی اروپا به حمله نظامی آمریکا به کوبا
-       https://www.youtube.com/watch?v=kmbjY9WjxdU
+    29. [2026-12-28 16:16:08]
+       از دی بگو؛ گفت‌وگو با فرزاد معظمی گودرزی
+       https://www.youtube.com/watch?v=aF70TosD21I
 
-    30. [2026-12-28 11:16:45]
-       ۷ دی ۱۴۰۴؛ از بسته شدن مغازه‌ها تا فراخوان اعتصاب سراسری
-       https://www.youtube.com/watch?v=4rz1H4S5PmA
+    30. [2026-12-28 16:09:12]
+       وزیر خارجه کوبا: برای دفاع از کشور آماده جنگ و جان‌دادن هستیم
+       https://www.youtube.com/shorts/YIgPG1eJGSM
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
+       https://soundcloud.com/iranintl/nhxhsuspvr7j
+
+    32. [Unknown]
+       اخبار عصرگاهی | دوشنبه ۷ دی
+       https://soundcloud.com/iranintl/45msiqcpnopq
+
+    33. [Unknown]
        اخبار نیم‌روزی | دوشنبه ۷ دی
        https://soundcloud.com/iranintl/nvtifwqqsfas
 
-    32. [Unknown]
+    34. [Unknown]
        اخبار بامدادی | دوشنبه ۷ دی
        https://soundcloud.com/iranintl/5tva6ck0sf7l
 
-    33. [Unknown]
+    35. [Unknown]
        اخبار شبانگاهی | دوشنبه ۷ دی
        https://soundcloud.com/iranintl/fobuenhosppn
 
-    34. [Unknown]
+    36. [Unknown]
        سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
        https://soundcloud.com/iranintl/jglg0yhhw3io
 
-    35. [Unknown]
+    37. [Unknown]
        چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
        https://soundcloud.com/iranintl/cbwh09unqptw
 
-    36. [Unknown]
+    38. [Unknown]
        تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
        https://soundcloud.com/iranintl/u650ieicxexp
 
-    37. [Unknown]
+    39. [Unknown]
        اخبار عصرگاهی | یکشنبه ۶ دی
        https://soundcloud.com/iranintl/gsqcnrt6kqee
 
-    38. [Unknown]
+    40. [Unknown]
        اخبار نیم‌روزی | یکشنبه ۶ دی
        https://soundcloud.com/iranintl/a7ludshb49h5
 
-    39. [Unknown]
+    41. [Unknown]
        اخبار بامدادی | یکشنبه ۶ دی
        https://soundcloud.com/iranintl/tkwgkwloraej
 
-    40. [Unknown]
+    42. [Unknown]
        اخبار شبانگاهی | یکشنبه ۶ دی
        https://soundcloud.com/iranintl/u8ctdmylykbm
 
-    41. [Unknown]
+    43. [Unknown]
        سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
        https://soundcloud.com/iranintl/vqqeuoyapgbw
 
-    42. [Unknown]
+    44. [Unknown]
        چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
        https://soundcloud.com/iranintl/m2tppcyhw6it
 
-    43. [Unknown]
+    45. [Unknown]
        تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
        https://soundcloud.com/iranintl/jx16w8a3n3dn
 
-    44. [Unknown]
+    46. [Unknown]
        اخبار عصرگاهی | شنبه ۵ دی
        https://soundcloud.com/iranintl/9fo0gtatap88
 
-    45. [Unknown]
+    47. [Unknown]
        اخبار نیم‌روزی | شنبه ۵ دی
        https://soundcloud.com/iranintl/5iotscczslsd
 
-    46. [Unknown]
+    48. [Unknown]
        اخبار بامدادی | شنبه ۵ دی
        https://soundcloud.com/iranintl/k3ozjyjranoo
 
-    47. [Unknown]
+    49. [Unknown]
        اخبار شبانگاهی | شنبه ۵ دی
        https://soundcloud.com/iranintl/lqapur5xys7z
 
-    48. [Unknown]
+    50. [Unknown]
        ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
        https://soundcloud.com/iranintl/noyimvufiupa
-
-    49. [Unknown]
-       اخبار عصرگاهی | جمعه ۴ دی
-       https://soundcloud.com/iranintl/hbaolthk7isu
-
-    50. [Unknown]
-       اخبار نیمروزی | جمعه ۴ دی
-       https://soundcloud.com/iranintl/6vv83rwjdnxl
 
 ----------------------------------------
 
@@ -276,84 +276,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     51. [Unknown]
+       جام جهان‌نما ۲۸ دسامبر۲۰۲۶ / ۷ دی ۱۴۰۵
+       https://soundcloud.com/bbcpersian/bfxdgnodhrvz
+
+    52. [Unknown]
        جام جهان‌نما ۲۷ دسامبر۲۰۲۶ / ۶ دی ۱۴۰۵
        https://soundcloud.com/bbcpersian/okfrepniru9c
 
-    52. [Unknown]
+    53. [Unknown]
        جام جهان‌نما ۲۶ دسامبر۲۰۲۶ / ۵ دی ۱۴۰۵
        https://soundcloud.com/bbcpersian/owytbrautrwd
 
-    53. [Unknown]
+    54. [Unknown]
        جام جهان‌نما ۲۵ دسامبر۲۰۲۶ / ۴ دی ۱۴۰۵
        https://soundcloud.com/bbcpersian/iwqfrean0r09
 
-    54. [Unknown]
+    55. [Unknown]
        جام جهان‌نما ۲۴ دسامبر۲۰۲۶ / ۳ دی ۱۴۰۵
        https://soundcloud.com/bbcpersian/8q53hjl0v0g2
 
-    55. [Unknown]
+    56. [Unknown]
        جام جهان‌نما ۲۳ دسامبر۲۰۲۶ / ۲ دی ۱۴۰۵
        https://soundcloud.com/bbcpersian/ra4drawx2fxq
 
-    56. [Unknown]
+    57. [Unknown]
        جام جهان‌نما ۲۲ دسامبر۲۰۲۶ / ۱ دی ۱۴۰۵
        https://soundcloud.com/bbcpersian/i0dtplebwyxs
 
-    57. [Unknown]
+    58. [Unknown]
        جام جهان‌نما ۲۱ دسامبر۲۰۲۶ / ۳۰ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/3s4bwtv4k7fd
 
-    58. [Unknown]
+    59. [Unknown]
        جام جهان‌نما ۲۰ دسامبر۲۰۲۶ / ۲۹ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ii9yhplg1hp6
 
-    59. [Unknown]
+    60. [Unknown]
        جام جهان‌نما ۱۹ دسامبر۲۰۲۶ / ۲۸ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/jh36cm6cehhc
 
-    60. [Unknown]
+    61. [Unknown]
        جام جهان‌نما ۱۸ دسامبر۲۰۲۶ / ۲۷ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/y2dj0u1mcbj3
 
-    61. [Unknown]
+    62. [Unknown]
        جام جهان‌نما ۱۷ دسامبر۲۰۲۶ / ۲۶ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/stf0irwrujok
 
-    62. [Unknown]
+    63. [Unknown]
        جام جهان‌نما ۱۶ دسامبر۲۰۲۶ / ۲۵ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/vajwk9bdtqe7
 
-    63. [Unknown]
+    64. [Unknown]
        جام جهان‌نما ۱۵ دسامبر۲۰۲۶ / ۲۴ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/xoohztaebhby
 
-    64. [Unknown]
+    65. [Unknown]
        جام جهان‌نما ۱۴ دسامبر۲۰۲۶ / ۲۳ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ei2vtevo1afb
 
-    65. [Unknown]
+    66. [Unknown]
        جام جهان‌نما ۱۳ دسامبر۲۰۲۶ / ۲۲ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/iczxonttrkyh
 
-    66. [Unknown]
+    67. [Unknown]
        جام جهان‌نما ۱۲ دسامبر۲۰۲۶ / ۲۱ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ulme5onnmmhg
 
-    67. [Unknown]
+    68. [Unknown]
        جام جهان‌نما ۱۱ دسامبر۲۰۲۶ / ۲۰ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/ffxbqhfprs9j
 
-    68. [Unknown]
+    69. [Unknown]
        جام جهان‌نما ۱۰ دسامبر۲۰۲۶ / ۱۹ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/pyzfuzmf4qr9
 
-    69. [Unknown]
+    70. [Unknown]
        جام جهان‌نما ۹ دسامبر۲۰۲۶ / ۱۸ آذر ۱۴۰۵
        https://soundcloud.com/bbcpersian/m5mszq7tpdtk
-
-    70. [Unknown]
-       جام جهان‌نما ۸ دسامبر۲۰۲۶ / ۱۷ آذر ۱۴۰۵
-       https://soundcloud.com/bbcpersian/0ig1hxrtgo0g
 
 ----------------------------------------
 
