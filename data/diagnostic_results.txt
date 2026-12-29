@@ -7,7 +7,7 @@ Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmV
 Found 15 videos in feed
 1. حمله آمریکا به هاوانا؛ آغاز پایان حکومت کمونیستی کوبا رقم خورد؟ - ۶۰ دقیقه دوشنبه ۷ دی
    https://www.youtube.com/watch?v=RwupGCRo-Lg
-   2026-12-28T18:00:00+00:00
+   2026-12-28T19:31:41+00:00
 2. روایت شاهدان عینی از حمله آمریکا به کوبا
    https://www.youtube.com/shorts/Yu1YIuNUUI8
    2026-12-28T18:10:11+00:00
@@ -69,323 +69,147 @@ Keyword matches:
 
 Item: platform=youtube, id=UCHZk9MrT3DGWmVqdsj5y0EA, keywords=['۶۰ دقیقه']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. حمله آمریکا به هاوانا؛ آغاز پایان حکومت کمونیستی کوبا رقم خورد؟ - ۶۰ دقیقه دوشنبه ۷ دی
-   https://www.youtube.com/watch?v=RwupGCRo-Lg
-   2026-12-28T18:00:00+00:00
-2. روایت شاهدان عینی از حمله آمریکا به کوبا
-   https://www.youtube.com/shorts/Yu1YIuNUUI8
-   2026-12-28T18:10:11+00:00
-3. صدای شما؛ نظرات مخاطبان بی‌بی‌سی فارسی درباره حمله آمریکا به کوبا
-   https://www.youtube.com/shorts/JesQFzR6eik
-   2026-12-28T17:05:24+00:00
-4. هدف آمریکا از حمله به کوبا چه بود؟ جام جهان‌نما دوشنبه ۷ دی ۱۴۰۵
-   https://www.youtube.com/watch?v=J2amF1Y01tw
-   2026-12-28T17:02:51+00:00
-5. اخبار ساعت شش عصر- ۷ دی ۱۴۰۵- حمله آمریکا به کوبا
-   https://www.youtube.com/watch?v=gtSIP3PWpps
-   2026-12-28T15:01:29+00:00
-6. آتش‌سوزی در محوطه اداره برق بعثت تهران در خیابان انبار نفت مهار شد
-   https://www.youtube.com/shorts/gcNl03wMtJU
-   2026-12-28T14:23:20+00:00
-7. تجمع اعتراضی بازنشستگان مخابرات در شهرهای ایران
-   https://www.youtube.com/shorts/Lhb90G3Nssc
-   2026-12-28T14:00:58+00:00
-8. لحظه حمله آمریکا به کوبا از دوربین شهروندان هاوانا
-   https://www.youtube.com/shorts/vkOz8PJeK_o
-   2026-12-28T12:48:55+00:00
-9. آنچه تاکنون از حمله آمریکا به کوبا می‌دانیم
-   https://www.youtube.com/shorts/zx_h8-_k2UU
-   2026-12-28T12:10:40+00:00
-10. گزارش از محل کشته شدن فرمانده نظامی حزب‌الله
-   https://www.youtube.com/shorts/CpM7vQRVP7g
-   2026-12-28T11:09:01+00:00
-11. راهپیمایی دو فضانورد برای تعمیر ایستگاه فضایی
-   https://www.youtube.com/shorts/gr8O8PwDxO4
-   2026-12-28T10:55:45+00:00
-12. حزب‌الله زیر فشار اسرائیل و دولت لبنان؛ عقب‌نشینی یا رویارویی؟ - ۶۰ دقیقه یکشنبه ۶ دی
-   https://www.youtube.com/watch?v=wiLA6q6GyqQ
-   2026-12-27T19:31:15+00:00
-13. غروب اشترانکو، «دلبری وشکوه»
-   https://www.youtube.com/shorts/OXX5NKdJY2E
-   2026-12-27T17:38:04+00:00
-14. دست‌کم ۲۱ کشته در هجوم جمعیت برای گرفتن غذای نذری کریسمس در نیجریه
-   https://www.youtube.com/shorts/PJvpho6MKyQ
-   2026-12-27T17:23:55+00:00
-15. بودجه ۱۴۰۶ ایران؛ پول مردم کجا می‌رود؟ - برنامه رادیویی جام جهان‌نما، یکشنبه ۶ دی
-   https://www.youtube.com/watch?v=0kvYXmwykqc
-   2026-12-27T17:03:10+00:00
-Keyword matches:
-  [MATCH] حمله آمریکا به هاوانا؛ آغاز پایان حکومت کمونیستی کوبا رقم خورد؟ - ۶۰ دقیقه دوشنبه ۷ دی
-  [    ] روایت شاهدان عینی از حمله آمریکا به کوبا
-  [    ] صدای شما؛ نظرات مخاطبان بی‌بی‌سی فارسی درباره حمله آمریکا به کوبا
-  [    ] هدف آمریکا از حمله به کوبا چه بود؟ جام جهان‌نما دوشنبه ۷ دی ۱۴۰۵
-  [    ] اخبار ساعت شش عصر- ۷ دی ۱۴۰۵- حمله آمریکا به کوبا
-  [    ] آتش‌سوزی در محوطه اداره برق بعثت تهران در خیابان انبار نفت مهار شد
-  [    ] تجمع اعتراضی بازنشستگان مخابرات در شهرهای ایران
-  [    ] لحظه حمله آمریکا به کوبا از دوربین شهروندان هاوانا
-  [    ] آنچه تاکنون از حمله آمریکا به کوبا می‌دانیم
-  [    ] گزارش از محل کشته شدن فرمانده نظامی حزب‌الله
-  [    ] راهپیمایی دو فضانورد برای تعمیر ایستگاه فضایی
-  [MATCH] حزب‌الله زیر فشار اسرائیل و دولت لبنان؛ عقب‌نشینی یا رویارویی؟ - ۶۰ دقیقه یکشنبه ۶ دی
-  [    ] غروب اشترانکو، «دلبری وشکوه»
-  [    ] دست‌کم ۲۱ کشته در هجوم جمعیت برای گرفتن غذای نذری کریسمس در نیجریه
-  [    ] بودجه ۱۴۰۶ ایران؛ پول مردم کجا می‌رود؟ - برنامه رادیویی جام جهان‌نما، یکشنبه ۶ دی
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار بامدادی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. ترامپ: شاید حملات به کوبا را تا آخر پیش ببریم
-   https://www.youtube.com/shorts/2p5JLjh3Kl0
-   2026-12-28T18:36:37+00:00
-2. هفتم دی نخستین سالگرد آغاز اعتراضات سراسری دی‌ماه ۱۴۰۵
-   https://www.youtube.com/shorts/D8C4fVfIsPE
-   2026-12-28T18:30:41+00:00
-3. حمله نظامی آمریکا به کوبا؛ مقدمه کارزاری گسترده‌تر؟
-   https://www.youtube.com/shorts/_RRCORIBK5s
-   2026-12-28T18:12:42+00:00
-4. چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
-   https://www.youtube.com/shorts/zKuqyIk-KDk
-   2026-12-28T18:01:23+00:00
-5. پیت هگست: آمریکا برای ادامه حمله به کوبا آماده است
-   https://www.youtube.com/shorts/DovxbjbNcGw
-   2026-12-28T17:42:53+00:00
-6. تیتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
-   https://www.youtube.com/watch?v=aZ0KryGWzSc
-   2026-12-28T17:38:13+00:00
-7. وزیر امور خارجه آمریکا: پهپادهای پیشرفته در کوبا تهدیدی برای آمریکا هستند
-   https://www.youtube.com/shorts/hyCXyRmKVYI
-   2026-12-28T17:18:48+00:00
-8. سرو دی‌ماه؛ ۷ دی‌ماه
-   https://www.youtube.com/watch?v=FhWzCUlrWgQ
-   2026-12-28T17:15:23+00:00
-9. ترامپ حمله آمریکا به کوبا را «موفقیت کامل» خواند
-   https://www.youtube.com/shorts/qt5ar_xnGYk
-   2026-12-28T16:57:30+00:00
-10. کودکان خانواده‌های جاویدنامان
-   https://www.youtube.com/watch?v=ozb34pJfkmU
-   2026-12-28T16:55:29+00:00
-11. ترامپ: ایران در مرحله پایانی خود قرار دارد
-   https://www.youtube.com/shorts/YssjyAcS1HU
-   2026-12-28T16:37:24+00:00
-12. گفت‌وگو با موریس گلاسمن، عضو مجلس اعیان بریتانیا
-   https://www.youtube.com/watch?v=CZ7LLuHe06I
-   2026-12-28T16:34:47+00:00
-13. گستردگی انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=KSemZoBy6VY
-   2026-12-28T16:28:50+00:00
-14. از دی بگو؛ گفت‌وگو با فرزاد معظمی گودرزی
-   https://www.youtube.com/watch?v=aF70TosD21I
-   2026-12-28T16:16:08+00:00
-15. وزیر خارجه کوبا: برای دفاع از کشور آماده جنگ و جان‌دادن هستیم
-   https://www.youtube.com/shorts/YIgPG1eJGSM
-   2026-12-28T16:09:12+00:00
-Keyword matches:
-  [    ] ترامپ: شاید حملات به کوبا را تا آخر پیش ببریم
-  [    ] هفتم دی نخستین سالگرد آغاز اعتراضات سراسری دی‌ماه ۱۴۰۵
-  [    ] حمله نظامی آمریکا به کوبا؛ مقدمه کارزاری گسترده‌تر؟
-  [    ] چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
-  [    ] پیت هگست: آمریکا برای ادامه حمله به کوبا آماده است
-  [    ] تیتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
-  [    ] وزیر امور خارجه آمریکا: پهپادهای پیشرفته در کوبا تهدیدی برای آمریکا هستند
-  [    ] سرو دی‌ماه؛ ۷ دی‌ماه
-  [    ] ترامپ حمله آمریکا به کوبا را «موفقیت کامل» خواند
-  [    ] کودکان خانواده‌های جاویدنامان
-  [    ] ترامپ: ایران در مرحله پایانی خود قرار دارد
-  [    ] گفت‌وگو با موریس گلاسمن، عضو مجلس اعیان بریتانیا
-  [    ] گستردگی انقلاب ملی ایرانیان
-  [    ] از دی بگو؛ گفت‌وگو با فرزاد معظمی گودرزی
-  [    ] وزیر خارجه کوبا: برای دفاع از کشور آماده جنگ و جان‌دادن هستیم
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار شبانگاهی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. ترامپ: شاید حملات به کوبا را تا آخر پیش ببریم
-   https://www.youtube.com/shorts/2p5JLjh3Kl0
-   2026-12-28T18:36:37+00:00
-2. هفتم دی نخستین سالگرد آغاز اعتراضات سراسری دی‌ماه ۱۴۰۵
-   https://www.youtube.com/shorts/D8C4fVfIsPE
-   2026-12-28T18:30:41+00:00
-3. حمله نظامی آمریکا به کوبا؛ مقدمه کارزاری گسترده‌تر؟
-   https://www.youtube.com/shorts/_RRCORIBK5s
-   2026-12-28T18:12:42+00:00
-4. چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
-   https://www.youtube.com/shorts/zKuqyIk-KDk
-   2026-12-28T18:01:23+00:00
-5. پیت هگست: آمریکا برای ادامه حمله به کوبا آماده است
-   https://www.youtube.com/shorts/DovxbjbNcGw
-   2026-12-28T17:42:53+00:00
-6. تیتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
-   https://www.youtube.com/watch?v=aZ0KryGWzSc
-   2026-12-28T17:38:13+00:00
-7. وزیر امور خارجه آمریکا: پهپادهای پیشرفته در کوبا تهدیدی برای آمریکا هستند
-   https://www.youtube.com/shorts/hyCXyRmKVYI
-   2026-12-28T17:18:48+00:00
-8. سرو دی‌ماه؛ ۷ دی‌ماه
-   https://www.youtube.com/watch?v=FhWzCUlrWgQ
-   2026-12-28T17:15:23+00:00
-9. ترامپ حمله آمریکا به کوبا را «موفقیت کامل» خواند
-   https://www.youtube.com/shorts/qt5ar_xnGYk
-   2026-12-28T16:57:30+00:00
-10. کودکان خانواده‌های جاویدنامان
-   https://www.youtube.com/watch?v=ozb34pJfkmU
-   2026-12-28T16:55:29+00:00
-11. ترامپ: ایران در مرحله پایانی خود قرار دارد
-   https://www.youtube.com/shorts/YssjyAcS1HU
-   2026-12-28T16:37:24+00:00
-12. گفت‌وگو با موریس گلاسمن، عضو مجلس اعیان بریتانیا
-   https://www.youtube.com/watch?v=CZ7LLuHe06I
-   2026-12-28T16:34:47+00:00
-13. گستردگی انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=KSemZoBy6VY
-   2026-12-28T16:28:50+00:00
-14. از دی بگو؛ گفت‌وگو با فرزاد معظمی گودرزی
-   https://www.youtube.com/watch?v=aF70TosD21I
-   2026-12-28T16:16:08+00:00
-15. وزیر خارجه کوبا: برای دفاع از کشور آماده جنگ و جان‌دادن هستیم
-   https://www.youtube.com/shorts/YIgPG1eJGSM
-   2026-12-28T16:09:12+00:00
-Keyword matches:
-  [    ] ترامپ: شاید حملات به کوبا را تا آخر پیش ببریم
-  [    ] هفتم دی نخستین سالگرد آغاز اعتراضات سراسری دی‌ماه ۱۴۰۵
-  [    ] حمله نظامی آمریکا به کوبا؛ مقدمه کارزاری گسترده‌تر؟
-  [    ] چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
-  [    ] پیت هگست: آمریکا برای ادامه حمله به کوبا آماده است
-  [    ] تیتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
-  [    ] وزیر امور خارجه آمریکا: پهپادهای پیشرفته در کوبا تهدیدی برای آمریکا هستند
-  [    ] سرو دی‌ماه؛ ۷ دی‌ماه
-  [    ] ترامپ حمله آمریکا به کوبا را «موفقیت کامل» خواند
-  [    ] کودکان خانواده‌های جاویدنامان
-  [    ] ترامپ: ایران در مرحله پایانی خود قرار دارد
-  [    ] گفت‌وگو با موریس گلاسمن، عضو مجلس اعیان بریتانیا
-  [    ] گستردگی انقلاب ملی ایرانیان
-  [    ] از دی بگو؛ گفت‌وگو با فرزاد معظمی گودرزی
-  [    ] وزیر خارجه کوبا: برای دفاع از کشور آماده جنگ و جان‌دادن هستیم
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار بامدادی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
+1. اخبار شبانگاهی | سه‌شنبه ۸ دی
+   https://soundcloud.com/iranintl/rgfloqeqvtvs
+   Unknown
+2. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
+   https://soundcloud.com/iranintl/rkghbmkzsmlr
+   Unknown
+3. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
+   https://soundcloud.com/iranintl/mblpaz4x9bei
+   Unknown
+4. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
+   https://soundcloud.com/iranintl/fpq9bjzzeylw
+   Unknown
+5. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
    https://soundcloud.com/iranintl/nhxhsuspvr7j
    Unknown
-2. اخبار عصرگاهی | دوشنبه ۷ دی
+6. اخبار عصرگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/45msiqcpnopq
    Unknown
-3. اخبار نیم‌روزی | دوشنبه ۷ دی
+7. اخبار نیم‌روزی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/nvtifwqqsfas
    Unknown
-4. اخبار بامدادی | دوشنبه ۷ دی
+8. اخبار بامدادی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/5tva6ck0sf7l
    Unknown
-5. اخبار شبانگاهی | دوشنبه ۷ دی
+9. اخبار شبانگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/fobuenhosppn
    Unknown
-6. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+10. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
    https://soundcloud.com/iranintl/jglg0yhhw3io
    Unknown
-7. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
+11. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
    https://soundcloud.com/iranintl/cbwh09unqptw
    Unknown
-8. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
+12. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
    https://soundcloud.com/iranintl/u650ieicxexp
    Unknown
-9. اخبار عصرگاهی | یکشنبه ۶ دی
+13. اخبار عصرگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/gsqcnrt6kqee
    Unknown
-10. اخبار نیم‌روزی | یکشنبه ۶ دی
+14. اخبار نیم‌روزی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/a7ludshb49h5
    Unknown
-11. اخبار بامدادی | یکشنبه ۶ دی
+15. اخبار بامدادی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/tkwgkwloraej
    Unknown
-12. اخبار شبانگاهی | یکشنبه ۶ دی
+16. اخبار شبانگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/u8ctdmylykbm
    Unknown
-13. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
+17. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
    https://soundcloud.com/iranintl/vqqeuoyapgbw
    Unknown
-14. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
+18. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
    https://soundcloud.com/iranintl/m2tppcyhw6it
    Unknown
-15. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
+19. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
    https://soundcloud.com/iranintl/jx16w8a3n3dn
    Unknown
-16. اخبار عصرگاهی | شنبه ۵ دی
+20. اخبار عصرگاهی | شنبه ۵ دی
    https://soundcloud.com/iranintl/9fo0gtatap88
    Unknown
-17. اخبار نیم‌روزی | شنبه ۵ دی
+21. اخبار نیم‌روزی | شنبه ۵ دی
    https://soundcloud.com/iranintl/5iotscczslsd
    Unknown
-18. اخبار بامدادی | شنبه ۵ دی
+22. اخبار بامدادی | شنبه ۵ دی
    https://soundcloud.com/iranintl/k3ozjyjranoo
    Unknown
-19. اخبار شبانگاهی | شنبه ۵ دی
+23. اخبار شبانگاهی | شنبه ۵ دی
    https://soundcloud.com/iranintl/lqapur5xys7z
    Unknown
-20. ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
+24. ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
    https://soundcloud.com/iranintl/noyimvufiupa
    Unknown
-21. اخبار عصرگاهی | جمعه ۴ دی
+25. اخبار عصرگاهی | جمعه ۴ دی
    https://soundcloud.com/iranintl/hbaolthk7isu
    Unknown
-22. اخبار نیمروزی | جمعه ۴ دی
+26. اخبار نیمروزی | جمعه ۴ دی
    https://soundcloud.com/iranintl/6vv83rwjdnxl
    Unknown
-23. اخبار بامدادی | جمعه ۴ دی
+27. اخبار بامدادی | جمعه ۴ دی
    https://soundcloud.com/iranintl/f9crdzp1s3yj
    Unknown
-24. اخبار شبانگاهی | جمعه ۴ دی
+28. اخبار شبانگاهی | جمعه ۴ دی
    https://soundcloud.com/iranintl/xktbi8a89tkg
    Unknown
-25. ۲۴ با فرداد فرحزاد: تاکید آیزنکوت بر ادامه جنگ
+29. ۲۴ با فرداد فرحزاد: تاکید آیزنکوت بر ادامه جنگ
    https://soundcloud.com/iranintl/kcojozpvjhde
    Unknown
-26. دومینو: کمبود منابع انرژی در سراسر ایران
+30. دومینو: کمبود منابع انرژی در سراسر ایران
    https://soundcloud.com/iranintl/kvwnrms8pdjn
    Unknown
-27. اخبار عصرگاهی | پنج‌شنبه ۳ دی
+31. اخبار عصرگاهی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/bkkvf81ukb0e
    Unknown
-28. اخبار نیمروزی | پنج‌شنبه ۳ دی
+32. اخبار نیمروزی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/dzts5yybtlkt
    Unknown
-29. اخبار بامدادی | پنج‌شنبه ۳ دی
+33. اخبار بامدادی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/e1lk7qafbc8a
    Unknown
-30. اخبار شبانگاهی | پنج‌شنبه ۳ دی
+34. اخبار شبانگاهی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/melqr7bn1myp
    Unknown
-31. ۲۴ با فرداد فرحزاد: ترامپ: فعلا برنامه‌ای برای حمله به جمهوری‌اسلامی نداریم
+35. ۲۴ با فرداد فرحزاد: ترامپ: فعلا برنامه‌ای برای حمله به جمهوری‌اسلامی نداریم
    https://soundcloud.com/iranintl/sz0n0pvkokzq
    Unknown
-32. چشم‌انداز: آیا اعتراضات دی ماه یک «انقلاب» بود؟
+36. چشم‌انداز: آیا اعتراضات دی ماه یک «انقلاب» بود؟
    https://soundcloud.com/iranintl/p55za5z2pcwp
    Unknown
-33. تیتراول با نیوشا صارمی: مخالفت آیزنکوت با تعیین سرنگونی جمهوری اسلامی به‌عنوان هدف جنگ
+37. تیتراول با نیوشا صارمی: مخالفت آیزنکوت با تعیین سرنگونی جمهوری اسلامی به‌عنوان هدف جنگ
    https://soundcloud.com/iranintl/m4klk75tsova
    Unknown
-34. اخبار عصرگاهی | چهارشنبه ۲ دی
+38. اخبار عصرگاهی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/j0a5nm6mtjsb
    Unknown
-35. اخبار نیمروزی | چهارشنبه ۲ دی
+39. اخبار نیمروزی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/wyw0phtl0ll2
    Unknown
-36. اخبار بامدادی | چهارشنبه ۲ دی
+40. اخبار بامدادی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/rekjyk1gmeqo
    Unknown
-37. اخبار شبانگاهی | چهارشنبه ۲ دی
-   https://soundcloud.com/iranintl/xgdbrpghgypq
-   Unknown
-38. ۲۴ با فرداد فرحزاد: سرنوشت جنگ در گرو دیدار ترامپ و آیزنکوت
-   https://soundcloud.com/iranintl/67hbu23uuiho
-   Unknown
-39. چشم‌انداز: جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر
-   https://soundcloud.com/iranintl/9tok6nuncrwj
-   Unknown
-40. تیتراول با نیوشا صارمی: اقدام بی‌سابقه نتانیاهو درباره ایران هم‌زمان با دیدار ترامپ و آیزنکوت
-   https://soundcloud.com/iranintl/qpc1s6miyj0y
-   Unknown
 Titles:
+  [    ] اخبار شبانگاهی | سه‌شنبه ۸ دی
+  [    ] سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
+  [    ] برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
+  [    ] چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
   [    ] یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
   [    ] اخبار عصرگاهی | دوشنبه ۷ دی
   [    ] اخبار نیم‌روزی | دوشنبه ۷ دی
@@ -422,135 +246,135 @@ Titles:
   [    ] اخبار عصرگاهی | چهارشنبه ۲ دی
   [    ] اخبار نیمروزی | چهارشنبه ۲ دی
   [MATCH] اخبار بامدادی | چهارشنبه ۲ دی
-  [    ] اخبار شبانگاهی | چهارشنبه ۲ دی
-  [    ] ۲۴ با فرداد فرحزاد: سرنوشت جنگ در گرو دیدار ترامپ و آیزنکوت
-  [    ] چشم‌انداز: جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر
-  [    ] تیتراول با نیوشا صارمی: اقدام بی‌سابقه نتانیاهو درباره ایران هم‌زمان با دیدار ترامپ و آیزنکوت
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار نیمروزی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
+1. اخبار شبانگاهی | سه‌شنبه ۸ دی
+   https://soundcloud.com/iranintl/rgfloqeqvtvs
+   Unknown
+2. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
+   https://soundcloud.com/iranintl/rkghbmkzsmlr
+   Unknown
+3. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
+   https://soundcloud.com/iranintl/mblpaz4x9bei
+   Unknown
+4. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
+   https://soundcloud.com/iranintl/fpq9bjzzeylw
+   Unknown
+5. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
    https://soundcloud.com/iranintl/nhxhsuspvr7j
    Unknown
-2. اخبار عصرگاهی | دوشنبه ۷ دی
+6. اخبار عصرگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/45msiqcpnopq
    Unknown
-3. اخبار نیم‌روزی | دوشنبه ۷ دی
+7. اخبار نیم‌روزی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/nvtifwqqsfas
    Unknown
-4. اخبار بامدادی | دوشنبه ۷ دی
+8. اخبار بامدادی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/5tva6ck0sf7l
    Unknown
-5. اخبار شبانگاهی | دوشنبه ۷ دی
+9. اخبار شبانگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/fobuenhosppn
    Unknown
-6. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+10. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
    https://soundcloud.com/iranintl/jglg0yhhw3io
    Unknown
-7. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
+11. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
    https://soundcloud.com/iranintl/cbwh09unqptw
    Unknown
-8. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
+12. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
    https://soundcloud.com/iranintl/u650ieicxexp
    Unknown
-9. اخبار عصرگاهی | یکشنبه ۶ دی
+13. اخبار عصرگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/gsqcnrt6kqee
    Unknown
-10. اخبار نیم‌روزی | یکشنبه ۶ دی
+14. اخبار نیم‌روزی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/a7ludshb49h5
    Unknown
-11. اخبار بامدادی | یکشنبه ۶ دی
+15. اخبار بامدادی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/tkwgkwloraej
    Unknown
-12. اخبار شبانگاهی | یکشنبه ۶ دی
+16. اخبار شبانگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/u8ctdmylykbm
    Unknown
-13. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
+17. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
    https://soundcloud.com/iranintl/vqqeuoyapgbw
    Unknown
-14. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
+18. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
    https://soundcloud.com/iranintl/m2tppcyhw6it
    Unknown
-15. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
+19. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
    https://soundcloud.com/iranintl/jx16w8a3n3dn
    Unknown
-16. اخبار عصرگاهی | شنبه ۵ دی
+20. اخبار عصرگاهی | شنبه ۵ دی
    https://soundcloud.com/iranintl/9fo0gtatap88
    Unknown
-17. اخبار نیم‌روزی | شنبه ۵ دی
+21. اخبار نیم‌روزی | شنبه ۵ دی
    https://soundcloud.com/iranintl/5iotscczslsd
    Unknown
-18. اخبار بامدادی | شنبه ۵ دی
+22. اخبار بامدادی | شنبه ۵ دی
    https://soundcloud.com/iranintl/k3ozjyjranoo
    Unknown
-19. اخبار شبانگاهی | شنبه ۵ دی
+23. اخبار شبانگاهی | شنبه ۵ دی
    https://soundcloud.com/iranintl/lqapur5xys7z
    Unknown
-20. ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
+24. ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
    https://soundcloud.com/iranintl/noyimvufiupa
    Unknown
-21. اخبار عصرگاهی | جمعه ۴ دی
+25. اخبار عصرگاهی | جمعه ۴ دی
    https://soundcloud.com/iranintl/hbaolthk7isu
    Unknown
-22. اخبار نیمروزی | جمعه ۴ دی
+26. اخبار نیمروزی | جمعه ۴ دی
    https://soundcloud.com/iranintl/6vv83rwjdnxl
    Unknown
-23. اخبار بامدادی | جمعه ۴ دی
+27. اخبار بامدادی | جمعه ۴ دی
    https://soundcloud.com/iranintl/f9crdzp1s3yj
    Unknown
-24. اخبار شبانگاهی | جمعه ۴ دی
+28. اخبار شبانگاهی | جمعه ۴ دی
    https://soundcloud.com/iranintl/xktbi8a89tkg
    Unknown
-25. ۲۴ با فرداد فرحزاد: تاکید آیزنکوت بر ادامه جنگ
+29. ۲۴ با فرداد فرحزاد: تاکید آیزنکوت بر ادامه جنگ
    https://soundcloud.com/iranintl/kcojozpvjhde
    Unknown
-26. دومینو: کمبود منابع انرژی در سراسر ایران
+30. دومینو: کمبود منابع انرژی در سراسر ایران
    https://soundcloud.com/iranintl/kvwnrms8pdjn
    Unknown
-27. اخبار عصرگاهی | پنج‌شنبه ۳ دی
+31. اخبار عصرگاهی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/bkkvf81ukb0e
    Unknown
-28. اخبار نیمروزی | پنج‌شنبه ۳ دی
+32. اخبار نیمروزی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/dzts5yybtlkt
    Unknown
-29. اخبار بامدادی | پنج‌شنبه ۳ دی
+33. اخبار بامدادی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/e1lk7qafbc8a
    Unknown
-30. اخبار شبانگاهی | پنج‌شنبه ۳ دی
+34. اخبار شبانگاهی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/melqr7bn1myp
    Unknown
-31. ۲۴ با فرداد فرحزاد: ترامپ: فعلا برنامه‌ای برای حمله به جمهوری‌اسلامی نداریم
+35. ۲۴ با فرداد فرحزاد: ترامپ: فعلا برنامه‌ای برای حمله به جمهوری‌اسلامی نداریم
    https://soundcloud.com/iranintl/sz0n0pvkokzq
    Unknown
-32. چشم‌انداز: آیا اعتراضات دی ماه یک «انقلاب» بود؟
+36. چشم‌انداز: آیا اعتراضات دی ماه یک «انقلاب» بود؟
    https://soundcloud.com/iranintl/p55za5z2pcwp
    Unknown
-33. تیتراول با نیوشا صارمی: مخالفت آیزنکوت با تعیین سرنگونی جمهوری اسلامی به‌عنوان هدف جنگ
+37. تیتراول با نیوشا صارمی: مخالفت آیزنکوت با تعیین سرنگونی جمهوری اسلامی به‌عنوان هدف جنگ
    https://soundcloud.com/iranintl/m4klk75tsova
    Unknown
-34. اخبار عصرگاهی | چهارشنبه ۲ دی
+38. اخبار عصرگاهی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/j0a5nm6mtjsb
    Unknown
-35. اخبار نیمروزی | چهارشنبه ۲ دی
+39. اخبار نیمروزی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/wyw0phtl0ll2
    Unknown
-36. اخبار بامدادی | چهارشنبه ۲ دی
+40. اخبار بامدادی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/rekjyk1gmeqo
    Unknown
-37. اخبار شبانگاهی | چهارشنبه ۲ دی
-   https://soundcloud.com/iranintl/xgdbrpghgypq
-   Unknown
-38. ۲۴ با فرداد فرحزاد: سرنوشت جنگ در گرو دیدار ترامپ و آیزنکوت
-   https://soundcloud.com/iranintl/67hbu23uuiho
-   Unknown
-39. چشم‌انداز: جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر
-   https://soundcloud.com/iranintl/9tok6nuncrwj
-   Unknown
-40. تیتراول با نیوشا صارمی: اقدام بی‌سابقه نتانیاهو درباره ایران هم‌زمان با دیدار ترامپ و آیزنکوت
-   https://soundcloud.com/iranintl/qpc1s6miyj0y
-   Unknown
 Titles:
+  [    ] اخبار شبانگاهی | سه‌شنبه ۸ دی
+  [    ] سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
+  [    ] برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
+  [    ] چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
   [    ] یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
   [    ] اخبار عصرگاهی | دوشنبه ۷ دی
   [    ] اخبار نیم‌روزی | دوشنبه ۷ دی
@@ -587,135 +411,135 @@ Titles:
   [    ] اخبار عصرگاهی | چهارشنبه ۲ دی
   [MATCH] اخبار نیمروزی | چهارشنبه ۲ دی
   [    ] اخبار بامدادی | چهارشنبه ۲ دی
-  [    ] اخبار شبانگاهی | چهارشنبه ۲ دی
-  [    ] ۲۴ با فرداد فرحزاد: سرنوشت جنگ در گرو دیدار ترامپ و آیزنکوت
-  [    ] چشم‌انداز: جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر
-  [    ] تیتراول با نیوشا صارمی: اقدام بی‌سابقه نتانیاهو درباره ایران هم‌زمان با دیدار ترامپ و آیزنکوت
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار شبانگاهی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
+1. اخبار شبانگاهی | سه‌شنبه ۸ دی
+   https://soundcloud.com/iranintl/rgfloqeqvtvs
+   Unknown
+2. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
+   https://soundcloud.com/iranintl/rkghbmkzsmlr
+   Unknown
+3. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
+   https://soundcloud.com/iranintl/mblpaz4x9bei
+   Unknown
+4. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
+   https://soundcloud.com/iranintl/fpq9bjzzeylw
+   Unknown
+5. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
    https://soundcloud.com/iranintl/nhxhsuspvr7j
    Unknown
-2. اخبار عصرگاهی | دوشنبه ۷ دی
+6. اخبار عصرگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/45msiqcpnopq
    Unknown
-3. اخبار نیم‌روزی | دوشنبه ۷ دی
+7. اخبار نیم‌روزی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/nvtifwqqsfas
    Unknown
-4. اخبار بامدادی | دوشنبه ۷ دی
+8. اخبار بامدادی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/5tva6ck0sf7l
    Unknown
-5. اخبار شبانگاهی | دوشنبه ۷ دی
+9. اخبار شبانگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/fobuenhosppn
    Unknown
-6. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+10. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
    https://soundcloud.com/iranintl/jglg0yhhw3io
    Unknown
-7. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
+11. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
    https://soundcloud.com/iranintl/cbwh09unqptw
    Unknown
-8. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
+12. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
    https://soundcloud.com/iranintl/u650ieicxexp
    Unknown
-9. اخبار عصرگاهی | یکشنبه ۶ دی
+13. اخبار عصرگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/gsqcnrt6kqee
    Unknown
-10. اخبار نیم‌روزی | یکشنبه ۶ دی
+14. اخبار نیم‌روزی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/a7ludshb49h5
    Unknown
-11. اخبار بامدادی | یکشنبه ۶ دی
+15. اخبار بامدادی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/tkwgkwloraej
    Unknown
-12. اخبار شبانگاهی | یکشنبه ۶ دی
+16. اخبار شبانگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/u8ctdmylykbm
    Unknown
-13. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
+17. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
    https://soundcloud.com/iranintl/vqqeuoyapgbw
    Unknown
-14. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
+18. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
    https://soundcloud.com/iranintl/m2tppcyhw6it
    Unknown
-15. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
+19. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
    https://soundcloud.com/iranintl/jx16w8a3n3dn
    Unknown
-16. اخبار عصرگاهی | شنبه ۵ دی
+20. اخبار عصرگاهی | شنبه ۵ دی
    https://soundcloud.com/iranintl/9fo0gtatap88
    Unknown
-17. اخبار نیم‌روزی | شنبه ۵ دی
+21. اخبار نیم‌روزی | شنبه ۵ دی
    https://soundcloud.com/iranintl/5iotscczslsd
    Unknown
-18. اخبار بامدادی | شنبه ۵ دی
+22. اخبار بامدادی | شنبه ۵ دی
    https://soundcloud.com/iranintl/k3ozjyjranoo
    Unknown
-19. اخبار شبانگاهی | شنبه ۵ دی
+23. اخبار شبانگاهی | شنبه ۵ دی
    https://soundcloud.com/iranintl/lqapur5xys7z
    Unknown
-20. ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
+24. ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
    https://soundcloud.com/iranintl/noyimvufiupa
    Unknown
-21. اخبار عصرگاهی | جمعه ۴ دی
+25. اخبار عصرگاهی | جمعه ۴ دی
    https://soundcloud.com/iranintl/hbaolthk7isu
    Unknown
-22. اخبار نیمروزی | جمعه ۴ دی
+26. اخبار نیمروزی | جمعه ۴ دی
    https://soundcloud.com/iranintl/6vv83rwjdnxl
    Unknown
-23. اخبار بامدادی | جمعه ۴ دی
+27. اخبار بامدادی | جمعه ۴ دی
    https://soundcloud.com/iranintl/f9crdzp1s3yj
    Unknown
-24. اخبار شبانگاهی | جمعه ۴ دی
+28. اخبار شبانگاهی | جمعه ۴ دی
    https://soundcloud.com/iranintl/xktbi8a89tkg
    Unknown
-25. ۲۴ با فرداد فرحزاد: تاکید آیزنکوت بر ادامه جنگ
+29. ۲۴ با فرداد فرحزاد: تاکید آیزنکوت بر ادامه جنگ
    https://soundcloud.com/iranintl/kcojozpvjhde
    Unknown
-26. دومینو: کمبود منابع انرژی در سراسر ایران
+30. دومینو: کمبود منابع انرژی در سراسر ایران
    https://soundcloud.com/iranintl/kvwnrms8pdjn
    Unknown
-27. اخبار عصرگاهی | پنج‌شنبه ۳ دی
+31. اخبار عصرگاهی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/bkkvf81ukb0e
    Unknown
-28. اخبار نیمروزی | پنج‌شنبه ۳ دی
+32. اخبار نیمروزی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/dzts5yybtlkt
    Unknown
-29. اخبار بامدادی | پنج‌شنبه ۳ دی
+33. اخبار بامدادی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/e1lk7qafbc8a
    Unknown
-30. اخبار شبانگاهی | پنج‌شنبه ۳ دی
+34. اخبار شبانگاهی | پنج‌شنبه ۳ دی
    https://soundcloud.com/iranintl/melqr7bn1myp
    Unknown
-31. ۲۴ با فرداد فرحزاد: ترامپ: فعلا برنامه‌ای برای حمله به جمهوری‌اسلامی نداریم
+35. ۲۴ با فرداد فرحزاد: ترامپ: فعلا برنامه‌ای برای حمله به جمهوری‌اسلامی نداریم
    https://soundcloud.com/iranintl/sz0n0pvkokzq
    Unknown
-32. چشم‌انداز: آیا اعتراضات دی ماه یک «انقلاب» بود؟
+36. چشم‌انداز: آیا اعتراضات دی ماه یک «انقلاب» بود؟
    https://soundcloud.com/iranintl/p55za5z2pcwp
    Unknown
-33. تیتراول با نیوشا صارمی: مخالفت آیزنکوت با تعیین سرنگونی جمهوری اسلامی به‌عنوان هدف جنگ
+37. تیتراول با نیوشا صارمی: مخالفت آیزنکوت با تعیین سرنگونی جمهوری اسلامی به‌عنوان هدف جنگ
    https://soundcloud.com/iranintl/m4klk75tsova
    Unknown
-34. اخبار عصرگاهی | چهارشنبه ۲ دی
+38. اخبار عصرگاهی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/j0a5nm6mtjsb
    Unknown
-35. اخبار نیمروزی | چهارشنبه ۲ دی
+39. اخبار نیمروزی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/wyw0phtl0ll2
    Unknown
-36. اخبار بامدادی | چهارشنبه ۲ دی
+40. اخبار بامدادی | چهارشنبه ۲ دی
    https://soundcloud.com/iranintl/rekjyk1gmeqo
    Unknown
-37. اخبار شبانگاهی | چهارشنبه ۲ دی
-   https://soundcloud.com/iranintl/xgdbrpghgypq
-   Unknown
-38. ۲۴ با فرداد فرحزاد: سرنوشت جنگ در گرو دیدار ترامپ و آیزنکوت
-   https://soundcloud.com/iranintl/67hbu23uuiho
-   Unknown
-39. چشم‌انداز: جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر
-   https://soundcloud.com/iranintl/9tok6nuncrwj
-   Unknown
-40. تیتراول با نیوشا صارمی: اقدام بی‌سابقه نتانیاهو درباره ایران هم‌زمان با دیدار ترامپ و آیزنکوت
-   https://soundcloud.com/iranintl/qpc1s6miyj0y
-   Unknown
 Titles:
+  [MATCH] اخبار شبانگاهی | سه‌شنبه ۸ دی
+  [    ] سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
+  [    ] برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
+  [    ] چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
   [    ] یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
   [    ] اخبار عصرگاهی | دوشنبه ۷ دی
   [    ] اخبار نیم‌روزی | دوشنبه ۷ دی
@@ -752,10 +576,6 @@ Titles:
   [    ] اخبار عصرگاهی | چهارشنبه ۲ دی
   [    ] اخبار نیمروزی | چهارشنبه ۲ دی
   [    ] اخبار بامدادی | چهارشنبه ۲ دی
-  [MATCH] اخبار شبانگاهی | چهارشنبه ۲ دی
-  [    ] ۲۴ با فرداد فرحزاد: سرنوشت جنگ در گرو دیدار ترامپ و آیزنکوت
-  [    ] چشم‌انداز: جنگ پنهان داخلی در حکومت ایران درباره آینده رهبر
-  [    ] تیتراول با نیوشا صارمی: اقدام بی‌سابقه نتانیاهو درباره ایران هم‌زمان با دیدار ترامپ و آیزنکوت
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/bbcpersian, keywords=['جام جهان\u200cنما']
 SoundCloud: https://soundcloud.com/bbcpersian
@@ -924,289 +744,79 @@ Titles:
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['نیم']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. ترامپ: شاید حملات به کوبا را تا آخر پیش ببریم
-   https://www.youtube.com/shorts/2p5JLjh3Kl0
-   2026-12-28T18:36:37+00:00
-2. هفتم دی نخستین سالگرد آغاز اعتراضات سراسری دی‌ماه ۱۴۰۵
-   https://www.youtube.com/shorts/D8C4fVfIsPE
-   2026-12-28T18:30:41+00:00
-3. حمله نظامی آمریکا به کوبا؛ مقدمه کارزاری گسترده‌تر؟
-   https://www.youtube.com/shorts/_RRCORIBK5s
-   2026-12-28T18:12:42+00:00
-4. چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
-   https://www.youtube.com/shorts/zKuqyIk-KDk
-   2026-12-28T18:01:23+00:00
-5. پیت هگست: آمریکا برای ادامه حمله به کوبا آماده است
-   https://www.youtube.com/shorts/DovxbjbNcGw
-   2026-12-28T17:42:53+00:00
-6. تیتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
-   https://www.youtube.com/watch?v=aZ0KryGWzSc
-   2026-12-28T17:38:13+00:00
-7. وزیر امور خارجه آمریکا: پهپادهای پیشرفته در کوبا تهدیدی برای آمریکا هستند
-   https://www.youtube.com/shorts/hyCXyRmKVYI
-   2026-12-28T17:18:48+00:00
-8. سرو دی‌ماه؛ ۷ دی‌ماه
-   https://www.youtube.com/watch?v=FhWzCUlrWgQ
-   2026-12-28T17:15:23+00:00
-9. ترامپ حمله آمریکا به کوبا را «موفقیت کامل» خواند
-   https://www.youtube.com/shorts/qt5ar_xnGYk
-   2026-12-28T16:57:30+00:00
-10. کودکان خانواده‌های جاویدنامان
-   https://www.youtube.com/watch?v=ozb34pJfkmU
-   2026-12-28T16:55:29+00:00
-11. ترامپ: ایران در مرحله پایانی خود قرار دارد
-   https://www.youtube.com/shorts/YssjyAcS1HU
-   2026-12-28T16:37:24+00:00
-12. گفت‌وگو با موریس گلاسمن، عضو مجلس اعیان بریتانیا
-   https://www.youtube.com/watch?v=CZ7LLuHe06I
-   2026-12-28T16:34:47+00:00
-13. گستردگی انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=KSemZoBy6VY
-   2026-12-28T16:28:50+00:00
-14. از دی بگو؛ گفت‌وگو با فرزاد معظمی گودرزی
-   https://www.youtube.com/watch?v=aF70TosD21I
-   2026-12-28T16:16:08+00:00
-15. وزیر خارجه کوبا: برای دفاع از کشور آماده جنگ و جان‌دادن هستیم
-   https://www.youtube.com/shorts/YIgPG1eJGSM
-   2026-12-28T16:09:12+00:00
-Keyword matches:
-  [    ] ترامپ: شاید حملات به کوبا را تا آخر پیش ببریم
-  [    ] هفتم دی نخستین سالگرد آغاز اعتراضات سراسری دی‌ماه ۱۴۰۵
-  [    ] حمله نظامی آمریکا به کوبا؛ مقدمه کارزاری گسترده‌تر؟
-  [    ] چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
-  [    ] پیت هگست: آمریکا برای ادامه حمله به کوبا آماده است
-  [    ] تیتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
-  [    ] وزیر امور خارجه آمریکا: پهپادهای پیشرفته در کوبا تهدیدی برای آمریکا هستند
-  [    ] سرو دی‌ماه؛ ۷ دی‌ماه
-  [    ] ترامپ حمله آمریکا به کوبا را «موفقیت کامل» خواند
-  [    ] کودکان خانواده‌های جاویدنامان
-  [    ] ترامپ: ایران در مرحله پایانی خود قرار دارد
-  [    ] گفت‌وگو با موریس گلاسمن، عضو مجلس اعیان بریتانیا
-  [    ] گستردگی انقلاب ملی ایرانیان
-  [    ] از دی بگو؛ گفت‌وگو با فرزاد معظمی گودرزی
-  [    ] وزیر خارجه کوبا: برای دفاع از کشور آماده جنگ و جان‌دادن هستیم
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['عصر']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. ترامپ: شاید حملات به کوبا را تا آخر پیش ببریم
-   https://www.youtube.com/shorts/2p5JLjh3Kl0
-   2026-12-28T18:36:37+00:00
-2. هفتم دی نخستین سالگرد آغاز اعتراضات سراسری دی‌ماه ۱۴۰۵
-   https://www.youtube.com/shorts/D8C4fVfIsPE
-   2026-12-28T18:30:41+00:00
-3. حمله نظامی آمریکا به کوبا؛ مقدمه کارزاری گسترده‌تر؟
-   https://www.youtube.com/shorts/_RRCORIBK5s
-   2026-12-28T18:12:42+00:00
-4. چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
-   https://www.youtube.com/shorts/zKuqyIk-KDk
-   2026-12-28T18:01:23+00:00
-5. پیت هگست: آمریکا برای ادامه حمله به کوبا آماده است
-   https://www.youtube.com/shorts/DovxbjbNcGw
-   2026-12-28T17:42:53+00:00
-6. تیتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
-   https://www.youtube.com/watch?v=aZ0KryGWzSc
-   2026-12-28T17:38:13+00:00
-7. وزیر امور خارجه آمریکا: پهپادهای پیشرفته در کوبا تهدیدی برای آمریکا هستند
-   https://www.youtube.com/shorts/hyCXyRmKVYI
-   2026-12-28T17:18:48+00:00
-8. سرو دی‌ماه؛ ۷ دی‌ماه
-   https://www.youtube.com/watch?v=FhWzCUlrWgQ
-   2026-12-28T17:15:23+00:00
-9. ترامپ حمله آمریکا به کوبا را «موفقیت کامل» خواند
-   https://www.youtube.com/shorts/qt5ar_xnGYk
-   2026-12-28T16:57:30+00:00
-10. کودکان خانواده‌های جاویدنامان
-   https://www.youtube.com/watch?v=ozb34pJfkmU
-   2026-12-28T16:55:29+00:00
-11. ترامپ: ایران در مرحله پایانی خود قرار دارد
-   https://www.youtube.com/shorts/YssjyAcS1HU
-   2026-12-28T16:37:24+00:00
-12. گفت‌وگو با موریس گلاسمن، عضو مجلس اعیان بریتانیا
-   https://www.youtube.com/watch?v=CZ7LLuHe06I
-   2026-12-28T16:34:47+00:00
-13. گستردگی انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=KSemZoBy6VY
-   2026-12-28T16:28:50+00:00
-14. از دی بگو؛ گفت‌وگو با فرزاد معظمی گودرزی
-   https://www.youtube.com/watch?v=aF70TosD21I
-   2026-12-28T16:16:08+00:00
-15. وزیر خارجه کوبا: برای دفاع از کشور آماده جنگ و جان‌دادن هستیم
-   https://www.youtube.com/shorts/YIgPG1eJGSM
-   2026-12-28T16:09:12+00:00
-Keyword matches:
-  [    ] ترامپ: شاید حملات به کوبا را تا آخر پیش ببریم
-  [    ] هفتم دی نخستین سالگرد آغاز اعتراضات سراسری دی‌ماه ۱۴۰۵
-  [    ] حمله نظامی آمریکا به کوبا؛ مقدمه کارزاری گسترده‌تر؟
-  [    ] چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
-  [    ] پیت هگست: آمریکا برای ادامه حمله به کوبا آماده است
-  [    ] تیتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
-  [    ] وزیر امور خارجه آمریکا: پهپادهای پیشرفته در کوبا تهدیدی برای آمریکا هستند
-  [    ] سرو دی‌ماه؛ ۷ دی‌ماه
-  [    ] ترامپ حمله آمریکا به کوبا را «موفقیت کامل» خواند
-  [    ] کودکان خانواده‌های جاویدنامان
-  [    ] ترامپ: ایران در مرحله پایانی خود قرار دارد
-  [    ] گفت‌وگو با موریس گلاسمن، عضو مجلس اعیان بریتانیا
-  [    ] گستردگی انقلاب ملی ایرانیان
-  [    ] از دی بگو؛ گفت‌وگو با فرزاد معظمی گودرزی
-  [    ] وزیر خارجه کوبا: برای دفاع از کشور آماده جنگ و جان‌دادن هستیم
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 Building channel_catalog.md
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. حمله آمریکا به هاوانا؛ آغاز پایان حکومت کمونیستی کوبا رقم خورد؟ - ۶۰ دقیقه دوشنبه ۷ دی
-   https://www.youtube.com/watch?v=RwupGCRo-Lg
-   2026-12-28T18:00:00+00:00
-2. روایت شاهدان عینی از حمله آمریکا به کوبا
-   https://www.youtube.com/shorts/Yu1YIuNUUI8
-   2026-12-28T18:10:11+00:00
-3. صدای شما؛ نظرات مخاطبان بی‌بی‌سی فارسی درباره حمله آمریکا به کوبا
-   https://www.youtube.com/shorts/JesQFzR6eik
-   2026-12-28T17:05:24+00:00
-4. هدف آمریکا از حمله به کوبا چه بود؟ جام جهان‌نما دوشنبه ۷ دی ۱۴۰۵
-   https://www.youtube.com/watch?v=J2amF1Y01tw
-   2026-12-28T17:02:51+00:00
-5. اخبار ساعت شش عصر- ۷ دی ۱۴۰۵- حمله آمریکا به کوبا
-   https://www.youtube.com/watch?v=gtSIP3PWpps
-   2026-12-28T15:01:29+00:00
-6. آتش‌سوزی در محوطه اداره برق بعثت تهران در خیابان انبار نفت مهار شد
-   https://www.youtube.com/shorts/gcNl03wMtJU
-   2026-12-28T14:23:20+00:00
-7. تجمع اعتراضی بازنشستگان مخابرات در شهرهای ایران
-   https://www.youtube.com/shorts/Lhb90G3Nssc
-   2026-12-28T14:00:58+00:00
-8. لحظه حمله آمریکا به کوبا از دوربین شهروندان هاوانا
-   https://www.youtube.com/shorts/vkOz8PJeK_o
-   2026-12-28T12:48:55+00:00
-9. آنچه تاکنون از حمله آمریکا به کوبا می‌دانیم
-   https://www.youtube.com/shorts/zx_h8-_k2UU
-   2026-12-28T12:10:40+00:00
-10. گزارش از محل کشته شدن فرمانده نظامی حزب‌الله
-   https://www.youtube.com/shorts/CpM7vQRVP7g
-   2026-12-28T11:09:01+00:00
-11. راهپیمایی دو فضانورد برای تعمیر ایستگاه فضایی
-   https://www.youtube.com/shorts/gr8O8PwDxO4
-   2026-12-28T10:55:45+00:00
-12. حزب‌الله زیر فشار اسرائیل و دولت لبنان؛ عقب‌نشینی یا رویارویی؟ - ۶۰ دقیقه یکشنبه ۶ دی
-   https://www.youtube.com/watch?v=wiLA6q6GyqQ
-   2026-12-27T19:31:15+00:00
-13. غروب اشترانکو، «دلبری وشکوه»
-   https://www.youtube.com/shorts/OXX5NKdJY2E
-   2026-12-27T17:38:04+00:00
-14. دست‌کم ۲۱ کشته در هجوم جمعیت برای گرفتن غذای نذری کریسمس در نیجریه
-   https://www.youtube.com/shorts/PJvpho6MKyQ
-   2026-12-27T17:23:55+00:00
-15. بودجه ۱۴۰۶ ایران؛ پول مردم کجا می‌رود؟ - برنامه رادیویی جام جهان‌نما، یکشنبه ۶ دی
-   https://www.youtube.com/watch?v=0kvYXmwykqc
-   2026-12-27T17:03:10+00:00
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. ترامپ: شاید حملات به کوبا را تا آخر پیش ببریم
-   https://www.youtube.com/shorts/2p5JLjh3Kl0
-   2026-12-28T18:36:37+00:00
-2. هفتم دی نخستین سالگرد آغاز اعتراضات سراسری دی‌ماه ۱۴۰۵
-   https://www.youtube.com/shorts/D8C4fVfIsPE
-   2026-12-28T18:30:41+00:00
-3. حمله نظامی آمریکا به کوبا؛ مقدمه کارزاری گسترده‌تر؟
-   https://www.youtube.com/shorts/_RRCORIBK5s
-   2026-12-28T18:12:42+00:00
-4. چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
-   https://www.youtube.com/shorts/zKuqyIk-KDk
-   2026-12-28T18:01:23+00:00
-5. پیت هگست: آمریکا برای ادامه حمله به کوبا آماده است
-   https://www.youtube.com/shorts/DovxbjbNcGw
-   2026-12-28T17:42:53+00:00
-6. تیتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
-   https://www.youtube.com/watch?v=aZ0KryGWzSc
-   2026-12-28T17:38:13+00:00
-7. وزیر امور خارجه آمریکا: پهپادهای پیشرفته در کوبا تهدیدی برای آمریکا هستند
-   https://www.youtube.com/shorts/hyCXyRmKVYI
-   2026-12-28T17:18:48+00:00
-8. سرو دی‌ماه؛ ۷ دی‌ماه
-   https://www.youtube.com/watch?v=FhWzCUlrWgQ
-   2026-12-28T17:15:23+00:00
-9. ترامپ حمله آمریکا به کوبا را «موفقیت کامل» خواند
-   https://www.youtube.com/shorts/qt5ar_xnGYk
-   2026-12-28T16:57:30+00:00
-10. کودکان خانواده‌های جاویدنامان
-   https://www.youtube.com/watch?v=ozb34pJfkmU
-   2026-12-28T16:55:29+00:00
-11. ترامپ: ایران در مرحله پایانی خود قرار دارد
-   https://www.youtube.com/shorts/YssjyAcS1HU
-   2026-12-28T16:37:24+00:00
-12. گفت‌وگو با موریس گلاسمن، عضو مجلس اعیان بریتانیا
-   https://www.youtube.com/watch?v=CZ7LLuHe06I
-   2026-12-28T16:34:47+00:00
-13. گستردگی انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=KSemZoBy6VY
-   2026-12-28T16:28:50+00:00
-14. از دی بگو؛ گفت‌وگو با فرزاد معظمی گودرزی
-   https://www.youtube.com/watch?v=aF70TosD21I
-   2026-12-28T16:16:08+00:00
-15. وزیر خارجه کوبا: برای دفاع از کشور آماده جنگ و جان‌دادن هستیم
-   https://www.youtube.com/shorts/YIgPG1eJGSM
-   2026-12-28T16:09:12+00:00
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
+1. اخبار شبانگاهی | سه‌شنبه ۸ دی
+   https://soundcloud.com/iranintl/rgfloqeqvtvs
+   Unknown
+2. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
+   https://soundcloud.com/iranintl/rkghbmkzsmlr
+   Unknown
+3. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
+   https://soundcloud.com/iranintl/mblpaz4x9bei
+   Unknown
+4. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
+   https://soundcloud.com/iranintl/fpq9bjzzeylw
+   Unknown
+5. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
    https://soundcloud.com/iranintl/nhxhsuspvr7j
    Unknown
-2. اخبار عصرگاهی | دوشنبه ۷ دی
+6. اخبار عصرگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/45msiqcpnopq
    Unknown
-3. اخبار نیم‌روزی | دوشنبه ۷ دی
+7. اخبار نیم‌روزی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/nvtifwqqsfas
    Unknown
-4. اخبار بامدادی | دوشنبه ۷ دی
+8. اخبار بامدادی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/5tva6ck0sf7l
    Unknown
-5. اخبار شبانگاهی | دوشنبه ۷ دی
+9. اخبار شبانگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/fobuenhosppn
    Unknown
-6. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+10. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
    https://soundcloud.com/iranintl/jglg0yhhw3io
    Unknown
-7. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
+11. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
    https://soundcloud.com/iranintl/cbwh09unqptw
    Unknown
-8. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
+12. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
    https://soundcloud.com/iranintl/u650ieicxexp
    Unknown
-9. اخبار عصرگاهی | یکشنبه ۶ دی
+13. اخبار عصرگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/gsqcnrt6kqee
    Unknown
-10. اخبار نیم‌روزی | یکشنبه ۶ دی
+14. اخبار نیم‌روزی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/a7ludshb49h5
    Unknown
-11. اخبار بامدادی | یکشنبه ۶ دی
+15. اخبار بامدادی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/tkwgkwloraej
    Unknown
-12. اخبار شبانگاهی | یکشنبه ۶ دی
+16. اخبار شبانگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/u8ctdmylykbm
    Unknown
-13. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
+17. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
    https://soundcloud.com/iranintl/vqqeuoyapgbw
    Unknown
-14. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
+18. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
    https://soundcloud.com/iranintl/m2tppcyhw6it
    Unknown
-15. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
+19. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
    https://soundcloud.com/iranintl/jx16w8a3n3dn
    Unknown
-16. اخبار عصرگاهی | شنبه ۵ دی
+20. اخبار عصرگاهی | شنبه ۵ دی
    https://soundcloud.com/iranintl/9fo0gtatap88
-   Unknown
-17. اخبار نیم‌روزی | شنبه ۵ دی
-   https://soundcloud.com/iranintl/5iotscczslsd
-   Unknown
-18. اخبار بامدادی | شنبه ۵ دی
-   https://soundcloud.com/iranintl/k3ozjyjranoo
-   Unknown
-19. اخبار شبانگاهی | شنبه ۵ دی
-   https://soundcloud.com/iranintl/lqapur5xys7z
-   Unknown
-20. ۲۴ با فرداد فرحزاد: توافق آمریکا و اسرائیل بر سر اهداف راهبردی جنگ با جمهوری اسلامی
-   https://soundcloud.com/iranintl/noyimvufiupa
    Unknown
 SoundCloud: https://soundcloud.com/bbcpersian
 Found 80 tracks
@@ -1271,5 +881,5 @@ Found 80 tracks
    https://soundcloud.com/bbcpersian/m5mszq7tpdtk
    Unknown
 Saved: data/channel_catalog.md
-Saved: data/catalog_index.json (70 items)
+Saved: data/catalog_index.json (40 items)
 ✅ Catalog Issue updated: #4 → https://github.com/alipoorkaramali/youtube-news-watcher/issues/4
