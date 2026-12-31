@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2026-12-31T15:01:06.206386+00:00
-Generated (Iran): 2026-12-31T18:31:06.206404+00:00
+Generated (UTC):  2026-12-31T19:01:21.945533+00:00
+Generated (Iran): 2026-12-31T22:31:21.945546+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-31 15:00:42]
-       اخبار ساعت شش عصر
+    1. [2026-12-31 18:03:17]
+       ایران در سالی که گذشت؛ از کشتار دی‌ماه  تا جنگ - صفحه ۲
+       https://www.youtube.com/watch?v=fYvUbbncJDk
+
+    2. [2026-12-31 17:02:51]
+       سازماندهی ۶۴ هزار روحانی برای فعالیت در مدارس ایران - جام جهان‌نما، پنج‌شنبه ۱۰ دی
+       https://www.youtube.com/watch?v=Ros9wJM9XG8
+
+    3. [2026-12-31 16:45:34]
+       آغاز سال ۲۰۲۷ در استرالیا، نیوزیلند و شرق آسیا
+       https://www.youtube.com/shorts/8kfixwG1nR8
+
+    4. [2026-12-31 16:15:04]
+       کشف انبار مشروبات ممنوعه زیر توالت خانه‌ای در هند
+       https://www.youtube.com/shorts/Ew3DEnhhWPs
+
+    5. [2026-12-31 16:00:26]
+       رنگآهنگ: اجرای هورا میرشکاری و رونو ساتر
+       https://www.youtube.com/watch?v=nEZg7y-wLhc
+
+    6. [2026-12-31 15:00:42]
+       گزارش‌ها از بررسی حمله دوباره به ایران در دولت آمریکا - اخبار ساعت شش عصر- پنجشنبه ۱۰ دی
        https://www.youtube.com/watch?v=CE6JnSKlBK4
 
-    2. [2026-12-31 14:53:30]
+    7. [2026-12-31 14:53:30]
        ضرورت ترجمه بعد از طوفان نوح؛ پیرمرد و دریا
        https://www.youtube.com/shorts/7aPp20yuieg
 
-    3. [2026-12-30 20:02:05]
+    8. [2026-12-30 20:02:05]
        چرا کوبا؟ - ویکتور گائو، استاد دانشگاه مطالعات خارجی پکن
        https://www.youtube.com/watch?v=Lh3TJE98EOQ
 
-    4. [2026-12-30 19:30:46]
+    9. [2026-12-30 19:30:46]
        اقتصاد ایران؛ قیمت‌ها در اوج، قدرت خرید در سقوط - ۶۰ دقیقه چهارشنبه ۹ دی
        https://www.youtube.com/watch?v=zFuIkZf-Qws
 
-    5. [2026-12-30 18:46:48]
+    10. [2026-12-30 18:46:48]
        یک ساچمه، روایتی از سرکوب خونین اعتراضات ایران
        https://www.youtube.com/watch?v=daMhseFIsNo
 
-    6. [2026-12-30 17:02:19]
+    11. [2026-12-30 17:02:19]
        ترامپ: ایران احتمالا به کوبا پهپاد داده است - جام جهان‌نما- چهارشنبه ۹ دی
        https://www.youtube.com/watch?v=w9Xf_q2a6ww
 
-    7. [2026-12-30 15:00:33]
+    12. [2026-12-30 15:00:33]
        تنش آمریکا با کوبا و ایران - اخبار ساعت شش عصر- چهارشنبه ۹ دی
        https://www.youtube.com/watch?v=gFn_7xcvaQY
 
-    8. [2026-12-29 19:31:01]
+    13. [2026-12-29 19:31:01]
        حمله به کوبا؛ صف‌آرایی جهانی علیه آمریکا؟ - ۶۰ دقیقه سه‌شنبه ۸ دی
        https://www.youtube.com/watch?v=2PN-fsSRRKA
 
-    9. [2026-12-29 19:30:18]
+    14. [2026-12-29 19:30:18]
        به‌روز؛ جواهراتی از گذشته
        https://www.youtube.com/watch?v=8NaXZgVtdEU
 
-    10. [2026-12-29 18:04:08]
+    15. [2026-12-29 18:04:08]
        بودجه بدون درآمد نفت خام؛ عبور از وابستگی یا انتقال هزینه به مردم؟ صفحه ۲
        https://www.youtube.com/watch?v=Ax7uUAo2KnU
-
-    11. [2026-12-29 17:02:34]
-       حمله آمریکا به کوبا؛ ترامپ از یک بحران نظامی دیگر چه سودی می‌برد؟ جام جهان‌نما سه‌شنبه ۸ دی ۱۴۰۵
-       https://www.youtube.com/watch?v=5i4L-a9ivng
-
-    12. [2026-12-29 17:00:03]
-       پادکست هوش مصنوعی؛ رقابت چین و آمریکا
-       https://www.youtube.com/shorts/IJQVz-VoxEw
-
-    13. [2026-12-29 16:50:13]
-       فیل گانسون: برای آمریکا معامله با دولت اقتدارگرا راحت‌تر از درگیری با دموکراسی است - به عبارت دیگر
-       https://www.youtube.com/watch?v=Ht2d3nGjq3U
-
-    14. [2026-12-29 15:31:47]
-       پزشکیان: با هواپیمای رئیس‌جمهور دارو آوردم
-       https://www.youtube.com/shorts/eWCcPnIZ35s
-
-    15. [2026-12-29 15:00:26]
-       اخبار ساعت شش عصر، ۸ دی ۱۴۰۵
-       https://www.youtube.com/watch?v=G9UzduIhkfc
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2026-12-31 14:15:55]
-       نماینده پارلمان لبنان: حزب‌الله و جمهوری اسلامی از مردم برای حفاظت از سلاح استفاده می‌کنند
-       https://www.youtube.com/shorts/lvCcc3iZdLo
+    16. [2026-12-31 17:52:06]
+       تحلیلگر سیاسی در لبنان: سپاه تلاش می‌کند حزب‌الله را همچنان موثر نشان دهد
+       https://www.youtube.com/shorts/1g2MPaHogBQ
 
-    17. [2026-12-31 14:09:44]
-       رهبر جنبش تغییر لبنان به ایران‌اینترنشنال: تجمع‌های حامی حزب‌الله در تهران هدایت‌شده‌اند
-       https://www.youtube.com/watch?v=AtXQ8pKHnnI
+    17. [2026-12-31 17:27:41]
+       گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
+       https://www.youtube.com/shorts/Ki6dsx8C8sQ
 
-    18. [2026-12-31 14:02:13]
-       شهرام خلدی: ملاحظات انتخاباتی در رد طرح حمله اسرائیل به جمهوری اسلامی نقش داشت
-       https://www.youtube.com/watch?v=Hp5Zn6uDixw
+    18. [2026-12-31 17:17:28]
+       سرو دی‌ماه؛ ۱۰ دی‌ماه
+       https://www.youtube.com/watch?v=ukvWPjRns3M
 
-    19. [2026-12-31 13:56:03]
-       پوردستان: جهان با فروپاشی آمریکا شاهد تولد ۵۰ کشور خواهد بود
-       https://www.youtube.com/shorts/kaS4hyGnpZY
+    19. [2026-12-31 17:15:44]
+       گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
+       https://www.youtube.com/watch?v=MTnpIgB-t60
 
-    20. [2026-12-31 13:39:33]
-       نتانیاهو: طرح ضربه به جمهوری اسلامی آماده است
-       https://www.youtube.com/shorts/_GhCPcJ6s5w
+    20. [2026-12-31 17:02:00]
+       گفت‌وگو با سیامک آرام درباره حمایت دیاسپورا از انقلاب ملی ایرانیان
+       https://www.youtube.com/watch?v=wvktlZGvfHs
 
-    21. [2026-12-31 13:22:26]
-       ایران در کانون بحران‌های بین‌المللی سال ۲۰۲۷
-       https://www.youtube.com/watch?v=C3xLKX4MfT4
+    21. [2026-12-31 16:55:40]
+       روح‌الله رحیم‌پور: حکومت با جامعه‌ای روبه‌روست که روایتش را نمی‌پذیرد
+       https://www.youtube.com/watch?v=5AwLRKFRJBA
 
-    22. [2026-12-31 13:18:01]
-       گزارش نیویورک‌تایمز از شروع تحقیقات درباره نقش شمخانی در افشای جلسه علی خامنه‌ای
-       https://www.youtube.com/watch?v=ZCg__gB3kP8
+    22. [2026-12-31 16:30:39]
+       هم‌صدایی اقشار مختلف ایران در انقلاب ملی ۱۴۰۴
+       https://www.youtube.com/watch?v=D9fvQgxf8p0
 
-    23. [2026-12-31 13:13:57]
-       تهدید خانواده‌های دادخواه به قتل فرزندان و نوه‌های خردسالشان در خارج از کشور
-       https://www.youtube.com/watch?v=6jPwS9AHl5g
+    23. [2026-12-31 16:11:26]
+       دیاسپورا و حمایت از انقلاب ملی ایرانیان
+       https://www.youtube.com/shorts/37040ktgEUk
 
-    24. [2026-12-31 12:28:25]
-       پزشکیان: من تا حالا موتورخانه دفترم را روشن نکرده‌ام
-       https://www.youtube.com/shorts/AVkykVvdrIg
+    24. [2026-12-31 16:03:06]
+       از دی بگو؛ گفت‌وگو با عرفان نبیان از معترضان مجروح دی‌ماه
+       https://www.youtube.com/watch?v=QCEib5yz6v4
 
-    25. [2026-12-31 12:14:57]
-       اسرائیل پیکر شش کشته در درگیری‌های جنوب سوریه را به نیروهای سازمان ملل تحویل داد
-       https://www.youtube.com/watch?v=drmliW7-EsY
+    25. [2026-12-31 16:00:01]
+       خانواده‌های جاویدنامان دی؛ یک‌سال زیر فشارهای سنگین مالی و روانی
+       https://www.youtube.com/watch?v=ryCeCc97Jsg
 
-    26. [2026-12-31 12:06:18]
-       مهدی تاج: فوتبالیست‌های افغانستانی مقیم ایران در لیگ ایران بازیکن داخلی محسوب خواهند شد
-       https://www.youtube.com/watch?v=BSsJunJ4oWw
+    26. [2026-12-31 15:51:53]
+       کشف دیواره‌ای تاریخی در نزدیکی سرستون ساسانی در زیر مسجد جامع اصفهان
+       https://www.youtube.com/shorts/z16uVOPDEJI
 
-    27. [2026-12-31 11:43:51]
-       رقص پنج هزار پهپاد در آسمان هنگ‌کنگ برای استقبال از سال ۲۰۲۷
-       https://www.youtube.com/shorts/hFEii8HxCsI
+    27. [2026-12-31 15:46:47]
+       دیاسپورا و حمایت از انقلاب ملی ایرانیان
+       https://www.youtube.com/watch?v=_ktR0w8E0yQ
 
-    28. [2026-12-31 11:10:21]
-       تردید روزنامه‌نگاران عراقی درباره موفقیت روند خلع سلاح گروه‌های شبه‌نظامی
-       https://www.youtube.com/watch?v=8Lup54_SyRs
+    28. [2026-12-31 15:44:45]
+       دهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
+       https://www.youtube.com/watch?v=pb04yIj6VBc
 
-    29. [2026-12-31 11:02:17]
-       اخبار نیم‌روزی | پنجشنبه ۱۰ دی
-       https://www.youtube.com/watch?v=U3UVy-PAL_c
+    29. [2026-12-31 15:25:57]
+       خانواده‌های داغدار
+       https://www.youtube.com/watch?v=GAHC_O83f1U
 
-    30. [2026-12-31 10:55:32]
-       منشه امیر: اسرائیل خود را برای حمله احتمالی به جمهوری اسلامی آماده می‌کند
-       https://www.youtube.com/watch?v=bgEvq90SQw4
+    30. [2026-12-31 15:05:23]
+       شهروندان درباره اصالت عکس تازه مجتبی خامنه‌ای ابراز تردید کردند
+       https://www.youtube.com/watch?v=s3bQbCj2jyg
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار عصرگاهی | پنجشنبه ۱۰ دی
+       https://soundcloud.com/iranintl/xusurlw8s7wh
+
+    32. [Unknown]
        اخبار نیم‌روزی | پنجشنبه ۱۰ دی
        https://soundcloud.com/iranintl/hjnyhg5hkl0j
 
-    32. [Unknown]
+    33. [Unknown]
        اخبار بامدادی | پنجشنبه ۱۰ دی
        https://soundcloud.com/iranintl/ia6aqiflcr2n
 
-    33. [Unknown]
+    34. [Unknown]
        اخبار شبانگاهی | پنجشنبه ۱۰ دی
        https://soundcloud.com/iranintl/8afqtzl6b6cq
 
-    34. [Unknown]
+    35. [Unknown]
        سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
        https://soundcloud.com/iranintl/6k6ptsvkgdym
 
-    35. [Unknown]
+    36. [Unknown]
        برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
        https://soundcloud.com/iranintl/ndutxtcru0t1
 
-    36. [Unknown]
+    37. [Unknown]
        چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
        https://soundcloud.com/iranintl/bcbm9rvegcpz
 
-    37. [Unknown]
+    38. [Unknown]
        تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
        https://soundcloud.com/iranintl/jqrka0v6g2cp
 
-    38. [Unknown]
+    39. [Unknown]
        اخبار عصرگاهی | چهارشنبه ۹ دی
        https://soundcloud.com/iranintl/kxzhmjrulp29
 
-    39. [Unknown]
+    40. [Unknown]
        اخبار نیم‌روزی | چهارشنبه ۹ دی
        https://soundcloud.com/iranintl/vthbjh8x1efv
 
-    40. [Unknown]
+    41. [Unknown]
        اخبار بامدادی | چهارشنبه ۹ دی
        https://soundcloud.com/iranintl/3kvwz0uz7klk
 
-    41. [Unknown]
+    42. [Unknown]
        اخبار شبانگاهی | چهارشنبه ۹ دی
        https://soundcloud.com/iranintl/eoxftnls7kdg
 
-    42. [Unknown]
+    43. [Unknown]
        سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
        https://soundcloud.com/iranintl/aauilrgse4yi
 
-    43. [Unknown]
+    44. [Unknown]
        برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
        https://soundcloud.com/iranintl/kgsxg6yjnu0w
 
-    44. [Unknown]
+    45. [Unknown]
        چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
        https://soundcloud.com/iranintl/gzjc2yypsiuf
 
-    45. [Unknown]
+    46. [Unknown]
        تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
        https://soundcloud.com/iranintl/z1lehliaf5lx
 
-    46. [Unknown]
+    47. [Unknown]
        اخبار عصرگاهی | سه‌شنبه ۸ دی
        https://soundcloud.com/iranintl/tq5m9lil2vtn
 
-    47. [Unknown]
+    48. [Unknown]
        اخبار نیمروزی | سه‌شنبه ۸ دی
        https://soundcloud.com/iranintl/whitjglplq5j
 
-    48. [Unknown]
+    49. [Unknown]
        اخبار بامدادی | سه‌شنبه ۸ دی
        https://soundcloud.com/iranintl/w2inal8ixybc
 
-    49. [Unknown]
+    50. [Unknown]
        اخبار شبانگاهی | سه‌شنبه ۸ دی
        https://soundcloud.com/iranintl/rgfloqeqvtvs
-
-    50. [Unknown]
-       سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
-       https://soundcloud.com/iranintl/rkghbmkzsmlr
 
 ----------------------------------------
 
