@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2027-01-01T11:01:03.187068+00:00
-Generated (Iran): 2027-01-01T14:31:03.187083+00:00
+Generated (UTC):  2027-01-01T15:00:57.399662+00:00
+Generated (Iran): 2027-01-01T18:30:57.399681+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2026-12-31 19:30:27]
+    1. [2027-01-01 15:00:17]
+       اخبار ساعت شش عصر
+       https://www.youtube.com/watch?v=QK77dd_Q5No
+
+    2. [2026-12-31 19:30:27]
        یک‌سالگی اعتراضات دی‌ماه، گرانی پیاز و گوجه‌فرنگی و بیشتر: خبرنگاران- پنجشنبه ۱۰ دی
        https://www.youtube.com/watch?v=Digy6k_M8d4
 
-    2. [2026-12-31 18:03:17]
+    3. [2026-12-31 18:03:17]
        ایران در سالی که گذشت؛ از کشتار دی‌ماه  تا جنگ - صفحه ۲
        https://www.youtube.com/watch?v=fYvUbbncJDk
 
-    3. [2026-12-31 17:02:51]
+    4. [2026-12-31 17:02:51]
        سازماندهی ۶۴ هزار روحانی برای فعالیت در مدارس ایران - جام جهان‌نما، پنج‌شنبه ۱۰ دی
        https://www.youtube.com/watch?v=Ros9wJM9XG8
 
-    4. [2026-12-31 16:45:34]
+    5. [2026-12-31 16:45:34]
        آغاز سال ۲۰۲۷ در استرالیا، نیوزیلند و شرق آسیا
        https://www.youtube.com/shorts/8kfixwG1nR8
 
-    5. [2026-12-31 16:15:04]
+    6. [2026-12-31 16:15:04]
        کشف انبار مشروبات ممنوعه زیر توالت خانه‌ای در هند
        https://www.youtube.com/shorts/Ew3DEnhhWPs
 
-    6. [2026-12-31 16:00:26]
+    7. [2026-12-31 16:00:26]
        رنگآهنگ: اجرای هورا میرشکاری و رونو ساتر
        https://www.youtube.com/watch?v=nEZg7y-wLhc
 
-    7. [2026-12-31 15:00:42]
+    8. [2026-12-31 15:00:42]
        گزارش‌ها از بررسی حمله دوباره به ایران در دولت آمریکا - اخبار ساعت شش عصر- پنجشنبه ۱۰ دی
        https://www.youtube.com/watch?v=CE6JnSKlBK4
 
-    8. [2026-12-31 14:53:30]
+    9. [2026-12-31 14:53:30]
        ضرورت ترجمه بعد از طوفان نوح؛ پیرمرد و دریا
        https://www.youtube.com/shorts/7aPp20yuieg
 
-    9. [2026-12-30 20:02:05]
+    10. [2026-12-30 20:02:05]
        چرا کوبا؟ - ویکتور گائو، استاد دانشگاه مطالعات خارجی پکن
        https://www.youtube.com/watch?v=Lh3TJE98EOQ
 
-    10. [2026-12-30 19:30:46]
+    11. [2026-12-30 19:30:46]
        اقتصاد ایران؛ قیمت‌ها در اوج، قدرت خرید در سقوط - ۶۰ دقیقه چهارشنبه ۹ دی
        https://www.youtube.com/watch?v=zFuIkZf-Qws
 
-    11. [2026-12-30 18:46:48]
+    12. [2026-12-30 18:46:48]
        یک ساچمه، روایتی از سرکوب خونین اعتراضات ایران
        https://www.youtube.com/watch?v=daMhseFIsNo
 
-    12. [2026-12-30 17:02:19]
+    13. [2026-12-30 17:02:19]
        ترامپ: ایران احتمالا به کوبا پهپاد داده است - جام جهان‌نما- چهارشنبه ۹ دی
        https://www.youtube.com/watch?v=w9Xf_q2a6ww
 
-    13. [2026-12-30 15:00:33]
+    14. [2026-12-30 15:00:33]
        تنش آمریکا با کوبا و ایران - اخبار ساعت شش عصر- چهارشنبه ۹ دی
        https://www.youtube.com/watch?v=gFn_7xcvaQY
 
-    14. [2026-12-29 19:31:01]
+    15. [2026-12-29 19:31:01]
        حمله به کوبا؛ صف‌آرایی جهانی علیه آمریکا؟ - ۶۰ دقیقه سه‌شنبه ۸ دی
        https://www.youtube.com/watch?v=2PN-fsSRRKA
-
-    15. [2026-12-29 19:30:18]
-       به‌روز؛ جواهراتی از گذشته
-       https://www.youtube.com/watch?v=8NaXZgVtdEU
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2027-01-01 10:53:36]
+    16. [2027-01-01 14:59:21]
+       پزشکیان: صدبار گفتیم همسایه‌ایم گاز بدهید پولش را می‌دهیم اما ندادند
+       https://www.youtube.com/shorts/wdaZNfjQW2s
+
+    17. [2027-01-01 14:59:00]
+       گزارش روز با مجتبا پورمحسن: انتقال سلاح و طلای نیروی قدس سپاه با پروازهای ماهان
+       https://www.youtube.com/watch?v=9TPYiDFvNIc
+
+    18. [2027-01-01 14:25:19]
+       برگزاری رزمایش سپاه پاسداران در سالگرد کشتار دی‌ماه
+       https://www.youtube.com/watch?v=T8LkimU9GFE
+
+    19. [2027-01-01 14:15:11]
+       تجمع مقابل روزنامه سازندگی و شعار علیه حسین مرعشی
+       https://www.youtube.com/shorts/mHRY-EZ-lrU
+
+    20. [2027-01-01 13:55:13]
+       فرمانده سپاه: روزانه ۳ تا ۸ نفتکش را هدف قرار می‌دهیم
+       https://www.youtube.com/watch?v=MeuYZAlWHNM
+
+    21. [2027-01-01 13:08:27]
+       هشدار نارنجی هواشناسی برای ۱۲ استان در پی احتمال وقوع سیلاب
+       https://www.youtube.com/watch?v=mP1Iq0xU5Hc
+
+    22. [2027-01-01 12:57:30]
+       جو شدید امنیتی در آرامستان‌ها و خیابان‌های ایران در آستانه سالگرد کشتار دی‌ماه
+       https://www.youtube.com/watch?v=X_huKPHcbqY
+
+    23. [2027-01-01 12:50:56]
+       سیلاب در میناب یک کامیونت را با خود برد
+       https://www.youtube.com/shorts/uPjAg1BcZts
+
+    24. [2027-01-01 12:05:14]
+       اکبرین: فعالیت‌های حزب‌الله با حمایت جمهوری اسلامی هزینه سنگینی بر مردم لبنان تحمیل کرد
+       https://www.youtube.com/watch?v=u9XArDgamiM
+
+    25. [2027-01-01 11:50:47]
+       کشته شدن ۳۸ خبرنگار و کارمند رسانه در سال ۲۰۲۶
+       https://www.youtube.com/watch?v=zbzD8QMTYVA
+
+    26. [2027-01-01 11:44:59]
+       جغرافیای انقلاب ملی؛ روایت اعتراضات، سرکوب و کشتار دی‌ماه در استان مازندران
+       https://www.youtube.com/watch?v=GkKPW1s-zbQ
+
+    27. [2027-01-01 11:11:52]
+       مدیر فیلمنت: پخش یک سریال به خاطر پوتین متوقف شد
+       https://www.youtube.com/shorts/8kQWanubC9Q
+
+    28. [2027-01-01 11:08:38]
+       اخبار نیمروزی | جمعه ۱۱ دی
+       https://www.youtube.com/watch?v=F4kxpUAlolc
+
+    29. [2027-01-01 10:53:36]
        هشدار توفان در فرانسه همزمان با جشن‌های سال نوی میلادی
        https://www.youtube.com/watch?v=OeqPc0Y2qAY
 
-    17. [2027-01-01 10:47:31]
+    30. [2027-01-01 10:47:31]
        علی‌حسین قاضی‌زاده: رد حمله قریب‌الوقوع به معنای منتفی شدن جنگ نیست
        https://www.youtube.com/watch?v=NYrvW59zSuA
-
-    18. [2027-01-01 10:34:12]
-       برف کوه‌های اطراف سد کرج را سفیدپوش کرد
-       https://www.youtube.com/shorts/gL3q6jNRkBI
-
-    19. [2027-01-01 10:18:12]
-       بارندگی شدید خیابان‌های بندرلنگه را زیر آب برد
-       https://www.youtube.com/shorts/Rgd8895bMxs
-
-    20. [2027-01-01 10:02:50]
-       مرتضی کاظمیان: سپاه پاسداران در انتخاب مجتبی خامنه‌ای نقش محوری داشت
-       https://www.youtube.com/watch?v=9LQ1kpoSTvQ
-
-    21. [2027-01-01 09:40:54]
-       فرمانده قرارگاه بقیه‌الله: برای شکستن محاصره دریایی برنامه داریم
-       https://www.youtube.com/shorts/cB_xp4O0Gdw
-
-    22. [2027-01-01 09:04:47]
-       از کندی اینترنت تا تفتیش تلفن‌ها؛ روایت مخاطبان ایران‌اینترنشنال از جو امنیتی در ایران
-       https://www.youtube.com/watch?v=ReUV3Agg1-s
-
-    23. [2027-01-01 08:50:15]
-       رایزنی امنیتی اسرائیل درباره احتمال حمله دوباره آمریکا به جمهوری اسلامی
-       https://www.youtube.com/watch?v=1OK9Ziitkbc
-
-    24. [2027-01-01 08:23:23]
-       ۱۱ دی ۱۴۰۴؛ زنی عصابه‌دست در مشهد فریاد «مرگ بر خامنه‌ای» سر داد
-       https://www.youtube.com/watch?v=Ibq303y95ew
-
-    25. [2027-01-01 07:32:10]
-       پیشروی حوثی‌ها در اطراف تعز و افزایش نگرانی‌ها درباره آوارگان
-       https://www.youtube.com/watch?v=yqT-jbcBX_A
-
-    26. [2027-01-01 07:27:36]
-       واتیکان در سال ۲۰۲۶؛ صحنه دیپلماسی پاپ لئو چهاردهم
-       https://www.youtube.com/watch?v=iZQp1Sy7GnM
-
-    27. [2027-01-01 06:58:42]
-       بن سبطی: دولت آیزنکوت همان راهبرد پیشین اسرائیل را با ادبیاتی متفاوت دنبال می‌کند
-       https://www.youtube.com/watch?v=54q8a5YQq3Y
-
-    28. [2027-01-01 06:47:14]
-       روح‌الله رحیم‌پور: مقابله با جمهوری اسلامی در دولت آیزنکوت نهادینه شده است
-       https://www.youtube.com/watch?v=92LVlUBsjKY
-
-    29. [2027-01-01 05:48:00]
-       حسین علیزاده: دولت آیزنکوت در حمله احتمالی به جمهوری اسلامی با آمریکا همراه می‌شود
-       https://www.youtube.com/watch?v=UD95u8ozMiQ
-
-    30. [2027-01-01 05:06:49]
-       سال ۲۰۲۶؛ سال گسترش اعتراضات اجتماعی در فرانسه
-       https://www.youtube.com/watch?v=LKsXvGtYfnQ
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار نیمروزی | جمعه ۱۱ دی
+       https://soundcloud.com/iranintl/glphzd5boqfd
+
+    32. [Unknown]
        اخبار بامدادی | جمعه ۱۱ دی
        https://soundcloud.com/iranintl/iq9nj8wgemcj
 
-    32. [Unknown]
+    33. [Unknown]
        برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
        https://soundcloud.com/iranintl/gvuly5zaeoyq
 
-    33. [Unknown]
+    34. [Unknown]
        دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
        https://soundcloud.com/iranintl/rlpj6pj7bbgu
 
-    34. [Unknown]
+    35. [Unknown]
        اخبار عصرگاهی | پنجشنبه ۱۰ دی
        https://soundcloud.com/iranintl/xusurlw8s7wh
 
-    35. [Unknown]
+    36. [Unknown]
        اخبار نیم‌روزی | پنجشنبه ۱۰ دی
        https://soundcloud.com/iranintl/hjnyhg5hkl0j
 
-    36. [Unknown]
+    37. [Unknown]
        اخبار بامدادی | پنجشنبه ۱۰ دی
        https://soundcloud.com/iranintl/ia6aqiflcr2n
 
-    37. [Unknown]
+    38. [Unknown]
        اخبار شبانگاهی | پنجشنبه ۱۰ دی
        https://soundcloud.com/iranintl/8afqtzl6b6cq
 
-    38. [Unknown]
+    39. [Unknown]
        سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
        https://soundcloud.com/iranintl/6k6ptsvkgdym
 
-    39. [Unknown]
+    40. [Unknown]
        برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
        https://soundcloud.com/iranintl/ndutxtcru0t1
 
-    40. [Unknown]
+    41. [Unknown]
        چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
        https://soundcloud.com/iranintl/bcbm9rvegcpz
 
-    41. [Unknown]
+    42. [Unknown]
        تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
        https://soundcloud.com/iranintl/jqrka0v6g2cp
 
-    42. [Unknown]
+    43. [Unknown]
        اخبار عصرگاهی | چهارشنبه ۹ دی
        https://soundcloud.com/iranintl/kxzhmjrulp29
 
-    43. [Unknown]
+    44. [Unknown]
        اخبار نیم‌روزی | چهارشنبه ۹ دی
        https://soundcloud.com/iranintl/vthbjh8x1efv
 
-    44. [Unknown]
+    45. [Unknown]
        اخبار بامدادی | چهارشنبه ۹ دی
        https://soundcloud.com/iranintl/3kvwz0uz7klk
 
-    45. [Unknown]
+    46. [Unknown]
        اخبار شبانگاهی | چهارشنبه ۹ دی
        https://soundcloud.com/iranintl/eoxftnls7kdg
 
-    46. [Unknown]
+    47. [Unknown]
        سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
        https://soundcloud.com/iranintl/aauilrgse4yi
 
-    47. [Unknown]
+    48. [Unknown]
        برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
        https://soundcloud.com/iranintl/kgsxg6yjnu0w
 
-    48. [Unknown]
+    49. [Unknown]
        چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
        https://soundcloud.com/iranintl/gzjc2yypsiuf
 
-    49. [Unknown]
+    50. [Unknown]
        تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
        https://soundcloud.com/iranintl/z1lehliaf5lx
-
-    50. [Unknown]
-       اخبار عصرگاهی | سه‌شنبه ۸ دی
-       https://soundcloud.com/iranintl/tq5m9lil2vtn
 
 ----------------------------------------
 
