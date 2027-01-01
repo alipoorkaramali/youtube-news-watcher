@@ -4,388 +4,151 @@ Saved channels: 2 YouTube, 2 SoundCloud
 
 Item: platform=youtube, id=UCHZk9MrT3DGWmVqdsj5y0EA, keywords=['اخبار ساعت شش']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. ایران در سالی که گذشت؛ از کشتار دی‌ماه  تا جنگ - صفحه ۲
-   https://www.youtube.com/watch?v=fYvUbbncJDk
-   2026-12-31T18:03:17+00:00
-2. سازماندهی ۶۴ هزار روحانی برای فعالیت در مدارس ایران - جام جهان‌نما، پنج‌شنبه ۱۰ دی
-   https://www.youtube.com/watch?v=Ros9wJM9XG8
-   2026-12-31T17:02:51+00:00
-3. آغاز سال ۲۰۲۷ در استرالیا، نیوزیلند و شرق آسیا
-   https://www.youtube.com/shorts/8kfixwG1nR8
-   2026-12-31T16:45:34+00:00
-4. کشف انبار مشروبات ممنوعه زیر توالت خانه‌ای در هند
-   https://www.youtube.com/shorts/Ew3DEnhhWPs
-   2026-12-31T16:15:04+00:00
-5. رنگآهنگ: اجرای هورا میرشکاری و رونو ساتر
-   https://www.youtube.com/watch?v=nEZg7y-wLhc
-   2026-12-31T16:00:26+00:00
-6. گزارش‌ها از بررسی حمله دوباره به ایران در دولت آمریکا - اخبار ساعت شش عصر- پنجشنبه ۱۰ دی
-   https://www.youtube.com/watch?v=CE6JnSKlBK4
-   2026-12-31T15:00:42+00:00
-7. ضرورت ترجمه بعد از طوفان نوح؛ پیرمرد و دریا
-   https://www.youtube.com/shorts/7aPp20yuieg
-   2026-12-31T14:53:30+00:00
-8. چرا کوبا؟ - ویکتور گائو، استاد دانشگاه مطالعات خارجی پکن
-   https://www.youtube.com/watch?v=Lh3TJE98EOQ
-   2026-12-30T20:02:05+00:00
-9. اقتصاد ایران؛ قیمت‌ها در اوج، قدرت خرید در سقوط - ۶۰ دقیقه چهارشنبه ۹ دی
-   https://www.youtube.com/watch?v=zFuIkZf-Qws
-   2026-12-30T19:30:46+00:00
-10. یک ساچمه، روایتی از سرکوب خونین اعتراضات ایران
-   https://www.youtube.com/watch?v=daMhseFIsNo
-   2026-12-30T18:46:48+00:00
-11. ترامپ: ایران احتمالا به کوبا پهپاد داده است - جام جهان‌نما- چهارشنبه ۹ دی
-   https://www.youtube.com/watch?v=w9Xf_q2a6ww
-   2026-12-30T17:02:19+00:00
-12. تنش آمریکا با کوبا و ایران - اخبار ساعت شش عصر- چهارشنبه ۹ دی
-   https://www.youtube.com/watch?v=gFn_7xcvaQY
-   2026-12-30T15:00:33+00:00
-13. حمله به کوبا؛ صف‌آرایی جهانی علیه آمریکا؟ - ۶۰ دقیقه سه‌شنبه ۸ دی
-   https://www.youtube.com/watch?v=2PN-fsSRRKA
-   2026-12-29T19:31:01+00:00
-14. به‌روز؛ جواهراتی از گذشته
-   https://www.youtube.com/watch?v=8NaXZgVtdEU
-   2026-12-29T19:30:18+00:00
-15. بودجه بدون درآمد نفت خام؛ عبور از وابستگی یا انتقال هزینه به مردم؟ صفحه ۲
-   https://www.youtube.com/watch?v=Ax7uUAo2KnU
-   2026-12-29T18:04:08+00:00
-Keyword matches:
-  [    ] ایران در سالی که گذشت؛ از کشتار دی‌ماه  تا جنگ - صفحه ۲
-  [    ] سازماندهی ۶۴ هزار روحانی برای فعالیت در مدارس ایران - جام جهان‌نما، پنج‌شنبه ۱۰ دی
-  [    ] آغاز سال ۲۰۲۷ در استرالیا، نیوزیلند و شرق آسیا
-  [    ] کشف انبار مشروبات ممنوعه زیر توالت خانه‌ای در هند
-  [    ] رنگآهنگ: اجرای هورا میرشکاری و رونو ساتر
-  [MATCH] گزارش‌ها از بررسی حمله دوباره به ایران در دولت آمریکا - اخبار ساعت شش عصر- پنجشنبه ۱۰ دی
-  [    ] ضرورت ترجمه بعد از طوفان نوح؛ پیرمرد و دریا
-  [    ] چرا کوبا؟ - ویکتور گائو، استاد دانشگاه مطالعات خارجی پکن
-  [    ] اقتصاد ایران؛ قیمت‌ها در اوج، قدرت خرید در سقوط - ۶۰ دقیقه چهارشنبه ۹ دی
-  [    ] یک ساچمه، روایتی از سرکوب خونین اعتراضات ایران
-  [    ] ترامپ: ایران احتمالا به کوبا پهپاد داده است - جام جهان‌نما- چهارشنبه ۹ دی
-  [MATCH] تنش آمریکا با کوبا و ایران - اخبار ساعت شش عصر- چهارشنبه ۹ دی
-  [    ] حمله به کوبا؛ صف‌آرایی جهانی علیه آمریکا؟ - ۶۰ دقیقه سه‌شنبه ۸ دی
-  [    ] به‌روز؛ جواهراتی از گذشته
-  [    ] بودجه بدون درآمد نفت خام؛ عبور از وابستگی یا انتقال هزینه به مردم؟ صفحه ۲
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
+No titles
 
 Item: platform=youtube, id=UCHZk9MrT3DGWmVqdsj5y0EA, keywords=['۶۰ دقیقه']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. ایران در سالی که گذشت؛ از کشتار دی‌ماه  تا جنگ - صفحه ۲
-   https://www.youtube.com/watch?v=fYvUbbncJDk
-   2026-12-31T18:03:17+00:00
-2. سازماندهی ۶۴ هزار روحانی برای فعالیت در مدارس ایران - جام جهان‌نما، پنج‌شنبه ۱۰ دی
-   https://www.youtube.com/watch?v=Ros9wJM9XG8
-   2026-12-31T17:02:51+00:00
-3. آغاز سال ۲۰۲۷ در استرالیا، نیوزیلند و شرق آسیا
-   https://www.youtube.com/shorts/8kfixwG1nR8
-   2026-12-31T16:45:34+00:00
-4. کشف انبار مشروبات ممنوعه زیر توالت خانه‌ای در هند
-   https://www.youtube.com/shorts/Ew3DEnhhWPs
-   2026-12-31T16:15:04+00:00
-5. رنگآهنگ: اجرای هورا میرشکاری و رونو ساتر
-   https://www.youtube.com/watch?v=nEZg7y-wLhc
-   2026-12-31T16:00:26+00:00
-6. گزارش‌ها از بررسی حمله دوباره به ایران در دولت آمریکا - اخبار ساعت شش عصر- پنجشنبه ۱۰ دی
-   https://www.youtube.com/watch?v=CE6JnSKlBK4
-   2026-12-31T15:00:42+00:00
-7. ضرورت ترجمه بعد از طوفان نوح؛ پیرمرد و دریا
-   https://www.youtube.com/shorts/7aPp20yuieg
-   2026-12-31T14:53:30+00:00
-8. چرا کوبا؟ - ویکتور گائو، استاد دانشگاه مطالعات خارجی پکن
-   https://www.youtube.com/watch?v=Lh3TJE98EOQ
-   2026-12-30T20:02:05+00:00
-9. اقتصاد ایران؛ قیمت‌ها در اوج، قدرت خرید در سقوط - ۶۰ دقیقه چهارشنبه ۹ دی
-   https://www.youtube.com/watch?v=zFuIkZf-Qws
-   2026-12-30T19:30:46+00:00
-10. یک ساچمه، روایتی از سرکوب خونین اعتراضات ایران
-   https://www.youtube.com/watch?v=daMhseFIsNo
-   2026-12-30T18:46:48+00:00
-11. ترامپ: ایران احتمالا به کوبا پهپاد داده است - جام جهان‌نما- چهارشنبه ۹ دی
-   https://www.youtube.com/watch?v=w9Xf_q2a6ww
-   2026-12-30T17:02:19+00:00
-12. تنش آمریکا با کوبا و ایران - اخبار ساعت شش عصر- چهارشنبه ۹ دی
-   https://www.youtube.com/watch?v=gFn_7xcvaQY
-   2026-12-30T15:00:33+00:00
-13. حمله به کوبا؛ صف‌آرایی جهانی علیه آمریکا؟ - ۶۰ دقیقه سه‌شنبه ۸ دی
-   https://www.youtube.com/watch?v=2PN-fsSRRKA
-   2026-12-29T19:31:01+00:00
-14. به‌روز؛ جواهراتی از گذشته
-   https://www.youtube.com/watch?v=8NaXZgVtdEU
-   2026-12-29T19:30:18+00:00
-15. بودجه بدون درآمد نفت خام؛ عبور از وابستگی یا انتقال هزینه به مردم؟ صفحه ۲
-   https://www.youtube.com/watch?v=Ax7uUAo2KnU
-   2026-12-29T18:04:08+00:00
-Keyword matches:
-  [    ] ایران در سالی که گذشت؛ از کشتار دی‌ماه  تا جنگ - صفحه ۲
-  [    ] سازماندهی ۶۴ هزار روحانی برای فعالیت در مدارس ایران - جام جهان‌نما، پنج‌شنبه ۱۰ دی
-  [    ] آغاز سال ۲۰۲۷ در استرالیا، نیوزیلند و شرق آسیا
-  [    ] کشف انبار مشروبات ممنوعه زیر توالت خانه‌ای در هند
-  [    ] رنگآهنگ: اجرای هورا میرشکاری و رونو ساتر
-  [    ] گزارش‌ها از بررسی حمله دوباره به ایران در دولت آمریکا - اخبار ساعت شش عصر- پنجشنبه ۱۰ دی
-  [    ] ضرورت ترجمه بعد از طوفان نوح؛ پیرمرد و دریا
-  [    ] چرا کوبا؟ - ویکتور گائو، استاد دانشگاه مطالعات خارجی پکن
-  [MATCH] اقتصاد ایران؛ قیمت‌ها در اوج، قدرت خرید در سقوط - ۶۰ دقیقه چهارشنبه ۹ دی
-  [    ] یک ساچمه، روایتی از سرکوب خونین اعتراضات ایران
-  [    ] ترامپ: ایران احتمالا به کوبا پهپاد داده است - جام جهان‌نما- چهارشنبه ۹ دی
-  [    ] تنش آمریکا با کوبا و ایران - اخبار ساعت شش عصر- چهارشنبه ۹ دی
-  [MATCH] حمله به کوبا؛ صف‌آرایی جهانی علیه آمریکا؟ - ۶۰ دقیقه سه‌شنبه ۸ دی
-  [    ] به‌روز؛ جواهراتی از گذشته
-  [    ] بودجه بدون درآمد نفت خام؛ عبور از وابستگی یا انتقال هزینه به مردم؟ صفحه ۲
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار بامدادی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. تحلیلگر سیاسی در لبنان: سپاه تلاش می‌کند حزب‌الله را همچنان موثر نشان دهد
-   https://www.youtube.com/shorts/1g2MPaHogBQ
-   2026-12-31T17:52:06+00:00
-2. گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-   https://www.youtube.com/shorts/Ki6dsx8C8sQ
-   2026-12-31T17:27:41+00:00
-3. سرو دی‌ماه؛ ۱۰ دی‌ماه
-   https://www.youtube.com/watch?v=ukvWPjRns3M
-   2026-12-31T17:17:28+00:00
-4. گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-   https://www.youtube.com/watch?v=MTnpIgB-t60
-   2026-12-31T17:15:44+00:00
-5. گفت‌وگو با سیامک آرام درباره حمایت دیاسپورا از انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=wvktlZGvfHs
-   2026-12-31T17:02:00+00:00
-6. روح‌الله رحیم‌پور: حکومت با جامعه‌ای روبه‌روست که روایتش را نمی‌پذیرد
-   https://www.youtube.com/watch?v=5AwLRKFRJBA
-   2026-12-31T16:55:40+00:00
-7. هم‌صدایی اقشار مختلف ایران در انقلاب ملی ۱۴۰۴
-   https://www.youtube.com/watch?v=D9fvQgxf8p0
-   2026-12-31T16:30:39+00:00
-8. دیاسپورا و حمایت از انقلاب ملی ایرانیان
-   https://www.youtube.com/shorts/37040ktgEUk
-   2026-12-31T16:11:26+00:00
-9. از دی بگو؛ گفت‌وگو با عرفان نبیان از معترضان مجروح دی‌ماه
-   https://www.youtube.com/watch?v=QCEib5yz6v4
-   2026-12-31T16:03:06+00:00
-10. خانواده‌های جاویدنامان دی؛ یک‌سال زیر فشارهای سنگین مالی و روانی
-   https://www.youtube.com/watch?v=ryCeCc97Jsg
-   2026-12-31T16:00:01+00:00
-11. کشف دیواره‌ای تاریخی در نزدیکی سرستون ساسانی در زیر مسجد جامع اصفهان
-   https://www.youtube.com/shorts/z16uVOPDEJI
-   2026-12-31T15:51:53+00:00
-12. دیاسپورا و حمایت از انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=_ktR0w8E0yQ
-   2026-12-31T15:46:47+00:00
-13. دهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-   https://www.youtube.com/watch?v=pb04yIj6VBc
-   2026-12-31T15:44:45+00:00
-14. خانواده‌های داغدار
-   https://www.youtube.com/watch?v=GAHC_O83f1U
-   2026-12-31T15:25:57+00:00
-15. شهروندان درباره اصالت عکس تازه مجتبی خامنه‌ای ابراز تردید کردند
-   https://www.youtube.com/watch?v=s3bQbCj2jyg
-   2026-12-31T15:05:23+00:00
-Keyword matches:
-  [    ] تحلیلگر سیاسی در لبنان: سپاه تلاش می‌کند حزب‌الله را همچنان موثر نشان دهد
-  [    ] گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-  [    ] سرو دی‌ماه؛ ۱۰ دی‌ماه
-  [    ] گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-  [    ] گفت‌وگو با سیامک آرام درباره حمایت دیاسپورا از انقلاب ملی ایرانیان
-  [    ] روح‌الله رحیم‌پور: حکومت با جامعه‌ای روبه‌روست که روایتش را نمی‌پذیرد
-  [    ] هم‌صدایی اقشار مختلف ایران در انقلاب ملی ۱۴۰۴
-  [    ] دیاسپورا و حمایت از انقلاب ملی ایرانیان
-  [    ] از دی بگو؛ گفت‌وگو با عرفان نبیان از معترضان مجروح دی‌ماه
-  [    ] خانواده‌های جاویدنامان دی؛ یک‌سال زیر فشارهای سنگین مالی و روانی
-  [    ] کشف دیواره‌ای تاریخی در نزدیکی سرستون ساسانی در زیر مسجد جامع اصفهان
-  [    ] دیاسپورا و حمایت از انقلاب ملی ایرانیان
-  [    ] دهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-  [    ] خانواده‌های داغدار
-  [    ] شهروندان درباره اصالت عکس تازه مجتبی خامنه‌ای ابراز تردید کردند
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار شبانگاهی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. تحلیلگر سیاسی در لبنان: سپاه تلاش می‌کند حزب‌الله را همچنان موثر نشان دهد
-   https://www.youtube.com/shorts/1g2MPaHogBQ
-   2026-12-31T17:52:06+00:00
-2. گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-   https://www.youtube.com/shorts/Ki6dsx8C8sQ
-   2026-12-31T17:27:41+00:00
-3. سرو دی‌ماه؛ ۱۰ دی‌ماه
-   https://www.youtube.com/watch?v=ukvWPjRns3M
-   2026-12-31T17:17:28+00:00
-4. گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-   https://www.youtube.com/watch?v=MTnpIgB-t60
-   2026-12-31T17:15:44+00:00
-5. گفت‌وگو با سیامک آرام درباره حمایت دیاسپورا از انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=wvktlZGvfHs
-   2026-12-31T17:02:00+00:00
-6. روح‌الله رحیم‌پور: حکومت با جامعه‌ای روبه‌روست که روایتش را نمی‌پذیرد
-   https://www.youtube.com/watch?v=5AwLRKFRJBA
-   2026-12-31T16:55:40+00:00
-7. هم‌صدایی اقشار مختلف ایران در انقلاب ملی ۱۴۰۴
-   https://www.youtube.com/watch?v=D9fvQgxf8p0
-   2026-12-31T16:30:39+00:00
-8. دیاسپورا و حمایت از انقلاب ملی ایرانیان
-   https://www.youtube.com/shorts/37040ktgEUk
-   2026-12-31T16:11:26+00:00
-9. از دی بگو؛ گفت‌وگو با عرفان نبیان از معترضان مجروح دی‌ماه
-   https://www.youtube.com/watch?v=QCEib5yz6v4
-   2026-12-31T16:03:06+00:00
-10. خانواده‌های جاویدنامان دی؛ یک‌سال زیر فشارهای سنگین مالی و روانی
-   https://www.youtube.com/watch?v=ryCeCc97Jsg
-   2026-12-31T16:00:01+00:00
-11. کشف دیواره‌ای تاریخی در نزدیکی سرستون ساسانی در زیر مسجد جامع اصفهان
-   https://www.youtube.com/shorts/z16uVOPDEJI
-   2026-12-31T15:51:53+00:00
-12. دیاسپورا و حمایت از انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=_ktR0w8E0yQ
-   2026-12-31T15:46:47+00:00
-13. دهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-   https://www.youtube.com/watch?v=pb04yIj6VBc
-   2026-12-31T15:44:45+00:00
-14. خانواده‌های داغدار
-   https://www.youtube.com/watch?v=GAHC_O83f1U
-   2026-12-31T15:25:57+00:00
-15. شهروندان درباره اصالت عکس تازه مجتبی خامنه‌ای ابراز تردید کردند
-   https://www.youtube.com/watch?v=s3bQbCj2jyg
-   2026-12-31T15:05:23+00:00
-Keyword matches:
-  [    ] تحلیلگر سیاسی در لبنان: سپاه تلاش می‌کند حزب‌الله را همچنان موثر نشان دهد
-  [    ] گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-  [    ] سرو دی‌ماه؛ ۱۰ دی‌ماه
-  [    ] گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-  [    ] گفت‌وگو با سیامک آرام درباره حمایت دیاسپورا از انقلاب ملی ایرانیان
-  [    ] روح‌الله رحیم‌پور: حکومت با جامعه‌ای روبه‌روست که روایتش را نمی‌پذیرد
-  [    ] هم‌صدایی اقشار مختلف ایران در انقلاب ملی ۱۴۰۴
-  [    ] دیاسپورا و حمایت از انقلاب ملی ایرانیان
-  [    ] از دی بگو؛ گفت‌وگو با عرفان نبیان از معترضان مجروح دی‌ماه
-  [    ] خانواده‌های جاویدنامان دی؛ یک‌سال زیر فشارهای سنگین مالی و روانی
-  [    ] کشف دیواره‌ای تاریخی در نزدیکی سرستون ساسانی در زیر مسجد جامع اصفهان
-  [    ] دیاسپورا و حمایت از انقلاب ملی ایرانیان
-  [    ] دهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-  [    ] خانواده‌های داغدار
-  [    ] شهروندان درباره اصالت عکس تازه مجتبی خامنه‌ای ابراز تردید کردند
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار بامدادی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | پنجشنبه ۱۰ دی
+1. اخبار بامدادی | جمعه ۱۱ دی
+   https://soundcloud.com/iranintl/iq9nj8wgemcj
+   Unknown
+2. برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
+   https://soundcloud.com/iranintl/gvuly5zaeoyq
+   Unknown
+3. دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
+   https://soundcloud.com/iranintl/rlpj6pj7bbgu
+   Unknown
+4. اخبار عصرگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/xusurlw8s7wh
    Unknown
-2. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
+5. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/hjnyhg5hkl0j
    Unknown
-3. اخبار بامدادی | پنجشنبه ۱۰ دی
+6. اخبار بامدادی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/ia6aqiflcr2n
    Unknown
-4. اخبار شبانگاهی | پنجشنبه ۱۰ دی
+7. اخبار شبانگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/8afqtzl6b6cq
    Unknown
-5. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
+8. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
    https://soundcloud.com/iranintl/6k6ptsvkgdym
    Unknown
-6. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
+9. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
    https://soundcloud.com/iranintl/ndutxtcru0t1
    Unknown
-7. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
+10. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
    https://soundcloud.com/iranintl/bcbm9rvegcpz
    Unknown
-8. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
+11. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
    https://soundcloud.com/iranintl/jqrka0v6g2cp
    Unknown
-9. اخبار عصرگاهی | چهارشنبه ۹ دی
+12. اخبار عصرگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/kxzhmjrulp29
    Unknown
-10. اخبار نیم‌روزی | چهارشنبه ۹ دی
+13. اخبار نیم‌روزی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/vthbjh8x1efv
    Unknown
-11. اخبار بامدادی | چهارشنبه ۹ دی
+14. اخبار بامدادی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/3kvwz0uz7klk
    Unknown
-12. اخبار شبانگاهی | چهارشنبه ۹ دی
+15. اخبار شبانگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/eoxftnls7kdg
    Unknown
-13. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
+16. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
    https://soundcloud.com/iranintl/aauilrgse4yi
    Unknown
-14. برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
+17. برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
    https://soundcloud.com/iranintl/kgsxg6yjnu0w
    Unknown
-15. چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
+18. چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
    https://soundcloud.com/iranintl/gzjc2yypsiuf
    Unknown
-16. تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
+19. تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
    https://soundcloud.com/iranintl/z1lehliaf5lx
    Unknown
-17. اخبار عصرگاهی | سه‌شنبه ۸ دی
+20. اخبار عصرگاهی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/tq5m9lil2vtn
    Unknown
-18. اخبار نیمروزی | سه‌شنبه ۸ دی
+21. اخبار نیمروزی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/whitjglplq5j
    Unknown
-19. اخبار بامدادی | سه‌شنبه ۸ دی
+22. اخبار بامدادی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/w2inal8ixybc
    Unknown
-20. اخبار شبانگاهی | سه‌شنبه ۸ دی
+23. اخبار شبانگاهی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/rgfloqeqvtvs
    Unknown
-21. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
+24. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
    https://soundcloud.com/iranintl/rkghbmkzsmlr
    Unknown
-22. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
+25. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
    https://soundcloud.com/iranintl/mblpaz4x9bei
    Unknown
-23. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
+26. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
    https://soundcloud.com/iranintl/fpq9bjzzeylw
    Unknown
-24. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
+27. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
    https://soundcloud.com/iranintl/nhxhsuspvr7j
    Unknown
-25. اخبار عصرگاهی | دوشنبه ۷ دی
+28. اخبار عصرگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/45msiqcpnopq
    Unknown
-26. اخبار نیم‌روزی | دوشنبه ۷ دی
+29. اخبار نیم‌روزی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/nvtifwqqsfas
    Unknown
-27. اخبار بامدادی | دوشنبه ۷ دی
+30. اخبار بامدادی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/5tva6ck0sf7l
    Unknown
-28. اخبار شبانگاهی | دوشنبه ۷ دی
+31. اخبار شبانگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/fobuenhosppn
    Unknown
-29. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+32. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
    https://soundcloud.com/iranintl/jglg0yhhw3io
    Unknown
-30. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
+33. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
    https://soundcloud.com/iranintl/cbwh09unqptw
    Unknown
-31. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
+34. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
    https://soundcloud.com/iranintl/u650ieicxexp
    Unknown
-32. اخبار عصرگاهی | یکشنبه ۶ دی
+35. اخبار عصرگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/gsqcnrt6kqee
    Unknown
-33. اخبار نیم‌روزی | یکشنبه ۶ دی
+36. اخبار نیم‌روزی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/a7ludshb49h5
    Unknown
-34. اخبار بامدادی | یکشنبه ۶ دی
+37. اخبار بامدادی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/tkwgkwloraej
    Unknown
-35. اخبار شبانگاهی | یکشنبه ۶ دی
+38. اخبار شبانگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/u8ctdmylykbm
    Unknown
-36. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
+39. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
    https://soundcloud.com/iranintl/vqqeuoyapgbw
    Unknown
-37. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
+40. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
    https://soundcloud.com/iranintl/m2tppcyhw6it
    Unknown
-38. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
-   https://soundcloud.com/iranintl/jx16w8a3n3dn
-   Unknown
-39. اخبار عصرگاهی | شنبه ۵ دی
-   https://soundcloud.com/iranintl/9fo0gtatap88
-   Unknown
-40. اخبار نیم‌روزی | شنبه ۵ دی
-   https://soundcloud.com/iranintl/5iotscczslsd
-   Unknown
 Titles:
+  [MATCH] اخبار بامدادی | جمعه ۱۱ دی
+  [    ] برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
+  [    ] دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
   [    ] اخبار عصرگاهی | پنجشنبه ۱۰ دی
   [    ] اخبار نیم‌روزی | پنجشنبه ۱۰ دی
   [MATCH] اخبار بامدادی | پنجشنبه ۱۰ دی
@@ -423,134 +186,134 @@ Titles:
   [    ] اخبار شبانگاهی | یکشنبه ۶ دی
   [    ] سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
   [    ] چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
-  [    ] تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
-  [    ] اخبار عصرگاهی | شنبه ۵ دی
-  [    ] اخبار نیم‌روزی | شنبه ۵ دی
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار نیمروزی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | پنجشنبه ۱۰ دی
+1. اخبار بامدادی | جمعه ۱۱ دی
+   https://soundcloud.com/iranintl/iq9nj8wgemcj
+   Unknown
+2. برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
+   https://soundcloud.com/iranintl/gvuly5zaeoyq
+   Unknown
+3. دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
+   https://soundcloud.com/iranintl/rlpj6pj7bbgu
+   Unknown
+4. اخبار عصرگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/xusurlw8s7wh
    Unknown
-2. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
+5. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/hjnyhg5hkl0j
    Unknown
-3. اخبار بامدادی | پنجشنبه ۱۰ دی
+6. اخبار بامدادی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/ia6aqiflcr2n
    Unknown
-4. اخبار شبانگاهی | پنجشنبه ۱۰ دی
+7. اخبار شبانگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/8afqtzl6b6cq
    Unknown
-5. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
+8. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
    https://soundcloud.com/iranintl/6k6ptsvkgdym
    Unknown
-6. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
+9. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
    https://soundcloud.com/iranintl/ndutxtcru0t1
    Unknown
-7. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
+10. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
    https://soundcloud.com/iranintl/bcbm9rvegcpz
    Unknown
-8. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
+11. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
    https://soundcloud.com/iranintl/jqrka0v6g2cp
    Unknown
-9. اخبار عصرگاهی | چهارشنبه ۹ دی
+12. اخبار عصرگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/kxzhmjrulp29
    Unknown
-10. اخبار نیم‌روزی | چهارشنبه ۹ دی
+13. اخبار نیم‌روزی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/vthbjh8x1efv
    Unknown
-11. اخبار بامدادی | چهارشنبه ۹ دی
+14. اخبار بامدادی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/3kvwz0uz7klk
    Unknown
-12. اخبار شبانگاهی | چهارشنبه ۹ دی
+15. اخبار شبانگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/eoxftnls7kdg
    Unknown
-13. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
+16. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
    https://soundcloud.com/iranintl/aauilrgse4yi
    Unknown
-14. برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
+17. برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
    https://soundcloud.com/iranintl/kgsxg6yjnu0w
    Unknown
-15. چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
+18. چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
    https://soundcloud.com/iranintl/gzjc2yypsiuf
    Unknown
-16. تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
+19. تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
    https://soundcloud.com/iranintl/z1lehliaf5lx
    Unknown
-17. اخبار عصرگاهی | سه‌شنبه ۸ دی
+20. اخبار عصرگاهی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/tq5m9lil2vtn
    Unknown
-18. اخبار نیمروزی | سه‌شنبه ۸ دی
+21. اخبار نیمروزی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/whitjglplq5j
    Unknown
-19. اخبار بامدادی | سه‌شنبه ۸ دی
+22. اخبار بامدادی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/w2inal8ixybc
    Unknown
-20. اخبار شبانگاهی | سه‌شنبه ۸ دی
+23. اخبار شبانگاهی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/rgfloqeqvtvs
    Unknown
-21. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
+24. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
    https://soundcloud.com/iranintl/rkghbmkzsmlr
    Unknown
-22. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
+25. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
    https://soundcloud.com/iranintl/mblpaz4x9bei
    Unknown
-23. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
+26. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
    https://soundcloud.com/iranintl/fpq9bjzzeylw
    Unknown
-24. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
+27. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
    https://soundcloud.com/iranintl/nhxhsuspvr7j
    Unknown
-25. اخبار عصرگاهی | دوشنبه ۷ دی
+28. اخبار عصرگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/45msiqcpnopq
    Unknown
-26. اخبار نیم‌روزی | دوشنبه ۷ دی
+29. اخبار نیم‌روزی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/nvtifwqqsfas
    Unknown
-27. اخبار بامدادی | دوشنبه ۷ دی
+30. اخبار بامدادی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/5tva6ck0sf7l
    Unknown
-28. اخبار شبانگاهی | دوشنبه ۷ دی
+31. اخبار شبانگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/fobuenhosppn
    Unknown
-29. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+32. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
    https://soundcloud.com/iranintl/jglg0yhhw3io
    Unknown
-30. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
+33. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
    https://soundcloud.com/iranintl/cbwh09unqptw
    Unknown
-31. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
+34. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
    https://soundcloud.com/iranintl/u650ieicxexp
    Unknown
-32. اخبار عصرگاهی | یکشنبه ۶ دی
+35. اخبار عصرگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/gsqcnrt6kqee
    Unknown
-33. اخبار نیم‌روزی | یکشنبه ۶ دی
+36. اخبار نیم‌روزی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/a7ludshb49h5
    Unknown
-34. اخبار بامدادی | یکشنبه ۶ دی
+37. اخبار بامدادی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/tkwgkwloraej
    Unknown
-35. اخبار شبانگاهی | یکشنبه ۶ دی
+38. اخبار شبانگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/u8ctdmylykbm
    Unknown
-36. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
+39. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
    https://soundcloud.com/iranintl/vqqeuoyapgbw
    Unknown
-37. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
+40. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
    https://soundcloud.com/iranintl/m2tppcyhw6it
    Unknown
-38. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
-   https://soundcloud.com/iranintl/jx16w8a3n3dn
-   Unknown
-39. اخبار عصرگاهی | شنبه ۵ دی
-   https://soundcloud.com/iranintl/9fo0gtatap88
-   Unknown
-40. اخبار نیم‌روزی | شنبه ۵ دی
-   https://soundcloud.com/iranintl/5iotscczslsd
-   Unknown
 Titles:
+  [    ] اخبار بامدادی | جمعه ۱۱ دی
+  [    ] برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
+  [    ] دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
   [    ] اخبار عصرگاهی | پنجشنبه ۱۰ دی
   [    ] اخبار نیم‌روزی | پنجشنبه ۱۰ دی
   [    ] اخبار بامدادی | پنجشنبه ۱۰ دی
@@ -588,134 +351,134 @@ Titles:
   [    ] اخبار شبانگاهی | یکشنبه ۶ دی
   [    ] سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
   [    ] چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
-  [    ] تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
-  [    ] اخبار عصرگاهی | شنبه ۵ دی
-  [    ] اخبار نیم‌روزی | شنبه ۵ دی
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار شبانگاهی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | پنجشنبه ۱۰ دی
+1. اخبار بامدادی | جمعه ۱۱ دی
+   https://soundcloud.com/iranintl/iq9nj8wgemcj
+   Unknown
+2. برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
+   https://soundcloud.com/iranintl/gvuly5zaeoyq
+   Unknown
+3. دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
+   https://soundcloud.com/iranintl/rlpj6pj7bbgu
+   Unknown
+4. اخبار عصرگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/xusurlw8s7wh
    Unknown
-2. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
+5. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/hjnyhg5hkl0j
    Unknown
-3. اخبار بامدادی | پنجشنبه ۱۰ دی
+6. اخبار بامدادی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/ia6aqiflcr2n
    Unknown
-4. اخبار شبانگاهی | پنجشنبه ۱۰ دی
+7. اخبار شبانگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/8afqtzl6b6cq
    Unknown
-5. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
+8. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
    https://soundcloud.com/iranintl/6k6ptsvkgdym
    Unknown
-6. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
+9. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
    https://soundcloud.com/iranintl/ndutxtcru0t1
    Unknown
-7. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
+10. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
    https://soundcloud.com/iranintl/bcbm9rvegcpz
    Unknown
-8. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
+11. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
    https://soundcloud.com/iranintl/jqrka0v6g2cp
    Unknown
-9. اخبار عصرگاهی | چهارشنبه ۹ دی
+12. اخبار عصرگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/kxzhmjrulp29
    Unknown
-10. اخبار نیم‌روزی | چهارشنبه ۹ دی
+13. اخبار نیم‌روزی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/vthbjh8x1efv
    Unknown
-11. اخبار بامدادی | چهارشنبه ۹ دی
+14. اخبار بامدادی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/3kvwz0uz7klk
    Unknown
-12. اخبار شبانگاهی | چهارشنبه ۹ دی
+15. اخبار شبانگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/eoxftnls7kdg
    Unknown
-13. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
+16. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
    https://soundcloud.com/iranintl/aauilrgse4yi
    Unknown
-14. برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
+17. برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
    https://soundcloud.com/iranintl/kgsxg6yjnu0w
    Unknown
-15. چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
+18. چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
    https://soundcloud.com/iranintl/gzjc2yypsiuf
    Unknown
-16. تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
+19. تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
    https://soundcloud.com/iranintl/z1lehliaf5lx
    Unknown
-17. اخبار عصرگاهی | سه‌شنبه ۸ دی
+20. اخبار عصرگاهی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/tq5m9lil2vtn
    Unknown
-18. اخبار نیمروزی | سه‌شنبه ۸ دی
+21. اخبار نیمروزی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/whitjglplq5j
    Unknown
-19. اخبار بامدادی | سه‌شنبه ۸ دی
+22. اخبار بامدادی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/w2inal8ixybc
    Unknown
-20. اخبار شبانگاهی | سه‌شنبه ۸ دی
+23. اخبار شبانگاهی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/rgfloqeqvtvs
    Unknown
-21. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
+24. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
    https://soundcloud.com/iranintl/rkghbmkzsmlr
    Unknown
-22. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
+25. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
    https://soundcloud.com/iranintl/mblpaz4x9bei
    Unknown
-23. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
+26. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
    https://soundcloud.com/iranintl/fpq9bjzzeylw
    Unknown
-24. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
+27. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
    https://soundcloud.com/iranintl/nhxhsuspvr7j
    Unknown
-25. اخبار عصرگاهی | دوشنبه ۷ دی
+28. اخبار عصرگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/45msiqcpnopq
    Unknown
-26. اخبار نیم‌روزی | دوشنبه ۷ دی
+29. اخبار نیم‌روزی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/nvtifwqqsfas
    Unknown
-27. اخبار بامدادی | دوشنبه ۷ دی
+30. اخبار بامدادی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/5tva6ck0sf7l
    Unknown
-28. اخبار شبانگاهی | دوشنبه ۷ دی
+31. اخبار شبانگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/fobuenhosppn
    Unknown
-29. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+32. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
    https://soundcloud.com/iranintl/jglg0yhhw3io
    Unknown
-30. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
+33. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
    https://soundcloud.com/iranintl/cbwh09unqptw
    Unknown
-31. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
+34. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
    https://soundcloud.com/iranintl/u650ieicxexp
    Unknown
-32. اخبار عصرگاهی | یکشنبه ۶ دی
+35. اخبار عصرگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/gsqcnrt6kqee
    Unknown
-33. اخبار نیم‌روزی | یکشنبه ۶ دی
+36. اخبار نیم‌روزی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/a7ludshb49h5
    Unknown
-34. اخبار بامدادی | یکشنبه ۶ دی
+37. اخبار بامدادی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/tkwgkwloraej
    Unknown
-35. اخبار شبانگاهی | یکشنبه ۶ دی
+38. اخبار شبانگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/u8ctdmylykbm
    Unknown
-36. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
+39. سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
    https://soundcloud.com/iranintl/vqqeuoyapgbw
    Unknown
-37. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
+40. چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
    https://soundcloud.com/iranintl/m2tppcyhw6it
    Unknown
-38. تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
-   https://soundcloud.com/iranintl/jx16w8a3n3dn
-   Unknown
-39. اخبار عصرگاهی | شنبه ۵ دی
-   https://soundcloud.com/iranintl/9fo0gtatap88
-   Unknown
-40. اخبار نیم‌روزی | شنبه ۵ دی
-   https://soundcloud.com/iranintl/5iotscczslsd
-   Unknown
 Titles:
+  [    ] اخبار بامدادی | جمعه ۱۱ دی
+  [    ] برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
+  [    ] دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
   [    ] اخبار عصرگاهی | پنجشنبه ۱۰ دی
   [    ] اخبار نیم‌روزی | پنجشنبه ۱۰ دی
   [    ] اخبار بامدادی | پنجشنبه ۱۰ دی
@@ -753,134 +516,132 @@ Titles:
   [MATCH] اخبار شبانگاهی | یکشنبه ۶ دی
   [    ] سیاست با مراد ویسی: عراق رویاروی جمهوری اسلامی، سقوط زنجیره‌ای خاکریزهای سپاه
   [    ] چشم‌انداز: خیالات خطرناک مجتبی و یارانش برای عراق و لبنان
-  [    ] تیتراول با نیوشا صارمی: تشدید تنش‌ها میان تهران و بغداد هم‌زمان با رویارویی دولت عراق با نیابتی‌ها
-  [    ] اخبار عصرگاهی | شنبه ۵ دی
-  [    ] اخبار نیم‌روزی | شنبه ۵ دی
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/bbcpersian, keywords=['جام جهان\u200cنما']
 SoundCloud: https://soundcloud.com/bbcpersian
 Found 80 tracks
-1. جام جهان‌نما ۳۰ دسامبر۲۰۲۶ / ۹ دی ۱۴۰۵
+1. جام جهان‌نما ۳۱ دسامبر۲۰۲۶ / ۱۰ دی ۱۴۰۵
+   https://soundcloud.com/bbcpersian/jwn01u1vy0bj
+   Unknown
+2. جام جهان‌نما ۳۰ دسامبر۲۰۲۶ / ۹ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/ncp7ai3rylpf
    Unknown
-2. جام جهان‌نما ۲۹ دسامبر۲۰۲۶ / ۸ دی ۱۴۰۵
+3. جام جهان‌نما ۲۹ دسامبر۲۰۲۶ / ۸ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/zsvmtwzwq5un
    Unknown
-3. جام جهان‌نما ۲۸ دسامبر۲۰۲۶ / ۷ دی ۱۴۰۵
+4. جام جهان‌نما ۲۸ دسامبر۲۰۲۶ / ۷ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/bfxdgnodhrvz
    Unknown
-4. جام جهان‌نما ۲۷ دسامبر۲۰۲۶ / ۶ دی ۱۴۰۵
+5. جام جهان‌نما ۲۷ دسامبر۲۰۲۶ / ۶ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/okfrepniru9c
    Unknown
-5. جام جهان‌نما ۲۶ دسامبر۲۰۲۶ / ۵ دی ۱۴۰۵
+6. جام جهان‌نما ۲۶ دسامبر۲۰۲۶ / ۵ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/owytbrautrwd
    Unknown
-6. جام جهان‌نما ۲۵ دسامبر۲۰۲۶ / ۴ دی ۱۴۰۵
+7. جام جهان‌نما ۲۵ دسامبر۲۰۲۶ / ۴ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/iwqfrean0r09
    Unknown
-7. جام جهان‌نما ۲۴ دسامبر۲۰۲۶ / ۳ دی ۱۴۰۵
+8. جام جهان‌نما ۲۴ دسامبر۲۰۲۶ / ۳ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/8q53hjl0v0g2
    Unknown
-8. جام جهان‌نما ۲۳ دسامبر۲۰۲۶ / ۲ دی ۱۴۰۵
+9. جام جهان‌نما ۲۳ دسامبر۲۰۲۶ / ۲ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/ra4drawx2fxq
    Unknown
-9. جام جهان‌نما ۲۲ دسامبر۲۰۲۶ / ۱ دی ۱۴۰۵
+10. جام جهان‌نما ۲۲ دسامبر۲۰۲۶ / ۱ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/i0dtplebwyxs
    Unknown
-10. جام جهان‌نما ۲۱ دسامبر۲۰۲۶ / ۳۰ آذر ۱۴۰۵
+11. جام جهان‌نما ۲۱ دسامبر۲۰۲۶ / ۳۰ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/3s4bwtv4k7fd
    Unknown
-11. جام جهان‌نما ۲۰ دسامبر۲۰۲۶ / ۲۹ آذر ۱۴۰۵
+12. جام جهان‌نما ۲۰ دسامبر۲۰۲۶ / ۲۹ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ii9yhplg1hp6
    Unknown
-12. جام جهان‌نما ۱۹ دسامبر۲۰۲۶ / ۲۸ آذر ۱۴۰۵
+13. جام جهان‌نما ۱۹ دسامبر۲۰۲۶ / ۲۸ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/jh36cm6cehhc
    Unknown
-13. جام جهان‌نما ۱۸ دسامبر۲۰۲۶ / ۲۷ آذر ۱۴۰۵
+14. جام جهان‌نما ۱۸ دسامبر۲۰۲۶ / ۲۷ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/y2dj0u1mcbj3
    Unknown
-14. جام جهان‌نما ۱۷ دسامبر۲۰۲۶ / ۲۶ آذر ۱۴۰۵
+15. جام جهان‌نما ۱۷ دسامبر۲۰۲۶ / ۲۶ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/stf0irwrujok
    Unknown
-15. جام جهان‌نما ۱۶ دسامبر۲۰۲۶ / ۲۵ آذر ۱۴۰۵
+16. جام جهان‌نما ۱۶ دسامبر۲۰۲۶ / ۲۵ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/vajwk9bdtqe7
    Unknown
-16. جام جهان‌نما ۱۵ دسامبر۲۰۲۶ / ۲۴ آذر ۱۴۰۵
+17. جام جهان‌نما ۱۵ دسامبر۲۰۲۶ / ۲۴ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/xoohztaebhby
    Unknown
-17. جام جهان‌نما ۱۴ دسامبر۲۰۲۶ / ۲۳ آذر ۱۴۰۵
+18. جام جهان‌نما ۱۴ دسامبر۲۰۲۶ / ۲۳ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ei2vtevo1afb
    Unknown
-18. جام جهان‌نما ۱۳ دسامبر۲۰۲۶ / ۲۲ آذر ۱۴۰۵
+19. جام جهان‌نما ۱۳ دسامبر۲۰۲۶ / ۲۲ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/iczxonttrkyh
    Unknown
-19. جام جهان‌نما ۱۲ دسامبر۲۰۲۶ / ۲۱ آذر ۱۴۰۵
+20. جام جهان‌نما ۱۲ دسامبر۲۰۲۶ / ۲۱ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ulme5onnmmhg
    Unknown
-20. جام جهان‌نما ۱۱ دسامبر۲۰۲۶ / ۲۰ آذر ۱۴۰۵
+21. جام جهان‌نما ۱۱ دسامبر۲۰۲۶ / ۲۰ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ffxbqhfprs9j
    Unknown
-21. جام جهان‌نما ۱۰ دسامبر۲۰۲۶ / ۱۹ آذر ۱۴۰۵
+22. جام جهان‌نما ۱۰ دسامبر۲۰۲۶ / ۱۹ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/pyzfuzmf4qr9
    Unknown
-22. جام جهان‌نما ۹ دسامبر۲۰۲۶ / ۱۸ آذر ۱۴۰۵
+23. جام جهان‌نما ۹ دسامبر۲۰۲۶ / ۱۸ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/m5mszq7tpdtk
    Unknown
-23. جام جهان‌نما ۸ دسامبر۲۰۲۶ / ۱۷ آذر ۱۴۰۵
+24. جام جهان‌نما ۸ دسامبر۲۰۲۶ / ۱۷ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/0ig1hxrtgo0g
    Unknown
-24. جام جهان‌نما ۷ دسامبر۲۰۲۶ / ۱۶ آذر ۱۴۰۵
+25. جام جهان‌نما ۷ دسامبر۲۰۲۶ / ۱۶ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/wriuw2wohvfx
    Unknown
-25. جام جهان‌نما ۶ دسامبر۲۰۲۶ / ۱۵ آذر ۱۴۰۵
+26. جام جهان‌نما ۶ دسامبر۲۰۲۶ / ۱۵ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/883tml3t3kgj
    Unknown
-26. جام جهان‌نما ۵  دسامبر۲۰۲۶ /  ۱۴ آذر ۱۴۰۵
+27. جام جهان‌نما ۵  دسامبر۲۰۲۶ /  ۱۴ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/tfqvznlgzns0
    Unknown
-27. جام جهان‌نما ۴ دسامبر۲۰۲۶ / ۱۳ آذر ۱۴۰۵
+28. جام جهان‌نما ۴ دسامبر۲۰۲۶ / ۱۳ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/tetphjy318pp
    Unknown
-28. جام جهان‌نما ۳ دسامبر۲۰۲۶ / ۱۲ آذر ۱۴۰۵
+29. جام جهان‌نما ۳ دسامبر۲۰۲۶ / ۱۲ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/sl2yflpuuilk
    Unknown
-29. جام جهان‌نما ۲ دسامبر۲۰۲۶ / ۱۱ آذر ۱۴۰۵
+30. جام جهان‌نما ۲ دسامبر۲۰۲۶ / ۱۱ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/lzpkwns83spg
    Unknown
-30. جام جهان‌نما ۱ دسامبر۲۰۲۶ / ۱۰ آذر ۱۴۰۵
+31. جام جهان‌نما ۱ دسامبر۲۰۲۶ / ۱۰ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/cw4ltg3032wm
    Unknown
-31. جام جهان‌نما ۳۰ نوامبر ۲۰۲۶ / ۹ آذر ۱۴۰۵
+32. جام جهان‌نما ۳۰ نوامبر ۲۰۲۶ / ۹ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/mekioafxvzeu
    Unknown
-32. جام جهان‌نما ۲۹ نوامبر ۲۰۲۶ / ۸ آذر ۱۴۰۵
+33. جام جهان‌نما ۲۹ نوامبر ۲۰۲۶ / ۸ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/qt8xw4d7kud3
    Unknown
-33. جام جهان‌نما ۲۸ نوامبر ۲۰۲۶ / ۷ آذر ۱۴۰۵
+34. جام جهان‌نما ۲۸ نوامبر ۲۰۲۶ / ۷ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ncd5lawos3dg
    Unknown
-34. جام جهان‌نما ۲۷ نوامبر ۲۰۲۶ / ۶ آذر ۱۴۰۵
+35. جام جهان‌نما ۲۷ نوامبر ۲۰۲۶ / ۶ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/lbfbartiy4m9
    Unknown
-35. جام جهان‌نما ۲۶ نوامبر ۲۰۲۶ / ۵ آذر ۱۴۰۵
+36. جام جهان‌نما ۲۶ نوامبر ۲۰۲۶ / ۵ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ntvksjre3hwr
    Unknown
-36. جام جهان‌نما ۲۵ نوامبر ۲۰۲۶ / ۴ آذر ۱۴۰۵
+37. جام جهان‌نما ۲۵ نوامبر ۲۰۲۶ / ۴ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/wo6uyq1did0b
    Unknown
-37. جام جهان‌نما ۲۴ نوامبر ۲۰۲۶ / ۳ آذر ۱۴۰۵
+38. جام جهان‌نما ۲۴ نوامبر ۲۰۲۶ / ۳ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ws2yiiy7st69
    Unknown
-38. جام جهان‌نما ۲۳ نوامبر ۲۰۲۶ / ۲ آذر ۱۴۰۵
+39. جام جهان‌نما ۲۳ نوامبر ۲۰۲۶ / ۲ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/l7thf8nlpmzj
    Unknown
-39. جام جهان‌نما ۲۲ نوامبر ۲۰۲۶ / ۱ آذر ۱۴۰۵
+40. جام جهان‌نما ۲۲ نوامبر ۲۰۲۶ / ۱ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/taasuomj7aoc
    Unknown
-40. جام جهان‌نما ۲۱ نوامبر ۲۰۲۶ / ۳۰ آبان ۱۴۰۵
-   https://soundcloud.com/bbcpersian/xusfnhsbtd54
-   Unknown
 Titles:
+  [MATCH] جام جهان‌نما ۳۱ دسامبر۲۰۲۶ / ۱۰ دی ۱۴۰۵
   [MATCH] جام جهان‌نما ۳۰ دسامبر۲۰۲۶ / ۹ دی ۱۴۰۵
   [MATCH] جام جهان‌نما ۲۹ دسامبر۲۰۲۶ / ۸ دی ۱۴۰۵
   [MATCH] جام جهان‌نما ۲۸ دسامبر۲۰۲۶ / ۷ دی ۱۴۰۵
@@ -920,356 +681,145 @@ Titles:
   [MATCH] جام جهان‌نما ۲۴ نوامبر ۲۰۲۶ / ۳ آذر ۱۴۰۵
   [MATCH] جام جهان‌نما ۲۳ نوامبر ۲۰۲۶ / ۲ آذر ۱۴۰۵
   [MATCH] جام جهان‌نما ۲۲ نوامبر ۲۰۲۶ / ۱ آذر ۱۴۰۵
-  [MATCH] جام جهان‌نما ۲۱ نوامبر ۲۰۲۶ / ۳۰ آبان ۱۴۰۵
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['نیم']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. تحلیلگر سیاسی در لبنان: سپاه تلاش می‌کند حزب‌الله را همچنان موثر نشان دهد
-   https://www.youtube.com/shorts/1g2MPaHogBQ
-   2026-12-31T17:52:06+00:00
-2. گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-   https://www.youtube.com/shorts/Ki6dsx8C8sQ
-   2026-12-31T17:27:41+00:00
-3. سرو دی‌ماه؛ ۱۰ دی‌ماه
-   https://www.youtube.com/watch?v=ukvWPjRns3M
-   2026-12-31T17:17:28+00:00
-4. گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-   https://www.youtube.com/watch?v=MTnpIgB-t60
-   2026-12-31T17:15:44+00:00
-5. گفت‌وگو با سیامک آرام درباره حمایت دیاسپورا از انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=wvktlZGvfHs
-   2026-12-31T17:02:00+00:00
-6. روح‌الله رحیم‌پور: حکومت با جامعه‌ای روبه‌روست که روایتش را نمی‌پذیرد
-   https://www.youtube.com/watch?v=5AwLRKFRJBA
-   2026-12-31T16:55:40+00:00
-7. هم‌صدایی اقشار مختلف ایران در انقلاب ملی ۱۴۰۴
-   https://www.youtube.com/watch?v=D9fvQgxf8p0
-   2026-12-31T16:30:39+00:00
-8. دیاسپورا و حمایت از انقلاب ملی ایرانیان
-   https://www.youtube.com/shorts/37040ktgEUk
-   2026-12-31T16:11:26+00:00
-9. از دی بگو؛ گفت‌وگو با عرفان نبیان از معترضان مجروح دی‌ماه
-   https://www.youtube.com/watch?v=QCEib5yz6v4
-   2026-12-31T16:03:06+00:00
-10. خانواده‌های جاویدنامان دی؛ یک‌سال زیر فشارهای سنگین مالی و روانی
-   https://www.youtube.com/watch?v=ryCeCc97Jsg
-   2026-12-31T16:00:01+00:00
-11. کشف دیواره‌ای تاریخی در نزدیکی سرستون ساسانی در زیر مسجد جامع اصفهان
-   https://www.youtube.com/shorts/z16uVOPDEJI
-   2026-12-31T15:51:53+00:00
-12. دیاسپورا و حمایت از انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=_ktR0w8E0yQ
-   2026-12-31T15:46:47+00:00
-13. دهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-   https://www.youtube.com/watch?v=pb04yIj6VBc
-   2026-12-31T15:44:45+00:00
-14. خانواده‌های داغدار
-   https://www.youtube.com/watch?v=GAHC_O83f1U
-   2026-12-31T15:25:57+00:00
-15. شهروندان درباره اصالت عکس تازه مجتبی خامنه‌ای ابراز تردید کردند
-   https://www.youtube.com/watch?v=s3bQbCj2jyg
-   2026-12-31T15:05:23+00:00
-Keyword matches:
-  [    ] تحلیلگر سیاسی در لبنان: سپاه تلاش می‌کند حزب‌الله را همچنان موثر نشان دهد
-  [    ] گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-  [    ] سرو دی‌ماه؛ ۱۰ دی‌ماه
-  [    ] گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-  [    ] گفت‌وگو با سیامک آرام درباره حمایت دیاسپورا از انقلاب ملی ایرانیان
-  [    ] روح‌الله رحیم‌پور: حکومت با جامعه‌ای روبه‌روست که روایتش را نمی‌پذیرد
-  [    ] هم‌صدایی اقشار مختلف ایران در انقلاب ملی ۱۴۰۴
-  [    ] دیاسپورا و حمایت از انقلاب ملی ایرانیان
-  [    ] از دی بگو؛ گفت‌وگو با عرفان نبیان از معترضان مجروح دی‌ماه
-  [    ] خانواده‌های جاویدنامان دی؛ یک‌سال زیر فشارهای سنگین مالی و روانی
-  [    ] کشف دیواره‌ای تاریخی در نزدیکی سرستون ساسانی در زیر مسجد جامع اصفهان
-  [    ] دیاسپورا و حمایت از انقلاب ملی ایرانیان
-  [    ] دهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-  [    ] خانواده‌های داغدار
-  [    ] شهروندان درباره اصالت عکس تازه مجتبی خامنه‌ای ابراز تردید کردند
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['عصر']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. تحلیلگر سیاسی در لبنان: سپاه تلاش می‌کند حزب‌الله را همچنان موثر نشان دهد
-   https://www.youtube.com/shorts/1g2MPaHogBQ
-   2026-12-31T17:52:06+00:00
-2. گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-   https://www.youtube.com/shorts/Ki6dsx8C8sQ
-   2026-12-31T17:27:41+00:00
-3. سرو دی‌ماه؛ ۱۰ دی‌ماه
-   https://www.youtube.com/watch?v=ukvWPjRns3M
-   2026-12-31T17:17:28+00:00
-4. گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-   https://www.youtube.com/watch?v=MTnpIgB-t60
-   2026-12-31T17:15:44+00:00
-5. گفت‌وگو با سیامک آرام درباره حمایت دیاسپورا از انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=wvktlZGvfHs
-   2026-12-31T17:02:00+00:00
-6. روح‌الله رحیم‌پور: حکومت با جامعه‌ای روبه‌روست که روایتش را نمی‌پذیرد
-   https://www.youtube.com/watch?v=5AwLRKFRJBA
-   2026-12-31T16:55:40+00:00
-7. هم‌صدایی اقشار مختلف ایران در انقلاب ملی ۱۴۰۴
-   https://www.youtube.com/watch?v=D9fvQgxf8p0
-   2026-12-31T16:30:39+00:00
-8. دیاسپورا و حمایت از انقلاب ملی ایرانیان
-   https://www.youtube.com/shorts/37040ktgEUk
-   2026-12-31T16:11:26+00:00
-9. از دی بگو؛ گفت‌وگو با عرفان نبیان از معترضان مجروح دی‌ماه
-   https://www.youtube.com/watch?v=QCEib5yz6v4
-   2026-12-31T16:03:06+00:00
-10. خانواده‌های جاویدنامان دی؛ یک‌سال زیر فشارهای سنگین مالی و روانی
-   https://www.youtube.com/watch?v=ryCeCc97Jsg
-   2026-12-31T16:00:01+00:00
-11. کشف دیواره‌ای تاریخی در نزدیکی سرستون ساسانی در زیر مسجد جامع اصفهان
-   https://www.youtube.com/shorts/z16uVOPDEJI
-   2026-12-31T15:51:53+00:00
-12. دیاسپورا و حمایت از انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=_ktR0w8E0yQ
-   2026-12-31T15:46:47+00:00
-13. دهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-   https://www.youtube.com/watch?v=pb04yIj6VBc
-   2026-12-31T15:44:45+00:00
-14. خانواده‌های داغدار
-   https://www.youtube.com/watch?v=GAHC_O83f1U
-   2026-12-31T15:25:57+00:00
-15. شهروندان درباره اصالت عکس تازه مجتبی خامنه‌ای ابراز تردید کردند
-   https://www.youtube.com/watch?v=s3bQbCj2jyg
-   2026-12-31T15:05:23+00:00
-Keyword matches:
-  [    ] تحلیلگر سیاسی در لبنان: سپاه تلاش می‌کند حزب‌الله را همچنان موثر نشان دهد
-  [    ] گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-  [    ] سرو دی‌ماه؛ ۱۰ دی‌ماه
-  [    ] گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-  [    ] گفت‌وگو با سیامک آرام درباره حمایت دیاسپورا از انقلاب ملی ایرانیان
-  [    ] روح‌الله رحیم‌پور: حکومت با جامعه‌ای روبه‌روست که روایتش را نمی‌پذیرد
-  [    ] هم‌صدایی اقشار مختلف ایران در انقلاب ملی ۱۴۰۴
-  [    ] دیاسپورا و حمایت از انقلاب ملی ایرانیان
-  [    ] از دی بگو؛ گفت‌وگو با عرفان نبیان از معترضان مجروح دی‌ماه
-  [    ] خانواده‌های جاویدنامان دی؛ یک‌سال زیر فشارهای سنگین مالی و روانی
-  [    ] کشف دیواره‌ای تاریخی در نزدیکی سرستون ساسانی در زیر مسجد جامع اصفهان
-  [    ] دیاسپورا و حمایت از انقلاب ملی ایرانیان
-  [    ] دهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-  [    ] خانواده‌های داغدار
-  [    ] شهروندان درباره اصالت عکس تازه مجتبی خامنه‌ای ابراز تردید کردند
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 Building channel_catalog.md
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. ایران در سالی که گذشت؛ از کشتار دی‌ماه  تا جنگ - صفحه ۲
-   https://www.youtube.com/watch?v=fYvUbbncJDk
-   2026-12-31T18:03:17+00:00
-2. سازماندهی ۶۴ هزار روحانی برای فعالیت در مدارس ایران - جام جهان‌نما، پنج‌شنبه ۱۰ دی
-   https://www.youtube.com/watch?v=Ros9wJM9XG8
-   2026-12-31T17:02:51+00:00
-3. آغاز سال ۲۰۲۷ در استرالیا، نیوزیلند و شرق آسیا
-   https://www.youtube.com/shorts/8kfixwG1nR8
-   2026-12-31T16:45:34+00:00
-4. کشف انبار مشروبات ممنوعه زیر توالت خانه‌ای در هند
-   https://www.youtube.com/shorts/Ew3DEnhhWPs
-   2026-12-31T16:15:04+00:00
-5. رنگآهنگ: اجرای هورا میرشکاری و رونو ساتر
-   https://www.youtube.com/watch?v=nEZg7y-wLhc
-   2026-12-31T16:00:26+00:00
-6. گزارش‌ها از بررسی حمله دوباره به ایران در دولت آمریکا - اخبار ساعت شش عصر- پنجشنبه ۱۰ دی
-   https://www.youtube.com/watch?v=CE6JnSKlBK4
-   2026-12-31T15:00:42+00:00
-7. ضرورت ترجمه بعد از طوفان نوح؛ پیرمرد و دریا
-   https://www.youtube.com/shorts/7aPp20yuieg
-   2026-12-31T14:53:30+00:00
-8. چرا کوبا؟ - ویکتور گائو، استاد دانشگاه مطالعات خارجی پکن
-   https://www.youtube.com/watch?v=Lh3TJE98EOQ
-   2026-12-30T20:02:05+00:00
-9. اقتصاد ایران؛ قیمت‌ها در اوج، قدرت خرید در سقوط - ۶۰ دقیقه چهارشنبه ۹ دی
-   https://www.youtube.com/watch?v=zFuIkZf-Qws
-   2026-12-30T19:30:46+00:00
-10. یک ساچمه، روایتی از سرکوب خونین اعتراضات ایران
-   https://www.youtube.com/watch?v=daMhseFIsNo
-   2026-12-30T18:46:48+00:00
-11. ترامپ: ایران احتمالا به کوبا پهپاد داده است - جام جهان‌نما- چهارشنبه ۹ دی
-   https://www.youtube.com/watch?v=w9Xf_q2a6ww
-   2026-12-30T17:02:19+00:00
-12. تنش آمریکا با کوبا و ایران - اخبار ساعت شش عصر- چهارشنبه ۹ دی
-   https://www.youtube.com/watch?v=gFn_7xcvaQY
-   2026-12-30T15:00:33+00:00
-13. حمله به کوبا؛ صف‌آرایی جهانی علیه آمریکا؟ - ۶۰ دقیقه سه‌شنبه ۸ دی
-   https://www.youtube.com/watch?v=2PN-fsSRRKA
-   2026-12-29T19:31:01+00:00
-14. به‌روز؛ جواهراتی از گذشته
-   https://www.youtube.com/watch?v=8NaXZgVtdEU
-   2026-12-29T19:30:18+00:00
-15. بودجه بدون درآمد نفت خام؛ عبور از وابستگی یا انتقال هزینه به مردم؟ صفحه ۲
-   https://www.youtube.com/watch?v=Ax7uUAo2KnU
-   2026-12-29T18:04:08+00:00
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. تحلیلگر سیاسی در لبنان: سپاه تلاش می‌کند حزب‌الله را همچنان موثر نشان دهد
-   https://www.youtube.com/shorts/1g2MPaHogBQ
-   2026-12-31T17:52:06+00:00
-2. گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-   https://www.youtube.com/shorts/Ki6dsx8C8sQ
-   2026-12-31T17:27:41+00:00
-3. سرو دی‌ماه؛ ۱۰ دی‌ماه
-   https://www.youtube.com/watch?v=ukvWPjRns3M
-   2026-12-31T17:17:28+00:00
-4. گفت‌وگوی ویژه با فرزاد معظمی گودرزی، زندانی سیاسی سابق و از خانواده‌های دادخواه آبان ۹۸
-   https://www.youtube.com/watch?v=MTnpIgB-t60
-   2026-12-31T17:15:44+00:00
-5. گفت‌وگو با سیامک آرام درباره حمایت دیاسپورا از انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=wvktlZGvfHs
-   2026-12-31T17:02:00+00:00
-6. روح‌الله رحیم‌پور: حکومت با جامعه‌ای روبه‌روست که روایتش را نمی‌پذیرد
-   https://www.youtube.com/watch?v=5AwLRKFRJBA
-   2026-12-31T16:55:40+00:00
-7. هم‌صدایی اقشار مختلف ایران در انقلاب ملی ۱۴۰۴
-   https://www.youtube.com/watch?v=D9fvQgxf8p0
-   2026-12-31T16:30:39+00:00
-8. دیاسپورا و حمایت از انقلاب ملی ایرانیان
-   https://www.youtube.com/shorts/37040ktgEUk
-   2026-12-31T16:11:26+00:00
-9. از دی بگو؛ گفت‌وگو با عرفان نبیان از معترضان مجروح دی‌ماه
-   https://www.youtube.com/watch?v=QCEib5yz6v4
-   2026-12-31T16:03:06+00:00
-10. خانواده‌های جاویدنامان دی؛ یک‌سال زیر فشارهای سنگین مالی و روانی
-   https://www.youtube.com/watch?v=ryCeCc97Jsg
-   2026-12-31T16:00:01+00:00
-11. کشف دیواره‌ای تاریخی در نزدیکی سرستون ساسانی در زیر مسجد جامع اصفهان
-   https://www.youtube.com/shorts/z16uVOPDEJI
-   2026-12-31T15:51:53+00:00
-12. دیاسپورا و حمایت از انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=_ktR0w8E0yQ
-   2026-12-31T15:46:47+00:00
-13. دهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-   https://www.youtube.com/watch?v=pb04yIj6VBc
-   2026-12-31T15:44:45+00:00
-14. خانواده‌های داغدار
-   https://www.youtube.com/watch?v=GAHC_O83f1U
-   2026-12-31T15:25:57+00:00
-15. شهروندان درباره اصالت عکس تازه مجتبی خامنه‌ای ابراز تردید کردند
-   https://www.youtube.com/watch?v=s3bQbCj2jyg
-   2026-12-31T15:05:23+00:00
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | پنجشنبه ۱۰ دی
+1. اخبار بامدادی | جمعه ۱۱ دی
+   https://soundcloud.com/iranintl/iq9nj8wgemcj
+   Unknown
+2. برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
+   https://soundcloud.com/iranintl/gvuly5zaeoyq
+   Unknown
+3. دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
+   https://soundcloud.com/iranintl/rlpj6pj7bbgu
+   Unknown
+4. اخبار عصرگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/xusurlw8s7wh
    Unknown
-2. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
+5. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/hjnyhg5hkl0j
    Unknown
-3. اخبار بامدادی | پنجشنبه ۱۰ دی
+6. اخبار بامدادی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/ia6aqiflcr2n
    Unknown
-4. اخبار شبانگاهی | پنجشنبه ۱۰ دی
+7. اخبار شبانگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/8afqtzl6b6cq
    Unknown
-5. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
+8. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
    https://soundcloud.com/iranintl/6k6ptsvkgdym
    Unknown
-6. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
+9. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
    https://soundcloud.com/iranintl/ndutxtcru0t1
    Unknown
-7. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
+10. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
    https://soundcloud.com/iranintl/bcbm9rvegcpz
    Unknown
-8. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
+11. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
    https://soundcloud.com/iranintl/jqrka0v6g2cp
    Unknown
-9. اخبار عصرگاهی | چهارشنبه ۹ دی
+12. اخبار عصرگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/kxzhmjrulp29
    Unknown
-10. اخبار نیم‌روزی | چهارشنبه ۹ دی
+13. اخبار نیم‌روزی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/vthbjh8x1efv
    Unknown
-11. اخبار بامدادی | چهارشنبه ۹ دی
+14. اخبار بامدادی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/3kvwz0uz7klk
    Unknown
-12. اخبار شبانگاهی | چهارشنبه ۹ دی
+15. اخبار شبانگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/eoxftnls7kdg
    Unknown
-13. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
+16. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
    https://soundcloud.com/iranintl/aauilrgse4yi
    Unknown
-14. برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
+17. برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
    https://soundcloud.com/iranintl/kgsxg6yjnu0w
    Unknown
-15. چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
+18. چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
    https://soundcloud.com/iranintl/gzjc2yypsiuf
    Unknown
-16. تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
+19. تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
    https://soundcloud.com/iranintl/z1lehliaf5lx
    Unknown
-17. اخبار عصرگاهی | سه‌شنبه ۸ دی
+20. اخبار عصرگاهی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/tq5m9lil2vtn
-   Unknown
-18. اخبار نیمروزی | سه‌شنبه ۸ دی
-   https://soundcloud.com/iranintl/whitjglplq5j
-   Unknown
-19. اخبار بامدادی | سه‌شنبه ۸ دی
-   https://soundcloud.com/iranintl/w2inal8ixybc
-   Unknown
-20. اخبار شبانگاهی | سه‌شنبه ۸ دی
-   https://soundcloud.com/iranintl/rgfloqeqvtvs
    Unknown
 SoundCloud: https://soundcloud.com/bbcpersian
 Found 80 tracks
-1. جام جهان‌نما ۳۰ دسامبر۲۰۲۶ / ۹ دی ۱۴۰۵
+1. جام جهان‌نما ۳۱ دسامبر۲۰۲۶ / ۱۰ دی ۱۴۰۵
+   https://soundcloud.com/bbcpersian/jwn01u1vy0bj
+   Unknown
+2. جام جهان‌نما ۳۰ دسامبر۲۰۲۶ / ۹ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/ncp7ai3rylpf
    Unknown
-2. جام جهان‌نما ۲۹ دسامبر۲۰۲۶ / ۸ دی ۱۴۰۵
+3. جام جهان‌نما ۲۹ دسامبر۲۰۲۶ / ۸ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/zsvmtwzwq5un
    Unknown
-3. جام جهان‌نما ۲۸ دسامبر۲۰۲۶ / ۷ دی ۱۴۰۵
+4. جام جهان‌نما ۲۸ دسامبر۲۰۲۶ / ۷ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/bfxdgnodhrvz
    Unknown
-4. جام جهان‌نما ۲۷ دسامبر۲۰۲۶ / ۶ دی ۱۴۰۵
+5. جام جهان‌نما ۲۷ دسامبر۲۰۲۶ / ۶ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/okfrepniru9c
    Unknown
-5. جام جهان‌نما ۲۶ دسامبر۲۰۲۶ / ۵ دی ۱۴۰۵
+6. جام جهان‌نما ۲۶ دسامبر۲۰۲۶ / ۵ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/owytbrautrwd
    Unknown
-6. جام جهان‌نما ۲۵ دسامبر۲۰۲۶ / ۴ دی ۱۴۰۵
+7. جام جهان‌نما ۲۵ دسامبر۲۰۲۶ / ۴ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/iwqfrean0r09
    Unknown
-7. جام جهان‌نما ۲۴ دسامبر۲۰۲۶ / ۳ دی ۱۴۰۵
+8. جام جهان‌نما ۲۴ دسامبر۲۰۲۶ / ۳ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/8q53hjl0v0g2
    Unknown
-8. جام جهان‌نما ۲۳ دسامبر۲۰۲۶ / ۲ دی ۱۴۰۵
+9. جام جهان‌نما ۲۳ دسامبر۲۰۲۶ / ۲ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/ra4drawx2fxq
    Unknown
-9. جام جهان‌نما ۲۲ دسامبر۲۰۲۶ / ۱ دی ۱۴۰۵
+10. جام جهان‌نما ۲۲ دسامبر۲۰۲۶ / ۱ دی ۱۴۰۵
    https://soundcloud.com/bbcpersian/i0dtplebwyxs
    Unknown
-10. جام جهان‌نما ۲۱ دسامبر۲۰۲۶ / ۳۰ آذر ۱۴۰۵
+11. جام جهان‌نما ۲۱ دسامبر۲۰۲۶ / ۳۰ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/3s4bwtv4k7fd
    Unknown
-11. جام جهان‌نما ۲۰ دسامبر۲۰۲۶ / ۲۹ آذر ۱۴۰۵
+12. جام جهان‌نما ۲۰ دسامبر۲۰۲۶ / ۲۹ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ii9yhplg1hp6
    Unknown
-12. جام جهان‌نما ۱۹ دسامبر۲۰۲۶ / ۲۸ آذر ۱۴۰۵
+13. جام جهان‌نما ۱۹ دسامبر۲۰۲۶ / ۲۸ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/jh36cm6cehhc
    Unknown
-13. جام جهان‌نما ۱۸ دسامبر۲۰۲۶ / ۲۷ آذر ۱۴۰۵
+14. جام جهان‌نما ۱۸ دسامبر۲۰۲۶ / ۲۷ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/y2dj0u1mcbj3
    Unknown
-14. جام جهان‌نما ۱۷ دسامبر۲۰۲۶ / ۲۶ آذر ۱۴۰۵
+15. جام جهان‌نما ۱۷ دسامبر۲۰۲۶ / ۲۶ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/stf0irwrujok
    Unknown
-15. جام جهان‌نما ۱۶ دسامبر۲۰۲۶ / ۲۵ آذر ۱۴۰۵
+16. جام جهان‌نما ۱۶ دسامبر۲۰۲۶ / ۲۵ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/vajwk9bdtqe7
    Unknown
-16. جام جهان‌نما ۱۵ دسامبر۲۰۲۶ / ۲۴ آذر ۱۴۰۵
+17. جام جهان‌نما ۱۵ دسامبر۲۰۲۶ / ۲۴ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/xoohztaebhby
    Unknown
-17. جام جهان‌نما ۱۴ دسامبر۲۰۲۶ / ۲۳ آذر ۱۴۰۵
+18. جام جهان‌نما ۱۴ دسامبر۲۰۲۶ / ۲۳ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ei2vtevo1afb
    Unknown
-18. جام جهان‌نما ۱۳ دسامبر۲۰۲۶ / ۲۲ آذر ۱۴۰۵
+19. جام جهان‌نما ۱۳ دسامبر۲۰۲۶ / ۲۲ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/iczxonttrkyh
    Unknown
-19. جام جهان‌نما ۱۲ دسامبر۲۰۲۶ / ۲۱ آذر ۱۴۰۵
+20. جام جهان‌نما ۱۲ دسامبر۲۰۲۶ / ۲۱ آذر ۱۴۰۵
    https://soundcloud.com/bbcpersian/ulme5onnmmhg
    Unknown
-20. جام جهان‌نما ۱۱ دسامبر۲۰۲۶ / ۲۰ آذر ۱۴۰۵
-   https://soundcloud.com/bbcpersian/ffxbqhfprs9j
-   Unknown
 Saved: data/channel_catalog.md
-Saved: data/catalog_index.json (70 items)
+Saved: data/catalog_index.json (40 items)
 ✅ Catalog Issue updated: #4 → https://github.com/alipoorkaramali/youtube-news-watcher/issues/4
