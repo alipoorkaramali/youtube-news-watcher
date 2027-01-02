@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2027-01-02T11:00:55.786187+00:00
-Generated (Iran): 2027-01-02T14:30:55.786203+00:00
+Generated (UTC):  2027-01-02T15:01:10.116017+00:00
+Generated (Iran): 2027-01-02T18:31:10.116035+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2027-01-02 04:00:42]
+    1. [2027-01-02 14:05:26]
+       نشست خبری دونالد ترامپ، مارکو روبیو و پیت هکست با حضور مقام‌های ارشد امنیت ملی آمریکا در مارالاگو
+       https://www.youtube.com/watch?v=vgwj4M4oggs
+
+    2. [2027-01-02 15:00:31]
+       اخبار ساعت شش عصر
+       https://www.youtube.com/watch?v=ZdZk7idmYag
+
+    3. [2027-01-02 12:04:20]
+       تصاویر سنتکام از حمله با «مادر همه بمب‌ها» به جزیره‌ای در ایران
+       https://www.youtube.com/shorts/iuWiq0D0j64
+
+    4. [2027-01-02 11:57:46]
+       حملات آمریکا و اسرائیل به ایران؛ پل میان‌گذر دریاچه ارومیه هدف قرار گرفت
+       https://www.youtube.com/shorts/H1rU7vw5pQY
+
+    5. [2027-01-02 11:56:20]
+       حملات به عراق همزمان با دور جدید جنگ آمریکا و اسرائیل با ایران
+       https://www.youtube.com/shorts/Csr-hLtoBRA
+
+    6. [2027-01-02 04:00:42]
        حمله آمریکا و اسرائیل به چند نقطه از تهران - ۱۲ دی ۱۴۰۵
        https://www.youtube.com/shorts/0YOZbJ3bNnc
 
-    2. [2027-01-02 01:17:52]
+    7. [2027-01-02 01:17:52]
        حمله آمریکا و اسرائیل به مشهد در بامداد ۱۲ دی ۱۴۰۵
        https://www.youtube.com/shorts/EtFcLq16ol4
 
-    3. [2027-01-01 18:30:25]
+    8. [2027-01-01 18:30:25]
        پیرمرد و دریا؛ ضرورت ترجمه بعد از طوفان نوح
        https://www.youtube.com/watch?v=riv8shTY_Zw
 
-    4. [2027-01-01 17:02:37]
+    9. [2027-01-01 17:02:37]
        «گربه چکمه‌پوش» طرح موساد برای سرنگونی جمهوری اسلامی؛ جام جهان‌نما جمعه ۱۱ دی ۱۴۰۵
        https://www.youtube.com/watch?v=QASYtu98gbI
 
-    5. [2027-01-01 17:00:27]
+    10. [2027-01-01 17:00:27]
        کلیک: بهترین‌های نمایشگاه ایفا ۲۰۲۶
        https://www.youtube.com/watch?v=dZIwE1ywyzQ
 
-    6. [2027-01-01 16:01:29]
+    11. [2027-01-01 16:01:29]
        جشن آغاز سال ۲۰۲۷ در کشورهای مختلف
        https://www.youtube.com/shorts/pxPkVIf0EJ4
 
-    7. [2027-01-01 15:52:54]
+    12. [2027-01-01 15:52:54]
        سیل در میناب، استان هرمزگان
        https://www.youtube.com/shorts/b9LTqdg5NxM
 
-    8. [2027-01-01 15:00:17]
+    13. [2027-01-01 15:00:17]
        اخبار ساعت شش عصر
        https://www.youtube.com/watch?v=QK77dd_Q5No
 
-    9. [2026-12-31 19:30:27]
+    14. [2026-12-31 19:30:27]
        یک‌سالگی اعتراضات دی‌ماه، گرانی پیاز و گوجه‌فرنگی و بیشتر: خبرنگاران- پنجشنبه ۱۰ دی
        https://www.youtube.com/watch?v=Digy6k_M8d4
 
-    10. [2026-12-31 18:03:17]
+    15. [2026-12-31 18:03:17]
        ایران در سالی که گذشت؛ از کشتار دی‌ماه  تا جنگ - صفحه ۲
        https://www.youtube.com/watch?v=fYvUbbncJDk
-
-    11. [2026-12-31 17:02:51]
-       سازماندهی ۶۴ هزار روحانی برای فعالیت در مدارس ایران - جام جهان‌نما، پنج‌شنبه ۱۰ دی
-       https://www.youtube.com/watch?v=Ros9wJM9XG8
-
-    12. [2026-12-31 16:45:34]
-       آغاز سال ۲۰۲۷ در استرالیا، نیوزیلند و شرق آسیا
-       https://www.youtube.com/shorts/8kfixwG1nR8
-
-    13. [2026-12-31 16:15:04]
-       کشف انبار مشروبات ممنوعه زیر توالت خانه‌ای در هند
-       https://www.youtube.com/shorts/Ew3DEnhhWPs
-
-    14. [2026-12-31 16:00:26]
-       رنگآهنگ: اجرای هورا میرشکاری و رونو ساتر
-       https://www.youtube.com/watch?v=nEZg7y-wLhc
-
-    15. [2026-12-31 15:00:42]
-       گزارش‌ها از بررسی حمله دوباره به ایران در دولت آمریکا - اخبار ساعت شش عصر- پنجشنبه ۱۰ دی
-       https://www.youtube.com/watch?v=CE6JnSKlBK4
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2027-01-02 10:56:43]
+    16. [2027-01-02 14:41:41]
+       آیزنکوت: موج اولیه حملات به ایران بسیار موفق بود
+       https://www.youtube.com/shorts/euRhfVjR2ew
+
+    17. [2027-01-02 14:14:23]
+       رهگیری موشک سپاه پاسداران بر فراز قبرس
+       https://www.youtube.com/shorts/pMmvV-FucwU
+
+    18. [2027-01-02 14:07:09]
+       سخنگوی دولت اسرائیل: مصمم به تحقق اهداف خود در دور تازه حملات به ایران هستیم
+       https://www.youtube.com/watch?v=Z1Ve3Y4LQbM
+
+    19. [2027-01-02 13:58:29]
+       هم‌زمان با ازسرگیری حملات آمریکا و اسرائیل، پایگاه‌های حشد شعبی در کرکوک هدف قرار گرفتند
+       https://www.youtube.com/watch?v=anqrFEuPLs4
+
+    20. [2027-01-02 13:48:51]
+       کامران دانشجو، وزیر علوم دولت دهم، در حمله هوایی کشته شد
+       https://www.youtube.com/watch?v=SSUtpZOIi4E
+
+    21. [2027-01-02 13:22:32]
+       سنتکام از خنثی‌سازی تهدیدهای سپاه پاسداران خبر داد
+       https://www.youtube.com/shorts/-YtWmvRK7cU
+
+    22. [2027-01-02 13:20:08]
+       مراکز نظامی و امنیتی هدف حملات بر اساس روایت شهروندان در ایران
+       https://www.youtube.com/watch?v=Y6xFdjCEGSk
+
+    23. [2027-01-02 12:51:34]
+       پیام مخاطبان: حدود ۱۰۰ مرکز نظامی و امنیتی جمهوری اسلامی در ۲۹ استان هدف قرار گرفتند
+       https://www.youtube.com/watch?v=QIcn_iQH6EE
+
+    24. [2027-01-02 12:29:17]
+       هشدار نهادهای اطلاعاتی آمریکا درباره توسعه سریع تسلیحات موشکی جمهوری اسلامی
+       https://www.youtube.com/watch?v=0OebLy03-Sw
+
+    25. [2027-01-02 11:52:23]
+       لحظه انهدام یک پرتابگر جمهوری اسلامی در غرب ایران
+       https://www.youtube.com/shorts/9HJr1hiOrjg
+
+    26. [2027-01-02 11:48:03]
+       رهگیری موشک‌های جمهوری اسلامی در آسمان اسرائیل
+       https://www.youtube.com/shorts/nncxJd0Ur6s
+
+    27. [2027-01-02 11:43:45]
+       اخبار نیمروزی | شنبه ۱۲ دی
+       https://www.youtube.com/watch?v=7av5HRBPLhw
+
+    28. [2027-01-02 11:13:50]
+       مروری بر روزنامه‌های ایران شنبه ۱۲ دی، با مجتبی هاشمی
+       https://www.youtube.com/watch?v=H96f9x3MB64
+
+    29. [2027-01-02 11:05:51]
+       سخنگوی ارتش اسرائیل: بیش از ۲۰۰ جنگنده به صدها هدف نظامی در سراسر ایران حمله کردند
+       https://www.youtube.com/shorts/8ihLfoK-LFE
+
+    30. [2027-01-02 10:56:43]
        علی‌حسین قاضی‌زاده: تهدید شیمیایی جمهوری اسلامی با حملات محدود از بین نمی‌رود
        https://www.youtube.com/watch?v=erPNY1_e2Io
-
-    17. [2027-01-02 10:49:36]
-       التهاب در بازارهای مالی ایران با شروع دوباره جنگ
-       https://www.youtube.com/watch?v=4eh2R74wA54
-
-    18. [2027-01-02 10:27:15]
-       حمله بیش از ۲۰۰ هواپیمای نظامی اسرائیل به مراکز امنیتی جمهوری اسلامی
-       https://www.youtube.com/shorts/eZ17T7uP4G8
-
-    19. [2027-01-02 10:05:47]
-       گزارش سخنگوی ارتش اسرائیل از هدف قرار گرفتن پناهگاه رهبر جمهوری اسلامی
-       https://www.youtube.com/watch?v=5TTNDsh4RX0
-
-    20. [2027-01-02 10:01:52]
-       هشدار اسرائیل برای تخلیه مراکز نظامی و هسته‌ای ایران
-       https://www.youtube.com/shorts/mqKVen5yS-Q
-
-    21. [2027-01-02 09:52:27]
-       گسترش حملات موشکی جمهوری اسلامی به کشورهای منطقه
-       https://www.youtube.com/watch?v=QYDKFiQUiQE
-
-    22. [2027-01-02 09:50:07]
-       واکنش‌ها در اروپا به ازسرگیری حملات علیه جمهوری اسلامی
-       https://www.youtube.com/watch?v=Kd9_8X4Y9ZY
-
-    23. [2027-01-02 09:27:41]
-       واکنش دولت‌های آسیا و اقیانوسیه به دور تازه جنگ
-       https://www.youtube.com/watch?v=1v05oaBpru0
-
-    24. [2027-01-02 09:23:48]
-       تصاویر برخاستن جنگنده‌های اسرائیلی برای حمله به مراکز امنیتی و نظامی جمهوری اسلامی
-       https://www.youtube.com/shorts/xZksJfEgr4I
-
-    25. [2027-01-02 09:07:55]
-       ارتش اسرائیل حمله با هدف کشتن مجتبی خامنه‌ای را تایید کرد
-       https://www.youtube.com/shorts/-HVavxSATp8
-
-    26. [2027-01-02 08:38:49]
-       ۱۲ دی ۱۴۰۴؛ تلاش برای دزدیدن پیکر، ایستادگی و شجاعت زنان
-       https://www.youtube.com/watch?v=qhQ-1sq80yc
-
-    27. [2027-01-02 08:32:21]
-       مرتضی کاظمیان: موج تازه حملات از جنگ‌های پیشین گسترده‌تر است
-       https://www.youtube.com/watch?v=OyhTUIEM5W0
-
-    28. [2027-01-02 08:00:10]
-       گسترش حملات به پادگان‌ها و مراکز امنیتی و صنعتی در ایران
-       https://www.youtube.com/watch?v=6hpGazMzw8U
-
-    29. [2027-01-02 07:38:33]
-       روایت شهروندان از صف‌های بنزین و نگرانی درباره کمبود مواد غذایی در پی گسترش حملات
-       https://www.youtube.com/watch?v=0GLsO-wh8D0
-
-    30. [2027-01-02 07:22:23]
-       بن سبطی: اهداف اسرائیل در قبال جمهوری اسلامی تغییر نکرده است
-       https://www.youtube.com/watch?v=3Zff7V4PnPw
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار نیمروزی | شنبه ۱۲ دی
+       https://soundcloud.com/iranintl/mu9qkkojptwo
+
+    32. [Unknown]
        اخبار بامدادی | شنبه ۱۲ دی
        https://soundcloud.com/iranintl/kzzkgkobx0yb
 
-    32. [Unknown]
+    33. [Unknown]
        اخبار شبانگاهی | شنبه ۱۲ دی
        https://soundcloud.com/iranintl/8wjz4rmtmuon
 
-    33. [Unknown]
+    34. [Unknown]
        اخبار عصرگاهی | جمعه ۱۱ دی
        https://soundcloud.com/iranintl/vofxp3rt0llc
 
-    34. [Unknown]
+    35. [Unknown]
        اخبار نیمروزی | جمعه ۱۱ دی
        https://soundcloud.com/iranintl/glphzd5boqfd
 
-    35. [Unknown]
+    36. [Unknown]
        اخبار بامدادی | جمعه ۱۱ دی
        https://soundcloud.com/iranintl/iq9nj8wgemcj
 
-    36. [Unknown]
+    37. [Unknown]
        برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
        https://soundcloud.com/iranintl/gvuly5zaeoyq
 
-    37. [Unknown]
+    38. [Unknown]
        دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
        https://soundcloud.com/iranintl/rlpj6pj7bbgu
 
-    38. [Unknown]
+    39. [Unknown]
        اخبار عصرگاهی | پنجشنبه ۱۰ دی
        https://soundcloud.com/iranintl/xusurlw8s7wh
 
-    39. [Unknown]
+    40. [Unknown]
        اخبار نیم‌روزی | پنجشنبه ۱۰ دی
        https://soundcloud.com/iranintl/hjnyhg5hkl0j
 
-    40. [Unknown]
+    41. [Unknown]
        اخبار بامدادی | پنجشنبه ۱۰ دی
        https://soundcloud.com/iranintl/ia6aqiflcr2n
 
-    41. [Unknown]
+    42. [Unknown]
        اخبار شبانگاهی | پنجشنبه ۱۰ دی
        https://soundcloud.com/iranintl/8afqtzl6b6cq
 
-    42. [Unknown]
+    43. [Unknown]
        سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
        https://soundcloud.com/iranintl/6k6ptsvkgdym
 
-    43. [Unknown]
+    44. [Unknown]
        برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
        https://soundcloud.com/iranintl/ndutxtcru0t1
 
-    44. [Unknown]
+    45. [Unknown]
        چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
        https://soundcloud.com/iranintl/bcbm9rvegcpz
 
-    45. [Unknown]
+    46. [Unknown]
        تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
        https://soundcloud.com/iranintl/jqrka0v6g2cp
 
-    46. [Unknown]
+    47. [Unknown]
        اخبار عصرگاهی | چهارشنبه ۹ دی
        https://soundcloud.com/iranintl/kxzhmjrulp29
 
-    47. [Unknown]
+    48. [Unknown]
        اخبار نیم‌روزی | چهارشنبه ۹ دی
        https://soundcloud.com/iranintl/vthbjh8x1efv
 
-    48. [Unknown]
+    49. [Unknown]
        اخبار بامدادی | چهارشنبه ۹ دی
        https://soundcloud.com/iranintl/3kvwz0uz7klk
 
-    49. [Unknown]
+    50. [Unknown]
        اخبار شبانگاهی | چهارشنبه ۹ دی
        https://soundcloud.com/iranintl/eoxftnls7kdg
-
-    50. [Unknown]
-       سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
-       https://soundcloud.com/iranintl/aauilrgse4yi
 
 ----------------------------------------
 
