@@ -1,7 +1,7 @@
 # Channel Catalog
 
-Generated (UTC):  2027-01-02T15:01:10.116017+00:00
-Generated (Iran): 2027-01-02T18:31:10.116035+00:00
+Generated (UTC):  2027-01-02T19:00:57.081158+00:00
+Generated (Iran): 2027-01-02T22:30:57.081172+00:00
 Replaced on every Full Diagnostic run.
 Channel list file: config/saved_channels.txt
 
@@ -34,65 +34,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    1. [2027-01-02 14:05:26]
-       نشست خبری دونالد ترامپ، مارکو روبیو و پیت هکست با حضور مقام‌های ارشد امنیت ملی آمریکا در مارالاگو
+    1. [2027-01-02 18:00:00]
+       ترامپ: مجتبی خامنه‌ای کشته شد - ۶۰ دقیقه شنبه ۱۲ دی
+       https://www.youtube.com/watch?v=6rI7fE75B1I
+
+    2. [2027-01-02 18:28:00]
+       ایران می‌گوید در حملات آمریکا و اسرائیل به صنایع و کارخانه‌های ده‌ها نفر کشته و صدها نفر زخمی شدند
+       https://www.youtube.com/shorts/NzY_f1-0vqo
+
+    3. [2027-01-02 17:02:14]
+       جام جهان‌نما
+       https://www.youtube.com/watch?v=wfc7cGfyh5E
+
+    4. [2027-01-02 15:44:20]
+       روایت‌های شما از لحظه آغاز حملات آمریکا و اسرائیل به ایران
+       https://www.youtube.com/shorts/L83wqNhhFQw
+
+    5. [2027-01-02 15:34:10]
+       نشست خبری دونالد ترامپ، مارکو روبیو، پیت هکست و  دن کین با حضور مقام‌های ارشد امنیت ملی آمریکا
        https://www.youtube.com/watch?v=vgwj4M4oggs
 
-    2. [2027-01-02 15:00:31]
-       اخبار ساعت شش عصر
-       https://www.youtube.com/watch?v=ZdZk7idmYag
-
-    3. [2027-01-02 12:04:20]
+    6. [2027-01-02 12:04:20]
        تصاویر سنتکام از حمله با «مادر همه بمب‌ها» به جزیره‌ای در ایران
        https://www.youtube.com/shorts/iuWiq0D0j64
 
-    4. [2027-01-02 11:57:46]
+    7. [2027-01-02 11:57:46]
        حملات آمریکا و اسرائیل به ایران؛ پل میان‌گذر دریاچه ارومیه هدف قرار گرفت
        https://www.youtube.com/shorts/H1rU7vw5pQY
 
-    5. [2027-01-02 11:56:20]
+    8. [2027-01-02 11:56:20]
        حملات به عراق همزمان با دور جدید جنگ آمریکا و اسرائیل با ایران
        https://www.youtube.com/shorts/Csr-hLtoBRA
 
-    6. [2027-01-02 04:00:42]
+    9. [2027-01-02 04:00:42]
        حمله آمریکا و اسرائیل به چند نقطه از تهران - ۱۲ دی ۱۴۰۵
        https://www.youtube.com/shorts/0YOZbJ3bNnc
 
-    7. [2027-01-02 01:17:52]
+    10. [2027-01-02 01:17:52]
        حمله آمریکا و اسرائیل به مشهد در بامداد ۱۲ دی ۱۴۰۵
        https://www.youtube.com/shorts/EtFcLq16ol4
 
-    8. [2027-01-01 18:30:25]
+    11. [2027-01-01 18:30:25]
        پیرمرد و دریا؛ ضرورت ترجمه بعد از طوفان نوح
        https://www.youtube.com/watch?v=riv8shTY_Zw
 
-    9. [2027-01-01 17:02:37]
+    12. [2027-01-01 17:02:37]
        «گربه چکمه‌پوش» طرح موساد برای سرنگونی جمهوری اسلامی؛ جام جهان‌نما جمعه ۱۱ دی ۱۴۰۵
        https://www.youtube.com/watch?v=QASYtu98gbI
 
-    10. [2027-01-01 17:00:27]
+    13. [2027-01-01 17:00:27]
        کلیک: بهترین‌های نمایشگاه ایفا ۲۰۲۶
        https://www.youtube.com/watch?v=dZIwE1ywyzQ
 
-    11. [2027-01-01 16:01:29]
+    14. [2027-01-01 16:01:29]
        جشن آغاز سال ۲۰۲۷ در کشورهای مختلف
        https://www.youtube.com/shorts/pxPkVIf0EJ4
 
-    12. [2027-01-01 15:52:54]
+    15. [2027-01-01 15:52:54]
        سیل در میناب، استان هرمزگان
        https://www.youtube.com/shorts/b9LTqdg5NxM
-
-    13. [2027-01-01 15:00:17]
-       اخبار ساعت شش عصر
-       https://www.youtube.com/watch?v=QK77dd_Q5No
-
-    14. [2026-12-31 19:30:27]
-       یک‌سالگی اعتراضات دی‌ماه، گرانی پیاز و گوجه‌فرنگی و بیشتر: خبرنگاران- پنجشنبه ۱۰ دی
-       https://www.youtube.com/watch?v=Digy6k_M8d4
-
-    15. [2026-12-31 18:03:17]
-       ایران در سالی که گذشت؛ از کشتار دی‌ماه  تا جنگ - صفحه ۲
-       https://www.youtube.com/watch?v=fYvUbbncJDk
 
 ----------------------------------------
 
@@ -105,65 +105,65 @@ YouTube channels (2)
 
   Videos in RSS (15):
 
-    16. [2027-01-02 14:41:41]
-       آیزنکوت: موج اولیه حملات به ایران بسیار موفق بود
-       https://www.youtube.com/shorts/euRhfVjR2ew
+    16. [2027-01-02 18:34:10]
+       گزارش روز با مجتبا پورمحسن: جزئیات عملیات شکار مجتبی خامنه‌ای در مشهد
+       https://www.youtube.com/watch?v=KExJA4LPjko
 
-    17. [2027-01-02 14:14:23]
-       رهگیری موشک سپاه پاسداران بر فراز قبرس
-       https://www.youtube.com/shorts/pMmvV-FucwU
+    17. [2027-01-02 18:33:08]
+       با مرگ مجتبی خامنه‌ای آیا اصلاح‌طلبان قدرت از سرگیری مذاکرات را دارند؟
+       https://www.youtube.com/shorts/pUpF3jDB_DI
 
-    18. [2027-01-02 14:07:09]
-       سخنگوی دولت اسرائیل: مصمم به تحقق اهداف خود در دور تازه حملات به ایران هستیم
-       https://www.youtube.com/watch?v=Z1Ve3Y4LQbM
+    18. [2027-01-02 18:25:11]
+       گسترده‌ترین عملیات مشترک نظامی آمریکا و اسرائیل علیه جمهوری اسلامی
+       https://www.youtube.com/shorts/6F7nUtu5DIc
 
-    19. [2027-01-02 13:58:29]
-       هم‌زمان با ازسرگیری حملات آمریکا و اسرائیل، پایگاه‌های حشد شعبی در کرکوک هدف قرار گرفتند
-       https://www.youtube.com/watch?v=anqrFEuPLs4
+    19. [2027-01-02 18:03:49]
+       اخبار عصرگاهی | شنبه ۱۲ دی
+       https://www.youtube.com/watch?v=VNygv5AH27w
 
-    20. [2027-01-02 13:48:51]
-       کامران دانشجو، وزیر علوم دولت دهم، در حمله هوایی کشته شد
-       https://www.youtube.com/watch?v=SSUtpZOIi4E
+    20. [2027-01-02 17:54:11]
+       چرا امریکا و اسرائیل دوباره به ایران حمله کردند؟!
+       https://www.youtube.com/shorts/cQzDISBm-rQ
 
-    21. [2027-01-02 13:22:32]
-       سنتکام از خنثی‌سازی تهدیدهای سپاه پاسداران خبر داد
-       https://www.youtube.com/shorts/-YtWmvRK7cU
+    21. [2027-01-02 17:40:20]
+       تیتراول با نیوشا صارمی: پوشش ویژه:  مجتبی خامنه‌ای کشته شد؛ لحظه‌به‌لحظه با تحولات جنگ سوم
+       https://www.youtube.com/watch?v=2Nk8WSgpT_Q
 
-    22. [2027-01-02 13:20:08]
-       مراکز نظامی و امنیتی هدف حملات بر اساس روایت شهروندان در ایران
-       https://www.youtube.com/watch?v=Y6xFdjCEGSk
+    22. [2027-01-02 17:31:42]
+       دن کین: حملات به صنایع نظامی و زیرساخت‌های جنگی جمهوری اسلامی ادامه خواهد یافت
+       https://www.youtube.com/shorts/JD-o7amrZ1E
 
-    23. [2027-01-02 12:51:34]
-       پیام مخاطبان: حدود ۱۰۰ مرکز نظامی و امنیتی جمهوری اسلامی در ۲۹ استان هدف قرار گرفتند
-       https://www.youtube.com/watch?v=QIcn_iQH6EE
+    23. [2027-01-02 17:00:13]
+       مناطق مورد حمله آمریکا و اسرائیل در ایران
+       https://www.youtube.com/shorts/f8qEqUJznlo
 
-    24. [2027-01-02 12:29:17]
-       هشدار نهادهای اطلاعاتی آمریکا درباره توسعه سریع تسلیحات موشکی جمهوری اسلامی
-       https://www.youtube.com/watch?v=0OebLy03-Sw
+    24. [2027-01-02 16:37:11]
+       نشست خبری دونالد ترامپ با حضور مقام‌های ارشد امنیتی آمریکا شنبه ۱۲ دی ۱۴۰۵
+       https://www.youtube.com/watch?v=uYdckSAFa90
 
-    25. [2027-01-02 11:52:23]
-       لحظه انهدام یک پرتابگر جمهوری اسلامی در غرب ایران
-       https://www.youtube.com/shorts/9HJr1hiOrjg
+    25. [2027-01-02 16:23:49]
+       ترامپ: در حال پیروزی در جنگ هستیم، اما بخشی از دولت ما خواهان تسلیم به رژیم تروریستی است
+       https://www.youtube.com/shorts/xzmu0FSlboo
 
-    26. [2027-01-02 11:48:03]
-       رهگیری موشک‌های جمهوری اسلامی در آسمان اسرائیل
-       https://www.youtube.com/shorts/nncxJd0Ur6s
+    26. [2027-01-02 16:16:13]
+       رتکلیف: جمهوری اسلامی از مذاکره برای خرید زمان استفاده کرده است
+       https://www.youtube.com/shorts/FgvSsCqWjns
 
-    27. [2027-01-02 11:43:45]
-       اخبار نیمروزی | شنبه ۱۲ دی
-       https://www.youtube.com/watch?v=7av5HRBPLhw
+    27. [2027-01-02 16:15:18]
+       حمله اسرائیل به آتشبار موشکی جمهوری اسلامی
+       https://www.youtube.com/shorts/nW7ewGIJAGQ
 
-    28. [2027-01-02 11:13:50]
-       مروری بر روزنامه‌های ایران شنبه ۱۲ دی، با مجتبی هاشمی
-       https://www.youtube.com/watch?v=H96f9x3MB64
+    28. [2027-01-02 16:14:34]
+       مدیر اطلاعات ملی آمریکا: جمهوری اسلامی به سلاح‌های بیولوژیکی و شیمیایی متعهد است
+       https://www.youtube.com/shorts/aFNo9js8K0E
 
-    29. [2027-01-02 11:05:51]
-       سخنگوی ارتش اسرائیل: بیش از ۲۰۰ جنگنده به صدها هدف نظامی در سراسر ایران حمله کردند
-       https://www.youtube.com/shorts/8ihLfoK-LFE
+    29. [2027-01-02 15:54:55]
+       مارکو روبیو: مردم ایران سزاوار آینده‌ای درخشان‌اند
+       https://www.youtube.com/shorts/bLQLEvuNVVk
 
-    30. [2027-01-02 10:56:43]
-       علی‌حسین قاضی‌زاده: تهدید شیمیایی جمهوری اسلامی با حملات محدود از بین نمی‌رود
-       https://www.youtube.com/watch?v=erPNY1_e2Io
+    30. [2027-01-02 15:52:17]
+       پیت هگست: سپاه پاسداران مرده‌ای است که راه می‌رود
+       https://www.youtube.com/shorts/mGMDjwgq7r8
 
 ----------------------------------------
 
@@ -186,84 +186,84 @@ SoundCloud sources (2)
   Last posts (20):
 
     31. [Unknown]
+       اخبار عصرگاهی | شنبه ۱۲ دی
+       https://soundcloud.com/iranintl/wvzrtkiy37dp
+
+    32. [Unknown]
+       تیتراول با نیوشا صارمی: پوشش ویژه:  مجتبی خامنه‌ای کشته شد؛ لحظه‌به‌لحظه با تحولات جنگ سوم
+       https://soundcloud.com/iranintl/rghiibev6a2j
+
+    33. [Unknown]
        اخبار نیمروزی | شنبه ۱۲ دی
        https://soundcloud.com/iranintl/mu9qkkojptwo
 
-    32. [Unknown]
+    34. [Unknown]
        اخبار بامدادی | شنبه ۱۲ دی
        https://soundcloud.com/iranintl/kzzkgkobx0yb
 
-    33. [Unknown]
+    35. [Unknown]
        اخبار شبانگاهی | شنبه ۱۲ دی
        https://soundcloud.com/iranintl/8wjz4rmtmuon
 
-    34. [Unknown]
+    36. [Unknown]
        اخبار عصرگاهی | جمعه ۱۱ دی
        https://soundcloud.com/iranintl/vofxp3rt0llc
 
-    35. [Unknown]
+    37. [Unknown]
        اخبار نیمروزی | جمعه ۱۱ دی
        https://soundcloud.com/iranintl/glphzd5boqfd
 
-    36. [Unknown]
+    38. [Unknown]
        اخبار بامدادی | جمعه ۱۱ دی
        https://soundcloud.com/iranintl/iq9nj8wgemcj
 
-    37. [Unknown]
+    39. [Unknown]
        برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
        https://soundcloud.com/iranintl/gvuly5zaeoyq
 
-    38. [Unknown]
+    40. [Unknown]
        دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
        https://soundcloud.com/iranintl/rlpj6pj7bbgu
 
-    39. [Unknown]
+    41. [Unknown]
        اخبار عصرگاهی | پنجشنبه ۱۰ دی
        https://soundcloud.com/iranintl/xusurlw8s7wh
 
-    40. [Unknown]
+    42. [Unknown]
        اخبار نیم‌روزی | پنجشنبه ۱۰ دی
        https://soundcloud.com/iranintl/hjnyhg5hkl0j
 
-    41. [Unknown]
+    43. [Unknown]
        اخبار بامدادی | پنجشنبه ۱۰ دی
        https://soundcloud.com/iranintl/ia6aqiflcr2n
 
-    42. [Unknown]
+    44. [Unknown]
        اخبار شبانگاهی | پنجشنبه ۱۰ دی
        https://soundcloud.com/iranintl/8afqtzl6b6cq
 
-    43. [Unknown]
+    45. [Unknown]
        سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
        https://soundcloud.com/iranintl/6k6ptsvkgdym
 
-    44. [Unknown]
+    46. [Unknown]
        برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
        https://soundcloud.com/iranintl/ndutxtcru0t1
 
-    45. [Unknown]
+    47. [Unknown]
        چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
        https://soundcloud.com/iranintl/bcbm9rvegcpz
 
-    46. [Unknown]
+    48. [Unknown]
        تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
        https://soundcloud.com/iranintl/jqrka0v6g2cp
 
-    47. [Unknown]
+    49. [Unknown]
        اخبار عصرگاهی | چهارشنبه ۹ دی
        https://soundcloud.com/iranintl/kxzhmjrulp29
 
-    48. [Unknown]
+    50. [Unknown]
        اخبار نیم‌روزی | چهارشنبه ۹ دی
        https://soundcloud.com/iranintl/vthbjh8x1efv
-
-    49. [Unknown]
-       اخبار بامدادی | چهارشنبه ۹ دی
-       https://soundcloud.com/iranintl/3kvwz0uz7klk
-
-    50. [Unknown]
-       اخبار شبانگاهی | چهارشنبه ۹ دی
-       https://soundcloud.com/iranintl/eoxftnls7kdg
 
 ----------------------------------------
 
