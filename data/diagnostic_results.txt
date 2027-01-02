@@ -4,388 +4,210 @@ Saved channels: 2 YouTube, 2 SoundCloud
 
 Item: platform=youtube, id=UCHZk9MrT3DGWmVqdsj5y0EA, keywords=['اخبار ساعت شش']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. پیرمرد و دریا؛ ضرورت ترجمه بعد از طوفان نوح
-   https://www.youtube.com/watch?v=riv8shTY_Zw
-   2027-01-01T18:30:25+00:00
-2. «گربه چکمه‌پوش» طرح موساد برای سرنگونی جمهوری اسلامی؛ جام جهان‌نما جمعه ۱۱ دی ۱۴۰۵
-   https://www.youtube.com/watch?v=QASYtu98gbI
-   2027-01-01T17:02:37+00:00
-3. کلیک: بهترین‌های نمایشگاه ایفا ۲۰۲۶
-   https://www.youtube.com/watch?v=dZIwE1ywyzQ
-   2027-01-01T17:00:27+00:00
-4. جشن آغاز سال ۲۰۲۷ در کشورهای مختلف
-   https://www.youtube.com/shorts/pxPkVIf0EJ4
-   2027-01-01T16:01:29+00:00
-5. سیل در میناب، استان هرمزگان
-   https://www.youtube.com/shorts/b9LTqdg5NxM
-   2027-01-01T15:52:54+00:00
-6. اخبار ساعت شش عصر
-   https://www.youtube.com/watch?v=QK77dd_Q5No
-   2027-01-01T15:00:17+00:00
-7. یک‌سالگی اعتراضات دی‌ماه، گرانی پیاز و گوجه‌فرنگی و بیشتر: خبرنگاران- پنجشنبه ۱۰ دی
-   https://www.youtube.com/watch?v=Digy6k_M8d4
-   2026-12-31T19:30:27+00:00
-8. ایران در سالی که گذشت؛ از کشتار دی‌ماه  تا جنگ - صفحه ۲
-   https://www.youtube.com/watch?v=fYvUbbncJDk
-   2026-12-31T18:03:17+00:00
-9. سازماندهی ۶۴ هزار روحانی برای فعالیت در مدارس ایران - جام جهان‌نما، پنج‌شنبه ۱۰ دی
-   https://www.youtube.com/watch?v=Ros9wJM9XG8
-   2026-12-31T17:02:51+00:00
-10. آغاز سال ۲۰۲۷ در استرالیا، نیوزیلند و شرق آسیا
-   https://www.youtube.com/shorts/8kfixwG1nR8
-   2026-12-31T16:45:34+00:00
-11. کشف انبار مشروبات ممنوعه زیر توالت خانه‌ای در هند
-   https://www.youtube.com/shorts/Ew3DEnhhWPs
-   2026-12-31T16:15:04+00:00
-12. رنگآهنگ: اجرای هورا میرشکاری و رونو ساتر
-   https://www.youtube.com/watch?v=nEZg7y-wLhc
-   2026-12-31T16:00:26+00:00
-13. گزارش‌ها از بررسی حمله دوباره به ایران در دولت آمریکا - اخبار ساعت شش عصر- پنجشنبه ۱۰ دی
-   https://www.youtube.com/watch?v=CE6JnSKlBK4
-   2026-12-31T15:00:42+00:00
-14. ضرورت ترجمه بعد از طوفان نوح؛ پیرمرد و دریا
-   https://www.youtube.com/shorts/7aPp20yuieg
-   2026-12-31T14:53:30+00:00
-15. چرا کوبا؟ - ویکتور گائو، استاد دانشگاه مطالعات خارجی پکن
-   https://www.youtube.com/watch?v=Lh3TJE98EOQ
-   2026-12-30T20:02:05+00:00
-Keyword matches:
-  [    ] پیرمرد و دریا؛ ضرورت ترجمه بعد از طوفان نوح
-  [    ] «گربه چکمه‌پوش» طرح موساد برای سرنگونی جمهوری اسلامی؛ جام جهان‌نما جمعه ۱۱ دی ۱۴۰۵
-  [    ] کلیک: بهترین‌های نمایشگاه ایفا ۲۰۲۶
-  [    ] جشن آغاز سال ۲۰۲۷ در کشورهای مختلف
-  [    ] سیل در میناب، استان هرمزگان
-  [MATCH] اخبار ساعت شش عصر
-  [    ] یک‌سالگی اعتراضات دی‌ماه، گرانی پیاز و گوجه‌فرنگی و بیشتر: خبرنگاران- پنجشنبه ۱۰ دی
-  [    ] ایران در سالی که گذشت؛ از کشتار دی‌ماه  تا جنگ - صفحه ۲
-  [    ] سازماندهی ۶۴ هزار روحانی برای فعالیت در مدارس ایران - جام جهان‌نما، پنج‌شنبه ۱۰ دی
-  [    ] آغاز سال ۲۰۲۷ در استرالیا، نیوزیلند و شرق آسیا
-  [    ] کشف انبار مشروبات ممنوعه زیر توالت خانه‌ای در هند
-  [    ] رنگآهنگ: اجرای هورا میرشکاری و رونو ساتر
-  [MATCH] گزارش‌ها از بررسی حمله دوباره به ایران در دولت آمریکا - اخبار ساعت شش عصر- پنجشنبه ۱۰ دی
-  [    ] ضرورت ترجمه بعد از طوفان نوح؛ پیرمرد و دریا
-  [    ] چرا کوبا؟ - ویکتور گائو، استاد دانشگاه مطالعات خارجی پکن
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
+No titles
 
 Item: platform=youtube, id=UCHZk9MrT3DGWmVqdsj5y0EA, keywords=['۶۰ دقیقه']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. پیرمرد و دریا؛ ضرورت ترجمه بعد از طوفان نوح
-   https://www.youtube.com/watch?v=riv8shTY_Zw
-   2027-01-01T18:30:25+00:00
-2. «گربه چکمه‌پوش» طرح موساد برای سرنگونی جمهوری اسلامی؛ جام جهان‌نما جمعه ۱۱ دی ۱۴۰۵
-   https://www.youtube.com/watch?v=QASYtu98gbI
-   2027-01-01T17:02:37+00:00
-3. کلیک: بهترین‌های نمایشگاه ایفا ۲۰۲۶
-   https://www.youtube.com/watch?v=dZIwE1ywyzQ
-   2027-01-01T17:00:27+00:00
-4. جشن آغاز سال ۲۰۲۷ در کشورهای مختلف
-   https://www.youtube.com/shorts/pxPkVIf0EJ4
-   2027-01-01T16:01:29+00:00
-5. سیل در میناب، استان هرمزگان
-   https://www.youtube.com/shorts/b9LTqdg5NxM
-   2027-01-01T15:52:54+00:00
-6. اخبار ساعت شش عصر
-   https://www.youtube.com/watch?v=QK77dd_Q5No
-   2027-01-01T15:00:17+00:00
-7. یک‌سالگی اعتراضات دی‌ماه، گرانی پیاز و گوجه‌فرنگی و بیشتر: خبرنگاران- پنجشنبه ۱۰ دی
-   https://www.youtube.com/watch?v=Digy6k_M8d4
-   2026-12-31T19:30:27+00:00
-8. ایران در سالی که گذشت؛ از کشتار دی‌ماه  تا جنگ - صفحه ۲
-   https://www.youtube.com/watch?v=fYvUbbncJDk
-   2026-12-31T18:03:17+00:00
-9. سازماندهی ۶۴ هزار روحانی برای فعالیت در مدارس ایران - جام جهان‌نما، پنج‌شنبه ۱۰ دی
-   https://www.youtube.com/watch?v=Ros9wJM9XG8
-   2026-12-31T17:02:51+00:00
-10. آغاز سال ۲۰۲۷ در استرالیا، نیوزیلند و شرق آسیا
-   https://www.youtube.com/shorts/8kfixwG1nR8
-   2026-12-31T16:45:34+00:00
-11. کشف انبار مشروبات ممنوعه زیر توالت خانه‌ای در هند
-   https://www.youtube.com/shorts/Ew3DEnhhWPs
-   2026-12-31T16:15:04+00:00
-12. رنگآهنگ: اجرای هورا میرشکاری و رونو ساتر
-   https://www.youtube.com/watch?v=nEZg7y-wLhc
-   2026-12-31T16:00:26+00:00
-13. گزارش‌ها از بررسی حمله دوباره به ایران در دولت آمریکا - اخبار ساعت شش عصر- پنجشنبه ۱۰ دی
-   https://www.youtube.com/watch?v=CE6JnSKlBK4
-   2026-12-31T15:00:42+00:00
-14. ضرورت ترجمه بعد از طوفان نوح؛ پیرمرد و دریا
-   https://www.youtube.com/shorts/7aPp20yuieg
-   2026-12-31T14:53:30+00:00
-15. چرا کوبا؟ - ویکتور گائو، استاد دانشگاه مطالعات خارجی پکن
-   https://www.youtube.com/watch?v=Lh3TJE98EOQ
-   2026-12-30T20:02:05+00:00
-Keyword matches:
-  [    ] پیرمرد و دریا؛ ضرورت ترجمه بعد از طوفان نوح
-  [    ] «گربه چکمه‌پوش» طرح موساد برای سرنگونی جمهوری اسلامی؛ جام جهان‌نما جمعه ۱۱ دی ۱۴۰۵
-  [    ] کلیک: بهترین‌های نمایشگاه ایفا ۲۰۲۶
-  [    ] جشن آغاز سال ۲۰۲۷ در کشورهای مختلف
-  [    ] سیل در میناب، استان هرمزگان
-  [    ] اخبار ساعت شش عصر
-  [    ] یک‌سالگی اعتراضات دی‌ماه، گرانی پیاز و گوجه‌فرنگی و بیشتر: خبرنگاران- پنجشنبه ۱۰ دی
-  [    ] ایران در سالی که گذشت؛ از کشتار دی‌ماه  تا جنگ - صفحه ۲
-  [    ] سازماندهی ۶۴ هزار روحانی برای فعالیت در مدارس ایران - جام جهان‌نما، پنج‌شنبه ۱۰ دی
-  [    ] آغاز سال ۲۰۲۷ در استرالیا، نیوزیلند و شرق آسیا
-  [    ] کشف انبار مشروبات ممنوعه زیر توالت خانه‌ای در هند
-  [    ] رنگآهنگ: اجرای هورا میرشکاری و رونو ساتر
-  [    ] گزارش‌ها از بررسی حمله دوباره به ایران در دولت آمریکا - اخبار ساعت شش عصر- پنجشنبه ۱۰ دی
-  [    ] ضرورت ترجمه بعد از طوفان نوح؛ پیرمرد و دریا
-  [    ] چرا کوبا؟ - ویکتور گائو، استاد دانشگاه مطالعات خارجی پکن
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار بامدادی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
 Found 15 videos in feed
-1. حرف آخر با پوریا زراعتی - جزئیات خنثی‌سازی‌ها در عملیات سوم
-   https://www.youtube.com/watch?v=WhJgfofgviE
-   2027-01-01T18:26:22+00:00
-2. ساعات پایانی ترورهای گسترده در تهران
-   https://www.youtube.com/shorts/1KOgujLOFxw
-   2027-01-01T18:07:59+00:00
-3. Iran in 2027: Renewed war or revolution? | Eye for Iran | EP 136 |
-   https://www.youtube.com/watch?v=9jNrKUZxTow
-   2027-01-01T17:00:17+00:00
-4. سرو دی‌ماه؛ ۱۱ دی‌ماه
-   https://www.youtube.com/watch?v=obTFUmjAVxY
-   2027-01-01T16:59:15+00:00
-5. انتشار اسناد همکاری نظامی چین و روسیه با کوبا
-   https://www.youtube.com/watch?v=cV2-_b06gWc
-   2027-01-01T16:54:18+00:00
-6. گفت‌وگو با مهسا مردانی از خانواده‌های دادخواه دی‌ماه ۱۴۰۴
-   https://www.youtube.com/watch?v=XOotsTywi_Y
-   2027-01-01T16:33:44+00:00
-7. روایت بیمارستان‌ها در روزهای سرکوب اعتراضات دی‌ماه
-   https://www.youtube.com/watch?v=vrvZsLQruY4
-   2027-01-01T16:30:24+00:00
-8. گفت‌وگوی اختصاصی با ابی درباره‌ انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=YRduSeptL7c
-   2027-01-01T16:12:53+00:00
-9. بررسی ساختار رسمی سرکوب در انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=yaqn-S6bb20
-   2027-01-01T16:04:00+00:00
-10. یازدهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-   https://www.youtube.com/watch?v=M9PXPAJ5XNg
-   2027-01-01T15:47:38+00:00
-11. دیاسپورا و حمایت از انقلاب ملی
-   https://www.youtube.com/watch?v=4kPEOcpjJ4Y
-   2027-01-01T15:37:30+00:00
-12. بارش برف در بخش‌هایی از بریتانیا در آغاز سال نو
-   https://www.youtube.com/shorts/OzZaq5mXzko
-   2027-01-01T15:24:06+00:00
-13. اخبار عصرگاهی | جمعه ۱۱ دی
-   https://www.youtube.com/watch?v=pVZvztXypEw
-   2027-01-01T15:23:59+00:00
-14. پزشکیان: صدبار گفتیم همسایه‌ایم گاز بدهید پولش را می‌دهیم اما ندادند
-   https://www.youtube.com/shorts/wdaZNfjQW2s
-   2027-01-01T14:59:21+00:00
-15. گزارش روز با مجتبا پورمحسن: انتقال سلاح و طلای نیروی قدس سپاه با پروازهای ماهان
-   https://www.youtube.com/watch?v=9TPYiDFvNIc
-   2027-01-01T14:59:00+00:00
+1. محمدجواد اکبرین: حکومت فرصت صلح را صرف بازسازی ساختار رهبری کرد
+   https://www.youtube.com/watch?v=6ko94TTkiLc
+   2027-01-02T06:36:16+00:00
+2. منشه امیر: هدف اسرائیل تضعیف سپاه پاسداران و ساختار سرکوب است
+   https://www.youtube.com/watch?v=cIU6-82ZQSw
+   2027-01-02T06:19:50+00:00
+3. اخبار بامدادی | شنبه ۱۲ دی
+   https://www.youtube.com/watch?v=EVqpXTqhgp0
+   2027-01-02T05:25:51+00:00
+4. امیر حمیدی: محاسبات جمهوری اسلامی درباره مذاکرات و خرید زمان اشتباه بود
+   https://www.youtube.com/watch?v=ulCRBDQWow8
+   2027-01-02T05:21:18+00:00
+5. سنتکام مواضع سپاه پاسداران را با «مادر همه بمب‌ها» هدف قرار داد
+   https://www.youtube.com/watch?v=0PvU9Pi_uT8
+   2027-01-02T05:11:30+00:00
+6. ویدیوی سنتکام از حملات شدید آمریکا به اهداف نظامی جمهوری اسلامی
+   https://www.youtube.com/shorts/hBcnPBX1FLA
+   2027-01-02T05:07:04+00:00
+7. روایت اعتراضات دی‌ماه؛ صداهایی که در یادها می‌ماند.
+   https://www.youtube.com/shorts/1YSXZtlQJ8U
+   2027-01-02T05:00:12+00:00
+8. جمشید برزگر: هدف آمریکا و اسرائیل لزوما سرنگونی جمهوری اسلامی نیست
+   https://www.youtube.com/watch?v=aB9mC3bmFAI
+   2027-01-02T04:57:56+00:00
+9. بیژن کیان: جمهوری اسلامی دیگر ساختار پیش از کشته شدن خامنه‌ای را ندارد
+   https://www.youtube.com/watch?v=kv64DJQEwVw
+   2027-01-02T04:48:03+00:00
+10. سعید بشیرتاش: حملات هوایی به‌تنهایی به سرنگونی جمهوری اسلامی منجر نمی‌شود
+   https://www.youtube.com/watch?v=vvmdRk7c1F8
+   2027-01-02T04:32:09+00:00
+11. ترامپ: حملات به جمهوری اسلامی تا تحقق همه اهداف ادامه می‌یابد
+   https://www.youtube.com/watch?v=Ao4G_uZjRQ4
+   2027-01-02T04:19:12+00:00
+12. بمباران یک پایگاه سپاه در یکی از جزایر خلیج‌فارسبا «مادر تمام بمب‌ها»
+   https://www.youtube.com/shorts/p1XBR0QrE5A
+   2027-01-02T04:16:29+00:00
+13. گزارش‌ها از ادامه حملات به اهدافی در اهواز و شیراز
+   https://www.youtube.com/watch?v=H6fNWaHM7zc
+   2027-01-02T04:05:40+00:00
+14. آیزنکوت: زمان شکل دادن به واقعیتی تازه در خاورمیانه فرا رسیده است
+   https://www.youtube.com/watch?v=mJ85OIDPIDM
+   2027-01-02T03:45:21+00:00
+15. ویدیوی ارتش اسرائیل از موج جدید حملات هوایی به ایران
+   https://www.youtube.com/shorts/ieZLIxe5IFU
+   2027-01-02T03:44:15+00:00
 Keyword matches:
-  [    ] حرف آخر با پوریا زراعتی - جزئیات خنثی‌سازی‌ها در عملیات سوم
-  [    ] ساعات پایانی ترورهای گسترده در تهران
-  [    ] Iran in 2027: Renewed war or revolution? | Eye for Iran | EP 136 |
-  [    ] سرو دی‌ماه؛ ۱۱ دی‌ماه
-  [    ] انتشار اسناد همکاری نظامی چین و روسیه با کوبا
-  [    ] گفت‌وگو با مهسا مردانی از خانواده‌های دادخواه دی‌ماه ۱۴۰۴
-  [    ] روایت بیمارستان‌ها در روزهای سرکوب اعتراضات دی‌ماه
-  [    ] گفت‌وگوی اختصاصی با ابی درباره‌ انقلاب ملی ایرانیان
-  [    ] بررسی ساختار رسمی سرکوب در انقلاب ملی ایرانیان
-  [    ] یازدهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-  [    ] دیاسپورا و حمایت از انقلاب ملی
-  [    ] بارش برف در بخش‌هایی از بریتانیا در آغاز سال نو
-  [    ] اخبار عصرگاهی | جمعه ۱۱ دی
-  [    ] پزشکیان: صدبار گفتیم همسایه‌ایم گاز بدهید پولش را می‌دهیم اما ندادند
-  [    ] گزارش روز با مجتبا پورمحسن: انتقال سلاح و طلای نیروی قدس سپاه با پروازهای ماهان
+  [    ] محمدجواد اکبرین: حکومت فرصت صلح را صرف بازسازی ساختار رهبری کرد
+  [    ] منشه امیر: هدف اسرائیل تضعیف سپاه پاسداران و ساختار سرکوب است
+  [MATCH] اخبار بامدادی | شنبه ۱۲ دی
+  [    ] امیر حمیدی: محاسبات جمهوری اسلامی درباره مذاکرات و خرید زمان اشتباه بود
+  [    ] سنتکام مواضع سپاه پاسداران را با «مادر همه بمب‌ها» هدف قرار داد
+  [    ] ویدیوی سنتکام از حملات شدید آمریکا به اهداف نظامی جمهوری اسلامی
+  [    ] روایت اعتراضات دی‌ماه؛ صداهایی که در یادها می‌ماند.
+  [    ] جمشید برزگر: هدف آمریکا و اسرائیل لزوما سرنگونی جمهوری اسلامی نیست
+  [    ] بیژن کیان: جمهوری اسلامی دیگر ساختار پیش از کشته شدن خامنه‌ای را ندارد
+  [    ] سعید بشیرتاش: حملات هوایی به‌تنهایی به سرنگونی جمهوری اسلامی منجر نمی‌شود
+  [    ] ترامپ: حملات به جمهوری اسلامی تا تحقق همه اهداف ادامه می‌یابد
+  [    ] بمباران یک پایگاه سپاه در یکی از جزایر خلیج‌فارسبا «مادر تمام بمب‌ها»
+  [    ] گزارش‌ها از ادامه حملات به اهدافی در اهواز و شیراز
+  [    ] آیزنکوت: زمان شکل دادن به واقعیتی تازه در خاورمیانه فرا رسیده است
+  [    ] ویدیوی ارتش اسرائیل از موج جدید حملات هوایی به ایران
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['اخبار شبانگاهی']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. حرف آخر با پوریا زراعتی - جزئیات خنثی‌سازی‌ها در عملیات سوم
-   https://www.youtube.com/watch?v=WhJgfofgviE
-   2027-01-01T18:26:22+00:00
-2. ساعات پایانی ترورهای گسترده در تهران
-   https://www.youtube.com/shorts/1KOgujLOFxw
-   2027-01-01T18:07:59+00:00
-3. Iran in 2027: Renewed war or revolution? | Eye for Iran | EP 136 |
-   https://www.youtube.com/watch?v=9jNrKUZxTow
-   2027-01-01T17:00:17+00:00
-4. سرو دی‌ماه؛ ۱۱ دی‌ماه
-   https://www.youtube.com/watch?v=obTFUmjAVxY
-   2027-01-01T16:59:15+00:00
-5. انتشار اسناد همکاری نظامی چین و روسیه با کوبا
-   https://www.youtube.com/watch?v=cV2-_b06gWc
-   2027-01-01T16:54:18+00:00
-6. گفت‌وگو با مهسا مردانی از خانواده‌های دادخواه دی‌ماه ۱۴۰۴
-   https://www.youtube.com/watch?v=XOotsTywi_Y
-   2027-01-01T16:33:44+00:00
-7. روایت بیمارستان‌ها در روزهای سرکوب اعتراضات دی‌ماه
-   https://www.youtube.com/watch?v=vrvZsLQruY4
-   2027-01-01T16:30:24+00:00
-8. گفت‌وگوی اختصاصی با ابی درباره‌ انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=YRduSeptL7c
-   2027-01-01T16:12:53+00:00
-9. بررسی ساختار رسمی سرکوب در انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=yaqn-S6bb20
-   2027-01-01T16:04:00+00:00
-10. یازدهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-   https://www.youtube.com/watch?v=M9PXPAJ5XNg
-   2027-01-01T15:47:38+00:00
-11. دیاسپورا و حمایت از انقلاب ملی
-   https://www.youtube.com/watch?v=4kPEOcpjJ4Y
-   2027-01-01T15:37:30+00:00
-12. بارش برف در بخش‌هایی از بریتانیا در آغاز سال نو
-   https://www.youtube.com/shorts/OzZaq5mXzko
-   2027-01-01T15:24:06+00:00
-13. اخبار عصرگاهی | جمعه ۱۱ دی
-   https://www.youtube.com/watch?v=pVZvztXypEw
-   2027-01-01T15:23:59+00:00
-14. پزشکیان: صدبار گفتیم همسایه‌ایم گاز بدهید پولش را می‌دهیم اما ندادند
-   https://www.youtube.com/shorts/wdaZNfjQW2s
-   2027-01-01T14:59:21+00:00
-15. گزارش روز با مجتبا پورمحسن: انتقال سلاح و طلای نیروی قدس سپاه با پروازهای ماهان
-   https://www.youtube.com/watch?v=9TPYiDFvNIc
-   2027-01-01T14:59:00+00:00
-Keyword matches:
-  [    ] حرف آخر با پوریا زراعتی - جزئیات خنثی‌سازی‌ها در عملیات سوم
-  [    ] ساعات پایانی ترورهای گسترده در تهران
-  [    ] Iran in 2027: Renewed war or revolution? | Eye for Iran | EP 136 |
-  [    ] سرو دی‌ماه؛ ۱۱ دی‌ماه
-  [    ] انتشار اسناد همکاری نظامی چین و روسیه با کوبا
-  [    ] گفت‌وگو با مهسا مردانی از خانواده‌های دادخواه دی‌ماه ۱۴۰۴
-  [    ] روایت بیمارستان‌ها در روزهای سرکوب اعتراضات دی‌ماه
-  [    ] گفت‌وگوی اختصاصی با ابی درباره‌ انقلاب ملی ایرانیان
-  [    ] بررسی ساختار رسمی سرکوب در انقلاب ملی ایرانیان
-  [    ] یازدهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-  [    ] دیاسپورا و حمایت از انقلاب ملی
-  [    ] بارش برف در بخش‌هایی از بریتانیا در آغاز سال نو
-  [    ] اخبار عصرگاهی | جمعه ۱۱ دی
-  [    ] پزشکیان: صدبار گفتیم همسایه‌ایم گاز بدهید پولش را می‌دهیم اما ندادند
-  [    ] گزارش روز با مجتبا پورمحسن: انتقال سلاح و طلای نیروی قدس سپاه با پروازهای ماهان
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار بامدادی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | جمعه ۱۱ دی
+1. اخبار بامدادی | شنبه ۱۲ دی
+   https://soundcloud.com/iranintl/kzzkgkobx0yb
+   Unknown
+2. اخبار شبانگاهی | شنبه ۱۲ دی
+   https://soundcloud.com/iranintl/8wjz4rmtmuon
+   Unknown
+3. اخبار عصرگاهی | جمعه ۱۱ دی
    https://soundcloud.com/iranintl/vofxp3rt0llc
    Unknown
-2. اخبار نیمروزی | جمعه ۱۱ دی
+4. اخبار نیمروزی | جمعه ۱۱ دی
    https://soundcloud.com/iranintl/glphzd5boqfd
    Unknown
-3. اخبار بامدادی | جمعه ۱۱ دی
+5. اخبار بامدادی | جمعه ۱۱ دی
    https://soundcloud.com/iranintl/iq9nj8wgemcj
    Unknown
-4. برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
+6. برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
    https://soundcloud.com/iranintl/gvuly5zaeoyq
    Unknown
-5. دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
+7. دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
    https://soundcloud.com/iranintl/rlpj6pj7bbgu
    Unknown
-6. اخبار عصرگاهی | پنجشنبه ۱۰ دی
+8. اخبار عصرگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/xusurlw8s7wh
    Unknown
-7. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
+9. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/hjnyhg5hkl0j
    Unknown
-8. اخبار بامدادی | پنجشنبه ۱۰ دی
+10. اخبار بامدادی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/ia6aqiflcr2n
    Unknown
-9. اخبار شبانگاهی | پنجشنبه ۱۰ دی
+11. اخبار شبانگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/8afqtzl6b6cq
    Unknown
-10. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
+12. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
    https://soundcloud.com/iranintl/6k6ptsvkgdym
    Unknown
-11. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
+13. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
    https://soundcloud.com/iranintl/ndutxtcru0t1
    Unknown
-12. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
+14. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
    https://soundcloud.com/iranintl/bcbm9rvegcpz
    Unknown
-13. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
+15. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
    https://soundcloud.com/iranintl/jqrka0v6g2cp
    Unknown
-14. اخبار عصرگاهی | چهارشنبه ۹ دی
+16. اخبار عصرگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/kxzhmjrulp29
    Unknown
-15. اخبار نیم‌روزی | چهارشنبه ۹ دی
+17. اخبار نیم‌روزی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/vthbjh8x1efv
    Unknown
-16. اخبار بامدادی | چهارشنبه ۹ دی
+18. اخبار بامدادی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/3kvwz0uz7klk
    Unknown
-17. اخبار شبانگاهی | چهارشنبه ۹ دی
+19. اخبار شبانگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/eoxftnls7kdg
    Unknown
-18. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
+20. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
    https://soundcloud.com/iranintl/aauilrgse4yi
    Unknown
-19. برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
+21. برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
    https://soundcloud.com/iranintl/kgsxg6yjnu0w
    Unknown
-20. چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
+22. چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
    https://soundcloud.com/iranintl/gzjc2yypsiuf
    Unknown
-21. تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
+23. تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
    https://soundcloud.com/iranintl/z1lehliaf5lx
    Unknown
-22. اخبار عصرگاهی | سه‌شنبه ۸ دی
+24. اخبار عصرگاهی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/tq5m9lil2vtn
    Unknown
-23. اخبار نیمروزی | سه‌شنبه ۸ دی
+25. اخبار نیمروزی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/whitjglplq5j
    Unknown
-24. اخبار بامدادی | سه‌شنبه ۸ دی
+26. اخبار بامدادی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/w2inal8ixybc
    Unknown
-25. اخبار شبانگاهی | سه‌شنبه ۸ دی
+27. اخبار شبانگاهی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/rgfloqeqvtvs
    Unknown
-26. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
+28. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
    https://soundcloud.com/iranintl/rkghbmkzsmlr
    Unknown
-27. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
+29. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
    https://soundcloud.com/iranintl/mblpaz4x9bei
    Unknown
-28. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
+30. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
    https://soundcloud.com/iranintl/fpq9bjzzeylw
    Unknown
-29. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
+31. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
    https://soundcloud.com/iranintl/nhxhsuspvr7j
    Unknown
-30. اخبار عصرگاهی | دوشنبه ۷ دی
+32. اخبار عصرگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/45msiqcpnopq
    Unknown
-31. اخبار نیم‌روزی | دوشنبه ۷ دی
+33. اخبار نیم‌روزی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/nvtifwqqsfas
    Unknown
-32. اخبار بامدادی | دوشنبه ۷ دی
+34. اخبار بامدادی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/5tva6ck0sf7l
    Unknown
-33. اخبار شبانگاهی | دوشنبه ۷ دی
+35. اخبار شبانگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/fobuenhosppn
    Unknown
-34. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+36. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
    https://soundcloud.com/iranintl/jglg0yhhw3io
    Unknown
-35. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
+37. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
    https://soundcloud.com/iranintl/cbwh09unqptw
    Unknown
-36. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
+38. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
    https://soundcloud.com/iranintl/u650ieicxexp
    Unknown
-37. اخبار عصرگاهی | یکشنبه ۶ دی
+39. اخبار عصرگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/gsqcnrt6kqee
    Unknown
-38. اخبار نیم‌روزی | یکشنبه ۶ دی
+40. اخبار نیم‌روزی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/a7ludshb49h5
    Unknown
-39. اخبار بامدادی | یکشنبه ۶ دی
-   https://soundcloud.com/iranintl/tkwgkwloraej
-   Unknown
-40. اخبار شبانگاهی | یکشنبه ۶ دی
-   https://soundcloud.com/iranintl/u8ctdmylykbm
-   Unknown
 Titles:
+  [MATCH] اخبار بامدادی | شنبه ۱۲ دی
+  [    ] اخبار شبانگاهی | شنبه ۱۲ دی
   [    ] اخبار عصرگاهی | جمعه ۱۱ دی
   [    ] اخبار نیمروزی | جمعه ۱۱ دی
   [MATCH] اخبار بامدادی | جمعه ۱۱ دی
@@ -424,133 +246,133 @@ Titles:
   [    ] تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
   [    ] اخبار عصرگاهی | یکشنبه ۶ دی
   [    ] اخبار نیم‌روزی | یکشنبه ۶ دی
-  [MATCH] اخبار بامدادی | یکشنبه ۶ دی
-  [    ] اخبار شبانگاهی | یکشنبه ۶ دی
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار نیمروزی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | جمعه ۱۱ دی
+1. اخبار بامدادی | شنبه ۱۲ دی
+   https://soundcloud.com/iranintl/kzzkgkobx0yb
+   Unknown
+2. اخبار شبانگاهی | شنبه ۱۲ دی
+   https://soundcloud.com/iranintl/8wjz4rmtmuon
+   Unknown
+3. اخبار عصرگاهی | جمعه ۱۱ دی
    https://soundcloud.com/iranintl/vofxp3rt0llc
    Unknown
-2. اخبار نیمروزی | جمعه ۱۱ دی
+4. اخبار نیمروزی | جمعه ۱۱ دی
    https://soundcloud.com/iranintl/glphzd5boqfd
    Unknown
-3. اخبار بامدادی | جمعه ۱۱ دی
+5. اخبار بامدادی | جمعه ۱۱ دی
    https://soundcloud.com/iranintl/iq9nj8wgemcj
    Unknown
-4. برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
+6. برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
    https://soundcloud.com/iranintl/gvuly5zaeoyq
    Unknown
-5. دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
+7. دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
    https://soundcloud.com/iranintl/rlpj6pj7bbgu
    Unknown
-6. اخبار عصرگاهی | پنجشنبه ۱۰ دی
+8. اخبار عصرگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/xusurlw8s7wh
    Unknown
-7. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
+9. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/hjnyhg5hkl0j
    Unknown
-8. اخبار بامدادی | پنجشنبه ۱۰ دی
+10. اخبار بامدادی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/ia6aqiflcr2n
    Unknown
-9. اخبار شبانگاهی | پنجشنبه ۱۰ دی
+11. اخبار شبانگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/8afqtzl6b6cq
    Unknown
-10. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
+12. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
    https://soundcloud.com/iranintl/6k6ptsvkgdym
    Unknown
-11. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
+13. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
    https://soundcloud.com/iranintl/ndutxtcru0t1
    Unknown
-12. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
+14. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
    https://soundcloud.com/iranintl/bcbm9rvegcpz
    Unknown
-13. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
+15. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
    https://soundcloud.com/iranintl/jqrka0v6g2cp
    Unknown
-14. اخبار عصرگاهی | چهارشنبه ۹ دی
+16. اخبار عصرگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/kxzhmjrulp29
    Unknown
-15. اخبار نیم‌روزی | چهارشنبه ۹ دی
+17. اخبار نیم‌روزی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/vthbjh8x1efv
    Unknown
-16. اخبار بامدادی | چهارشنبه ۹ دی
+18. اخبار بامدادی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/3kvwz0uz7klk
    Unknown
-17. اخبار شبانگاهی | چهارشنبه ۹ دی
+19. اخبار شبانگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/eoxftnls7kdg
    Unknown
-18. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
+20. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
    https://soundcloud.com/iranintl/aauilrgse4yi
    Unknown
-19. برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
+21. برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
    https://soundcloud.com/iranintl/kgsxg6yjnu0w
    Unknown
-20. چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
+22. چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
    https://soundcloud.com/iranintl/gzjc2yypsiuf
    Unknown
-21. تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
+23. تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
    https://soundcloud.com/iranintl/z1lehliaf5lx
    Unknown
-22. اخبار عصرگاهی | سه‌شنبه ۸ دی
+24. اخبار عصرگاهی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/tq5m9lil2vtn
    Unknown
-23. اخبار نیمروزی | سه‌شنبه ۸ دی
+25. اخبار نیمروزی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/whitjglplq5j
    Unknown
-24. اخبار بامدادی | سه‌شنبه ۸ دی
+26. اخبار بامدادی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/w2inal8ixybc
    Unknown
-25. اخبار شبانگاهی | سه‌شنبه ۸ دی
+27. اخبار شبانگاهی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/rgfloqeqvtvs
    Unknown
-26. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
+28. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
    https://soundcloud.com/iranintl/rkghbmkzsmlr
    Unknown
-27. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
+29. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
    https://soundcloud.com/iranintl/mblpaz4x9bei
    Unknown
-28. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
+30. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
    https://soundcloud.com/iranintl/fpq9bjzzeylw
    Unknown
-29. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
+31. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
    https://soundcloud.com/iranintl/nhxhsuspvr7j
    Unknown
-30. اخبار عصرگاهی | دوشنبه ۷ دی
+32. اخبار عصرگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/45msiqcpnopq
    Unknown
-31. اخبار نیم‌روزی | دوشنبه ۷ دی
+33. اخبار نیم‌روزی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/nvtifwqqsfas
    Unknown
-32. اخبار بامدادی | دوشنبه ۷ دی
+34. اخبار بامدادی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/5tva6ck0sf7l
    Unknown
-33. اخبار شبانگاهی | دوشنبه ۷ دی
+35. اخبار شبانگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/fobuenhosppn
    Unknown
-34. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+36. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
    https://soundcloud.com/iranintl/jglg0yhhw3io
    Unknown
-35. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
+37. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
    https://soundcloud.com/iranintl/cbwh09unqptw
    Unknown
-36. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
+38. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
    https://soundcloud.com/iranintl/u650ieicxexp
    Unknown
-37. اخبار عصرگاهی | یکشنبه ۶ دی
+39. اخبار عصرگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/gsqcnrt6kqee
    Unknown
-38. اخبار نیم‌روزی | یکشنبه ۶ دی
+40. اخبار نیم‌روزی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/a7ludshb49h5
    Unknown
-39. اخبار بامدادی | یکشنبه ۶ دی
-   https://soundcloud.com/iranintl/tkwgkwloraej
-   Unknown
-40. اخبار شبانگاهی | یکشنبه ۶ دی
-   https://soundcloud.com/iranintl/u8ctdmylykbm
-   Unknown
 Titles:
+  [    ] اخبار بامدادی | شنبه ۱۲ دی
+  [    ] اخبار شبانگاهی | شنبه ۱۲ دی
   [    ] اخبار عصرگاهی | جمعه ۱۱ دی
   [MATCH] اخبار نیمروزی | جمعه ۱۱ دی
   [    ] اخبار بامدادی | جمعه ۱۱ دی
@@ -589,133 +411,133 @@ Titles:
   [    ] تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
   [    ] اخبار عصرگاهی | یکشنبه ۶ دی
   [    ] اخبار نیم‌روزی | یکشنبه ۶ دی
-  [    ] اخبار بامدادی | یکشنبه ۶ دی
-  [    ] اخبار شبانگاهی | یکشنبه ۶ دی
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/iranintl, keywords=['اخبار شبانگاهی']
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | جمعه ۱۱ دی
+1. اخبار بامدادی | شنبه ۱۲ دی
+   https://soundcloud.com/iranintl/kzzkgkobx0yb
+   Unknown
+2. اخبار شبانگاهی | شنبه ۱۲ دی
+   https://soundcloud.com/iranintl/8wjz4rmtmuon
+   Unknown
+3. اخبار عصرگاهی | جمعه ۱۱ دی
    https://soundcloud.com/iranintl/vofxp3rt0llc
    Unknown
-2. اخبار نیمروزی | جمعه ۱۱ دی
+4. اخبار نیمروزی | جمعه ۱۱ دی
    https://soundcloud.com/iranintl/glphzd5boqfd
    Unknown
-3. اخبار بامدادی | جمعه ۱۱ دی
+5. اخبار بامدادی | جمعه ۱۱ دی
    https://soundcloud.com/iranintl/iq9nj8wgemcj
    Unknown
-4. برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
+6. برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
    https://soundcloud.com/iranintl/gvuly5zaeoyq
    Unknown
-5. دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
+7. دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
    https://soundcloud.com/iranintl/rlpj6pj7bbgu
    Unknown
-6. اخبار عصرگاهی | پنجشنبه ۱۰ دی
+8. اخبار عصرگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/xusurlw8s7wh
    Unknown
-7. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
+9. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/hjnyhg5hkl0j
    Unknown
-8. اخبار بامدادی | پنجشنبه ۱۰ دی
+10. اخبار بامدادی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/ia6aqiflcr2n
    Unknown
-9. اخبار شبانگاهی | پنجشنبه ۱۰ دی
+11. اخبار شبانگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/8afqtzl6b6cq
    Unknown
-10. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
+12. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
    https://soundcloud.com/iranintl/6k6ptsvkgdym
    Unknown
-11. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
+13. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
    https://soundcloud.com/iranintl/ndutxtcru0t1
    Unknown
-12. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
+14. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
    https://soundcloud.com/iranintl/bcbm9rvegcpz
    Unknown
-13. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
+15. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
    https://soundcloud.com/iranintl/jqrka0v6g2cp
    Unknown
-14. اخبار عصرگاهی | چهارشنبه ۹ دی
+16. اخبار عصرگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/kxzhmjrulp29
    Unknown
-15. اخبار نیم‌روزی | چهارشنبه ۹ دی
+17. اخبار نیم‌روزی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/vthbjh8x1efv
    Unknown
-16. اخبار بامدادی | چهارشنبه ۹ دی
+18. اخبار بامدادی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/3kvwz0uz7klk
    Unknown
-17. اخبار شبانگاهی | چهارشنبه ۹ دی
+19. اخبار شبانگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/eoxftnls7kdg
    Unknown
-18. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
+20. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
    https://soundcloud.com/iranintl/aauilrgse4yi
    Unknown
-19. برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
+21. برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
    https://soundcloud.com/iranintl/kgsxg6yjnu0w
    Unknown
-20. چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
+22. چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
    https://soundcloud.com/iranintl/gzjc2yypsiuf
    Unknown
-21. تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
+23. تیتراول با نیوشا صارمی: اظهارات تازه ترامپ درباره ایران؛ رایزنی با اسرائیل درباره ادامه جنگ
    https://soundcloud.com/iranintl/z1lehliaf5lx
    Unknown
-22. اخبار عصرگاهی | سه‌شنبه ۸ دی
+24. اخبار عصرگاهی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/tq5m9lil2vtn
    Unknown
-23. اخبار نیمروزی | سه‌شنبه ۸ دی
+25. اخبار نیمروزی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/whitjglplq5j
    Unknown
-24. اخبار بامدادی | سه‌شنبه ۸ دی
+26. اخبار بامدادی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/w2inal8ixybc
    Unknown
-25. اخبار شبانگاهی | سه‌شنبه ۸ دی
+27. اخبار شبانگاهی | سه‌شنبه ۸ دی
    https://soundcloud.com/iranintl/rgfloqeqvtvs
    Unknown
-26. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
+28. سیاست با مراد ویسی: تهدید جدید ترامپ علیه جمهوری اسلامی
    https://soundcloud.com/iranintl/rkghbmkzsmlr
    Unknown
-27. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
+29. برنامه با کامبیز حسینی | یک سال پس از آن یکشنبه؛ از ۷ دی ۱۴۰۴ تا امروز، بر شما چه گذشت؟
    https://soundcloud.com/iranintl/mblpaz4x9bei
    Unknown
-28. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
+30. چشم‌انداز: چهره مورد نظر ترامپ در جمهوری اسلامی کیست؟
    https://soundcloud.com/iranintl/fpq9bjzzeylw
    Unknown
-29. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
+31. یتراول با نیوشا صارمی: حمله آمریکا به کوبا؛ فرصت محدود ترامپ برای مذاکره با هاوانا و ردپای تهران
    https://soundcloud.com/iranintl/nhxhsuspvr7j
    Unknown
-30. اخبار عصرگاهی | دوشنبه ۷ دی
+32. اخبار عصرگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/45msiqcpnopq
    Unknown
-31. اخبار نیم‌روزی | دوشنبه ۷ دی
+33. اخبار نیم‌روزی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/nvtifwqqsfas
    Unknown
-32. اخبار بامدادی | دوشنبه ۷ دی
+34. اخبار بامدادی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/5tva6ck0sf7l
    Unknown
-33. اخبار شبانگاهی | دوشنبه ۷ دی
+35. اخبار شبانگاهی | دوشنبه ۷ دی
    https://soundcloud.com/iranintl/fobuenhosppn
    Unknown
-34. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
+36. سیاست با مراد ویسی: چرا جمهوری اسلامی جرأت جواب دادن به اسرائیل را ندارد؟
    https://soundcloud.com/iranintl/jglg0yhhw3io
    Unknown
-35. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
+37. چشم‌انداز: لایحه بودجه: هر ایرانی، یک پهپاد انتحاری!
    https://soundcloud.com/iranintl/cbwh09unqptw
    Unknown
-36. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
+38. تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
    https://soundcloud.com/iranintl/u650ieicxexp
    Unknown
-37. اخبار عصرگاهی | یکشنبه ۶ دی
+39. اخبار عصرگاهی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/gsqcnrt6kqee
    Unknown
-38. اخبار نیم‌روزی | یکشنبه ۶ دی
+40. اخبار نیم‌روزی | یکشنبه ۶ دی
    https://soundcloud.com/iranintl/a7ludshb49h5
    Unknown
-39. اخبار بامدادی | یکشنبه ۶ دی
-   https://soundcloud.com/iranintl/tkwgkwloraej
-   Unknown
-40. اخبار شبانگاهی | یکشنبه ۶ دی
-   https://soundcloud.com/iranintl/u8ctdmylykbm
-   Unknown
 Titles:
+  [    ] اخبار بامدادی | شنبه ۱۲ دی
+  [MATCH] اخبار شبانگاهی | شنبه ۱۲ دی
   [    ] اخبار عصرگاهی | جمعه ۱۱ دی
   [    ] اخبار نیمروزی | جمعه ۱۱ دی
   [    ] اخبار بامدادی | جمعه ۱۱ دی
@@ -754,8 +576,6 @@ Titles:
   [    ] تیتراول با نیوشا صارمی: حملات به لبنان و ترور نفر دوم حزب‌الله؛ آغاز رویارویی آیزنکوت با نیابتی‌ها
   [    ] اخبار عصرگاهی | یکشنبه ۶ دی
   [    ] اخبار نیم‌روزی | یکشنبه ۶ دی
-  [    ] اخبار بامدادی | یکشنبه ۶ دی
-  [MATCH] اخبار شبانگاهی | یکشنبه ۶ دی
 
 Item: platform=soundcloud_playlist, id=https://soundcloud.com/bbcpersian, keywords=['جام جهان\u200cنما']
 SoundCloud: https://soundcloud.com/bbcpersian
@@ -924,289 +744,139 @@ Titles:
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['نیم']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. حرف آخر با پوریا زراعتی - جزئیات خنثی‌سازی‌ها در عملیات سوم
-   https://www.youtube.com/watch?v=WhJgfofgviE
-   2027-01-01T18:26:22+00:00
-2. ساعات پایانی ترورهای گسترده در تهران
-   https://www.youtube.com/shorts/1KOgujLOFxw
-   2027-01-01T18:07:59+00:00
-3. Iran in 2027: Renewed war or revolution? | Eye for Iran | EP 136 |
-   https://www.youtube.com/watch?v=9jNrKUZxTow
-   2027-01-01T17:00:17+00:00
-4. سرو دی‌ماه؛ ۱۱ دی‌ماه
-   https://www.youtube.com/watch?v=obTFUmjAVxY
-   2027-01-01T16:59:15+00:00
-5. انتشار اسناد همکاری نظامی چین و روسیه با کوبا
-   https://www.youtube.com/watch?v=cV2-_b06gWc
-   2027-01-01T16:54:18+00:00
-6. گفت‌وگو با مهسا مردانی از خانواده‌های دادخواه دی‌ماه ۱۴۰۴
-   https://www.youtube.com/watch?v=XOotsTywi_Y
-   2027-01-01T16:33:44+00:00
-7. روایت بیمارستان‌ها در روزهای سرکوب اعتراضات دی‌ماه
-   https://www.youtube.com/watch?v=vrvZsLQruY4
-   2027-01-01T16:30:24+00:00
-8. گفت‌وگوی اختصاصی با ابی درباره‌ انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=YRduSeptL7c
-   2027-01-01T16:12:53+00:00
-9. بررسی ساختار رسمی سرکوب در انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=yaqn-S6bb20
-   2027-01-01T16:04:00+00:00
-10. یازدهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-   https://www.youtube.com/watch?v=M9PXPAJ5XNg
-   2027-01-01T15:47:38+00:00
-11. دیاسپورا و حمایت از انقلاب ملی
-   https://www.youtube.com/watch?v=4kPEOcpjJ4Y
-   2027-01-01T15:37:30+00:00
-12. بارش برف در بخش‌هایی از بریتانیا در آغاز سال نو
-   https://www.youtube.com/shorts/OzZaq5mXzko
-   2027-01-01T15:24:06+00:00
-13. اخبار عصرگاهی | جمعه ۱۱ دی
-   https://www.youtube.com/watch?v=pVZvztXypEw
-   2027-01-01T15:23:59+00:00
-14. پزشکیان: صدبار گفتیم همسایه‌ایم گاز بدهید پولش را می‌دهیم اما ندادند
-   https://www.youtube.com/shorts/wdaZNfjQW2s
-   2027-01-01T14:59:21+00:00
-15. گزارش روز با مجتبا پورمحسن: انتقال سلاح و طلای نیروی قدس سپاه با پروازهای ماهان
-   https://www.youtube.com/watch?v=9TPYiDFvNIc
-   2027-01-01T14:59:00+00:00
-Keyword matches:
-  [    ] حرف آخر با پوریا زراعتی - جزئیات خنثی‌سازی‌ها در عملیات سوم
-  [    ] ساعات پایانی ترورهای گسترده در تهران
-  [    ] Iran in 2027: Renewed war or revolution? | Eye for Iran | EP 136 |
-  [    ] سرو دی‌ماه؛ ۱۱ دی‌ماه
-  [    ] انتشار اسناد همکاری نظامی چین و روسیه با کوبا
-  [    ] گفت‌وگو با مهسا مردانی از خانواده‌های دادخواه دی‌ماه ۱۴۰۴
-  [    ] روایت بیمارستان‌ها در روزهای سرکوب اعتراضات دی‌ماه
-  [    ] گفت‌وگوی اختصاصی با ابی درباره‌ انقلاب ملی ایرانیان
-  [    ] بررسی ساختار رسمی سرکوب در انقلاب ملی ایرانیان
-  [    ] یازدهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-  [    ] دیاسپورا و حمایت از انقلاب ملی
-  [    ] بارش برف در بخش‌هایی از بریتانیا در آغاز سال نو
-  [    ] اخبار عصرگاهی | جمعه ۱۱ دی
-  [    ] پزشکیان: صدبار گفتیم همسایه‌ایم گاز بدهید پولش را می‌دهیم اما ندادند
-  [    ] گزارش روز با مجتبا پورمحسن: انتقال سلاح و طلای نیروی قدس سپاه با پروازهای ماهان
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
+No titles
 
 Item: platform=youtube, id=UCat6bC0Wrqq9Bcq7EkH_yQw, keywords=['عصر']
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
 Found 15 videos in feed
-1. حرف آخر با پوریا زراعتی - جزئیات خنثی‌سازی‌ها در عملیات سوم
-   https://www.youtube.com/watch?v=WhJgfofgviE
-   2027-01-01T18:26:22+00:00
-2. ساعات پایانی ترورهای گسترده در تهران
-   https://www.youtube.com/shorts/1KOgujLOFxw
-   2027-01-01T18:07:59+00:00
-3. Iran in 2027: Renewed war or revolution? | Eye for Iran | EP 136 |
-   https://www.youtube.com/watch?v=9jNrKUZxTow
-   2027-01-01T17:00:17+00:00
-4. سرو دی‌ماه؛ ۱۱ دی‌ماه
-   https://www.youtube.com/watch?v=obTFUmjAVxY
-   2027-01-01T16:59:15+00:00
-5. انتشار اسناد همکاری نظامی چین و روسیه با کوبا
-   https://www.youtube.com/watch?v=cV2-_b06gWc
-   2027-01-01T16:54:18+00:00
-6. گفت‌وگو با مهسا مردانی از خانواده‌های دادخواه دی‌ماه ۱۴۰۴
-   https://www.youtube.com/watch?v=XOotsTywi_Y
-   2027-01-01T16:33:44+00:00
-7. روایت بیمارستان‌ها در روزهای سرکوب اعتراضات دی‌ماه
-   https://www.youtube.com/watch?v=vrvZsLQruY4
-   2027-01-01T16:30:24+00:00
-8. گفت‌وگوی اختصاصی با ابی درباره‌ انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=YRduSeptL7c
-   2027-01-01T16:12:53+00:00
-9. بررسی ساختار رسمی سرکوب در انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=yaqn-S6bb20
-   2027-01-01T16:04:00+00:00
-10. یازدهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-   https://www.youtube.com/watch?v=M9PXPAJ5XNg
-   2027-01-01T15:47:38+00:00
-11. دیاسپورا و حمایت از انقلاب ملی
-   https://www.youtube.com/watch?v=4kPEOcpjJ4Y
-   2027-01-01T15:37:30+00:00
-12. بارش برف در بخش‌هایی از بریتانیا در آغاز سال نو
-   https://www.youtube.com/shorts/OzZaq5mXzko
-   2027-01-01T15:24:06+00:00
-13. اخبار عصرگاهی | جمعه ۱۱ دی
-   https://www.youtube.com/watch?v=pVZvztXypEw
-   2027-01-01T15:23:59+00:00
-14. پزشکیان: صدبار گفتیم همسایه‌ایم گاز بدهید پولش را می‌دهیم اما ندادند
-   https://www.youtube.com/shorts/wdaZNfjQW2s
-   2027-01-01T14:59:21+00:00
-15. گزارش روز با مجتبا پورمحسن: انتقال سلاح و طلای نیروی قدس سپاه با پروازهای ماهان
-   https://www.youtube.com/watch?v=9TPYiDFvNIc
-   2027-01-01T14:59:00+00:00
+1. محمدجواد اکبرین: حکومت فرصت صلح را صرف بازسازی ساختار رهبری کرد
+   https://www.youtube.com/watch?v=6ko94TTkiLc
+   2027-01-02T06:36:16+00:00
+2. منشه امیر: هدف اسرائیل تضعیف سپاه پاسداران و ساختار سرکوب است
+   https://www.youtube.com/watch?v=cIU6-82ZQSw
+   2027-01-02T06:19:50+00:00
+3. اخبار بامدادی | شنبه ۱۲ دی
+   https://www.youtube.com/watch?v=EVqpXTqhgp0
+   2027-01-02T05:25:51+00:00
+4. امیر حمیدی: محاسبات جمهوری اسلامی درباره مذاکرات و خرید زمان اشتباه بود
+   https://www.youtube.com/watch?v=ulCRBDQWow8
+   2027-01-02T05:21:18+00:00
+5. سنتکام مواضع سپاه پاسداران را با «مادر همه بمب‌ها» هدف قرار داد
+   https://www.youtube.com/watch?v=0PvU9Pi_uT8
+   2027-01-02T05:11:30+00:00
+6. ویدیوی سنتکام از حملات شدید آمریکا به اهداف نظامی جمهوری اسلامی
+   https://www.youtube.com/shorts/hBcnPBX1FLA
+   2027-01-02T05:07:04+00:00
+7. روایت اعتراضات دی‌ماه؛ صداهایی که در یادها می‌ماند.
+   https://www.youtube.com/shorts/1YSXZtlQJ8U
+   2027-01-02T05:00:12+00:00
+8. جمشید برزگر: هدف آمریکا و اسرائیل لزوما سرنگونی جمهوری اسلامی نیست
+   https://www.youtube.com/watch?v=aB9mC3bmFAI
+   2027-01-02T04:57:56+00:00
+9. بیژن کیان: جمهوری اسلامی دیگر ساختار پیش از کشته شدن خامنه‌ای را ندارد
+   https://www.youtube.com/watch?v=kv64DJQEwVw
+   2027-01-02T04:48:03+00:00
+10. سعید بشیرتاش: حملات هوایی به‌تنهایی به سرنگونی جمهوری اسلامی منجر نمی‌شود
+   https://www.youtube.com/watch?v=vvmdRk7c1F8
+   2027-01-02T04:32:09+00:00
+11. ترامپ: حملات به جمهوری اسلامی تا تحقق همه اهداف ادامه می‌یابد
+   https://www.youtube.com/watch?v=Ao4G_uZjRQ4
+   2027-01-02T04:19:12+00:00
+12. بمباران یک پایگاه سپاه در یکی از جزایر خلیج‌فارسبا «مادر تمام بمب‌ها»
+   https://www.youtube.com/shorts/p1XBR0QrE5A
+   2027-01-02T04:16:29+00:00
+13. گزارش‌ها از ادامه حملات به اهدافی در اهواز و شیراز
+   https://www.youtube.com/watch?v=H6fNWaHM7zc
+   2027-01-02T04:05:40+00:00
+14. آیزنکوت: زمان شکل دادن به واقعیتی تازه در خاورمیانه فرا رسیده است
+   https://www.youtube.com/watch?v=mJ85OIDPIDM
+   2027-01-02T03:45:21+00:00
+15. ویدیوی ارتش اسرائیل از موج جدید حملات هوایی به ایران
+   https://www.youtube.com/shorts/ieZLIxe5IFU
+   2027-01-02T03:44:15+00:00
 Keyword matches:
-  [    ] حرف آخر با پوریا زراعتی - جزئیات خنثی‌سازی‌ها در عملیات سوم
-  [    ] ساعات پایانی ترورهای گسترده در تهران
-  [    ] Iran in 2027: Renewed war or revolution? | Eye for Iran | EP 136 |
-  [    ] سرو دی‌ماه؛ ۱۱ دی‌ماه
-  [    ] انتشار اسناد همکاری نظامی چین و روسیه با کوبا
-  [    ] گفت‌وگو با مهسا مردانی از خانواده‌های دادخواه دی‌ماه ۱۴۰۴
-  [    ] روایت بیمارستان‌ها در روزهای سرکوب اعتراضات دی‌ماه
-  [    ] گفت‌وگوی اختصاصی با ابی درباره‌ انقلاب ملی ایرانیان
-  [    ] بررسی ساختار رسمی سرکوب در انقلاب ملی ایرانیان
-  [    ] یازدهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-  [    ] دیاسپورا و حمایت از انقلاب ملی
-  [    ] بارش برف در بخش‌هایی از بریتانیا در آغاز سال نو
-  [MATCH] اخبار عصرگاهی | جمعه ۱۱ دی
-  [    ] پزشکیان: صدبار گفتیم همسایه‌ایم گاز بدهید پولش را می‌دهیم اما ندادند
-  [    ] گزارش روز با مجتبا پورمحسن: انتقال سلاح و طلای نیروی قدس سپاه با پروازهای ماهان
+  [    ] محمدجواد اکبرین: حکومت فرصت صلح را صرف بازسازی ساختار رهبری کرد
+  [    ] منشه امیر: هدف اسرائیل تضعیف سپاه پاسداران و ساختار سرکوب است
+  [    ] اخبار بامدادی | شنبه ۱۲ دی
+  [    ] امیر حمیدی: محاسبات جمهوری اسلامی درباره مذاکرات و خرید زمان اشتباه بود
+  [    ] سنتکام مواضع سپاه پاسداران را با «مادر همه بمب‌ها» هدف قرار داد
+  [    ] ویدیوی سنتکام از حملات شدید آمریکا به اهداف نظامی جمهوری اسلامی
+  [    ] روایت اعتراضات دی‌ماه؛ صداهایی که در یادها می‌ماند.
+  [    ] جمشید برزگر: هدف آمریکا و اسرائیل لزوما سرنگونی جمهوری اسلامی نیست
+  [    ] بیژن کیان: جمهوری اسلامی دیگر ساختار پیش از کشته شدن خامنه‌ای را ندارد
+  [    ] سعید بشیرتاش: حملات هوایی به‌تنهایی به سرنگونی جمهوری اسلامی منجر نمی‌شود
+  [    ] ترامپ: حملات به جمهوری اسلامی تا تحقق همه اهداف ادامه می‌یابد
+  [    ] بمباران یک پایگاه سپاه در یکی از جزایر خلیج‌فارسبا «مادر تمام بمب‌ها»
+  [    ] گزارش‌ها از ادامه حملات به اهدافی در اهواز و شیراز
+  [    ] آیزنکوت: زمان شکل دادن به واقعیتی تازه در خاورمیانه فرا رسیده است
+  [    ] ویدیوی ارتش اسرائیل از موج جدید حملات هوایی به ایران
 Building channel_catalog.md
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
-Found 15 videos in feed
-1. پیرمرد و دریا؛ ضرورت ترجمه بعد از طوفان نوح
-   https://www.youtube.com/watch?v=riv8shTY_Zw
-   2027-01-01T18:30:25+00:00
-2. «گربه چکمه‌پوش» طرح موساد برای سرنگونی جمهوری اسلامی؛ جام جهان‌نما جمعه ۱۱ دی ۱۴۰۵
-   https://www.youtube.com/watch?v=QASYtu98gbI
-   2027-01-01T17:02:37+00:00
-3. کلیک: بهترین‌های نمایشگاه ایفا ۲۰۲۶
-   https://www.youtube.com/watch?v=dZIwE1ywyzQ
-   2027-01-01T17:00:27+00:00
-4. جشن آغاز سال ۲۰۲۷ در کشورهای مختلف
-   https://www.youtube.com/shorts/pxPkVIf0EJ4
-   2027-01-01T16:01:29+00:00
-5. سیل در میناب، استان هرمزگان
-   https://www.youtube.com/shorts/b9LTqdg5NxM
-   2027-01-01T15:52:54+00:00
-6. اخبار ساعت شش عصر
-   https://www.youtube.com/watch?v=QK77dd_Q5No
-   2027-01-01T15:00:17+00:00
-7. یک‌سالگی اعتراضات دی‌ماه، گرانی پیاز و گوجه‌فرنگی و بیشتر: خبرنگاران- پنجشنبه ۱۰ دی
-   https://www.youtube.com/watch?v=Digy6k_M8d4
-   2026-12-31T19:30:27+00:00
-8. ایران در سالی که گذشت؛ از کشتار دی‌ماه  تا جنگ - صفحه ۲
-   https://www.youtube.com/watch?v=fYvUbbncJDk
-   2026-12-31T18:03:17+00:00
-9. سازماندهی ۶۴ هزار روحانی برای فعالیت در مدارس ایران - جام جهان‌نما، پنج‌شنبه ۱۰ دی
-   https://www.youtube.com/watch?v=Ros9wJM9XG8
-   2026-12-31T17:02:51+00:00
-10. آغاز سال ۲۰۲۷ در استرالیا، نیوزیلند و شرق آسیا
-   https://www.youtube.com/shorts/8kfixwG1nR8
-   2026-12-31T16:45:34+00:00
-11. کشف انبار مشروبات ممنوعه زیر توالت خانه‌ای در هند
-   https://www.youtube.com/shorts/Ew3DEnhhWPs
-   2026-12-31T16:15:04+00:00
-12. رنگآهنگ: اجرای هورا میرشکاری و رونو ساتر
-   https://www.youtube.com/watch?v=nEZg7y-wLhc
-   2026-12-31T16:00:26+00:00
-13. گزارش‌ها از بررسی حمله دوباره به ایران در دولت آمریکا - اخبار ساعت شش عصر- پنجشنبه ۱۰ دی
-   https://www.youtube.com/watch?v=CE6JnSKlBK4
-   2026-12-31T15:00:42+00:00
-14. ضرورت ترجمه بعد از طوفان نوح؛ پیرمرد و دریا
-   https://www.youtube.com/shorts/7aPp20yuieg
-   2026-12-31T14:53:30+00:00
-15. چرا کوبا؟ - ویکتور گائو، استاد دانشگاه مطالعات خارجی پکن
-   https://www.youtube.com/watch?v=Lh3TJE98EOQ
-   2026-12-30T20:02:05+00:00
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHZk9MrT3DGWmVqdsj5y0EA
 Youtube RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
-Found 15 videos in feed
-1. حرف آخر با پوریا زراعتی - جزئیات خنثی‌سازی‌ها در عملیات سوم
-   https://www.youtube.com/watch?v=WhJgfofgviE
-   2027-01-01T18:26:22+00:00
-2. ساعات پایانی ترورهای گسترده در تهران
-   https://www.youtube.com/shorts/1KOgujLOFxw
-   2027-01-01T18:07:59+00:00
-3. Iran in 2027: Renewed war or revolution? | Eye for Iran | EP 136 |
-   https://www.youtube.com/watch?v=9jNrKUZxTow
-   2027-01-01T17:00:17+00:00
-4. سرو دی‌ماه؛ ۱۱ دی‌ماه
-   https://www.youtube.com/watch?v=obTFUmjAVxY
-   2027-01-01T16:59:15+00:00
-5. انتشار اسناد همکاری نظامی چین و روسیه با کوبا
-   https://www.youtube.com/watch?v=cV2-_b06gWc
-   2027-01-01T16:54:18+00:00
-6. گفت‌وگو با مهسا مردانی از خانواده‌های دادخواه دی‌ماه ۱۴۰۴
-   https://www.youtube.com/watch?v=XOotsTywi_Y
-   2027-01-01T16:33:44+00:00
-7. روایت بیمارستان‌ها در روزهای سرکوب اعتراضات دی‌ماه
-   https://www.youtube.com/watch?v=vrvZsLQruY4
-   2027-01-01T16:30:24+00:00
-8. گفت‌وگوی اختصاصی با ابی درباره‌ انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=YRduSeptL7c
-   2027-01-01T16:12:53+00:00
-9. بررسی ساختار رسمی سرکوب در انقلاب ملی ایرانیان
-   https://www.youtube.com/watch?v=yaqn-S6bb20
-   2027-01-01T16:04:00+00:00
-10. یازدهم دی‌ماه ۱۴۰۴ در ایران چه گذشت؟
-   https://www.youtube.com/watch?v=M9PXPAJ5XNg
-   2027-01-01T15:47:38+00:00
-11. دیاسپورا و حمایت از انقلاب ملی
-   https://www.youtube.com/watch?v=4kPEOcpjJ4Y
-   2027-01-01T15:37:30+00:00
-12. بارش برف در بخش‌هایی از بریتانیا در آغاز سال نو
-   https://www.youtube.com/shorts/OzZaq5mXzko
-   2027-01-01T15:24:06+00:00
-13. اخبار عصرگاهی | جمعه ۱۱ دی
-   https://www.youtube.com/watch?v=pVZvztXypEw
-   2027-01-01T15:23:59+00:00
-14. پزشکیان: صدبار گفتیم همسایه‌ایم گاز بدهید پولش را می‌دهیم اما ندادند
-   https://www.youtube.com/shorts/wdaZNfjQW2s
-   2027-01-01T14:59:21+00:00
-15. گزارش روز با مجتبا پورمحسن: انتقال سلاح و طلای نیروی قدس سپاه با پروازهای ماهان
-   https://www.youtube.com/watch?v=9TPYiDFvNIc
-   2027-01-01T14:59:00+00:00
+YouTube error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCat6bC0Wrqq9Bcq7EkH_yQw
 SoundCloud: https://soundcloud.com/iranintl
 Found 80 tracks
-1. اخبار عصرگاهی | جمعه ۱۱ دی
+1. اخبار بامدادی | شنبه ۱۲ دی
+   https://soundcloud.com/iranintl/kzzkgkobx0yb
+   Unknown
+2. اخبار شبانگاهی | شنبه ۱۲ دی
+   https://soundcloud.com/iranintl/8wjz4rmtmuon
+   Unknown
+3. اخبار عصرگاهی | جمعه ۱۱ دی
    https://soundcloud.com/iranintl/vofxp3rt0llc
    Unknown
-2. اخبار نیمروزی | جمعه ۱۱ دی
+4. اخبار نیمروزی | جمعه ۱۱ دی
    https://soundcloud.com/iranintl/glphzd5boqfd
    Unknown
-3. اخبار بامدادی | جمعه ۱۱ دی
+5. اخبار بامدادی | جمعه ۱۱ دی
    https://soundcloud.com/iranintl/iq9nj8wgemcj
    Unknown
-4. برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
+6. برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
    https://soundcloud.com/iranintl/gvuly5zaeoyq
    Unknown
-5. دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
+7. دومینو: وحشت حکومت از مراسم سالگرد کشتار دی‌ماه
    https://soundcloud.com/iranintl/rlpj6pj7bbgu
    Unknown
-6. اخبار عصرگاهی | پنجشنبه ۱۰ دی
+8. اخبار عصرگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/xusurlw8s7wh
    Unknown
-7. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
+9. اخبار نیم‌روزی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/hjnyhg5hkl0j
    Unknown
-8. اخبار بامدادی | پنجشنبه ۱۰ دی
+10. اخبار بامدادی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/ia6aqiflcr2n
    Unknown
-9. اخبار شبانگاهی | پنجشنبه ۱۰ دی
+11. اخبار شبانگاهی | پنجشنبه ۱۰ دی
    https://soundcloud.com/iranintl/8afqtzl6b6cq
    Unknown
-10. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
+12. سیاست با مراد ویسی: فرمانده مرموز سپاه در عراق کیست؟
    https://soundcloud.com/iranintl/6k6ptsvkgdym
    Unknown
-11. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
+13. برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
    https://soundcloud.com/iranintl/ndutxtcru0t1
    Unknown
-12. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
+14. چشم‌انداز: گزارش‌های منابع غربی از حمله قریب‌الوقوع آمریکا به ایران
    https://soundcloud.com/iranintl/bcbm9rvegcpz
    Unknown
-13. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
+15. تیتراول با نیوشا صارمی: نشست سه‌ساعته مقام‌های ارشد آمریکا و اسرائیل درباره ادامه جنگ ایران
    https://soundcloud.com/iranintl/jqrka0v6g2cp
    Unknown
-14. اخبار عصرگاهی | چهارشنبه ۹ دی
+16. اخبار عصرگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/kxzhmjrulp29
    Unknown
-15. اخبار نیم‌روزی | چهارشنبه ۹ دی
+17. اخبار نیم‌روزی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/vthbjh8x1efv
    Unknown
-16. اخبار بامدادی | چهارشنبه ۹ دی
+18. اخبار بامدادی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/3kvwz0uz7klk
    Unknown
-17. اخبار شبانگاهی | چهارشنبه ۹ دی
+19. اخبار شبانگاهی | چهارشنبه ۹ دی
    https://soundcloud.com/iranintl/eoxftnls7kdg
    Unknown
-18. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
+20. سیاست با مراد ویسی: ترامپ دنبال توافق یا حمله؟
    https://soundcloud.com/iranintl/aauilrgse4yi
-   Unknown
-19. برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
-   https://soundcloud.com/iranintl/kgsxg6yjnu0w
-   Unknown
-20. چشم‌انداز: در اعتراضات دی‌ماه، چند نفر توسط حکومت کشته شدند؟!
-   https://soundcloud.com/iranintl/gzjc2yypsiuf
    Unknown
 SoundCloud: https://soundcloud.com/bbcpersian
 Found 80 tracks
@@ -1271,5 +941,5 @@ Found 80 tracks
    https://soundcloud.com/bbcpersian/iczxonttrkyh
    Unknown
 Saved: data/channel_catalog.md
-Saved: data/catalog_index.json (70 items)
+Saved: data/catalog_index.json (40 items)
 ✅ Catalog Issue updated: #4 → https://github.com/alipoorkaramali/youtube-news-watcher/issues/4
